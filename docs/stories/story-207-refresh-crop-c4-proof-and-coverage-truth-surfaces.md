@@ -418,3 +418,17 @@ rows, raw provider receipts, wrapper snapshot, ledger, and visual overlays.
 20261005 — Reconciled the pre-existing August26–September2 metadata-only follow-through notes into current main. Kept scheduled prose outside YAML front matter, retained the $0/no-inference outcome, and renamed the supplemental report to avoid collision with registry Attempt028 (Ox Alpha). These archived observations were not rerun and do not change crop defaults or proof scores. Reviewed the pre-existing uv lock against the current project declaration; lock reconciliation and checks are recorded in `docs/notes/2026-10-05-local-work-reconciliation.md`.
 
 20261014 — Cam explicitly selected a fresh rerun of DeepSeek V4.1 Flash's already-tested conservative-count crop lane. From current `origin/main` in a separate clean worktree, the exact canonical 20260910 model qualified strict native/adapter parity pinned to `deepinfra/fp8` at low reasoning and 16384 output tokens. The no-cache Image011 case scored 0.7171 and passed its one-case 0.70 scorer, but source inspection found the logo crop cut its lower artwork/year and the seal/signatures crop omitted top/right source geometry. This is model localization failure, not malformed numeric/unit output or adapter contract failure. Stop rule ended the attempt before full13 or comparator. Three successful calls cost $0.00221018 with no unresolved reservation under the new inclusive $0.50 owner cap; Attempt036's historical $0.013388168 reported-plus-unresolved exposure remains separate and unreconciled. The temporary key was removed and verified absent. Cam directed no further DeepSeek V4.1 checkpoint evaluation—including effort or route variants—unless explicitly reversed. See `docs/evals/attempts/074-deepseek-v41-flash-fresh-20261014.md`, manifest `docs/evals/evidence/074-deepseek-v41-fresh-manifest.json`, and source overlay `docs/evals/evidence/074-image011-source-overlay.jpg`.
+
+## 2026-11-27 — Attempt 100 Liquid d1.3-ultra access stop
+
+Cam selected Scout 122 item 4, a US$2.00 native boxes geometry screen starting
+with Image011 and Image001. The normal owner wrapper found no configured
+Liquid variable. The evaluation stopped before authentication with zero
+requests or spend. The maintained Gemini control remains the reference.
+[Attempt 100](../evals/attempts/100-d13-ultra-geometry-access-stop.md)
+records the route, first gates and resumption conditions.
+
+2026-12-01 — OpenRouter now lists the exact Liquid checkpoint. Its Liquid
+Decisions wire has no compatible variable-length image box output and the
+Extractions route supplies no such field. Attempt 100 records the documented
+transport stop. Zero requests or spend. Retain the maintained Gemini control.

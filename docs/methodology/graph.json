@@ -17533,6 +17533,16 @@
       },
       "attempts": [
         {
+          "id": "100",
+          "date": "2026-11-27",
+          "status": "inconclusive",
+          "approach": "Scout 122 native Liquid d1.3-ultra illustration geometry access check",
+          "note": "2026-11-27 native credential absent. 2026-12-01 exact OpenRouter liquid/d1.3-ultra-20261130 catalog-listed but documented router wire cannot return the required variable-length typed image boxes. No authenticated probe or provider request. Reliability, capability, and per-task economics unmeasured. US$0 actual and outstanding of US$2.00. Retain the maintained Gemini geometry control. Evidence: docs/evals/attempts/100-d13-ultra-geometry-access-stop.md.",
+          "retry_when": [
+            "dependency-available"
+          ]
+        },
+        {
           "id": "089",
           "date": "2026-11-10",
           "status": "completed",
@@ -18076,16 +18086,15 @@
         "posture": "wait-for-trigger",
         "retry_trigger_status": "waiting",
         "retry_when": [
-          "golden-fix",
-          "new-subject-model"
+          "dependency-available"
         ],
         "why_now": "Attempt063 qualified Gemini4 Argon13/13 but leaves cover-edge/source/runtime/safety equivalence unqualified and costs/latency higher than fresh control. New identity alone does not warrant another same-line campaign;...",
         "last_relevant_action": {
-          "date": "2026-11-10",
+          "date": "2026-11-27",
           "source_type": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "source_id": "089",
-          "summary": "Originalscores Carbon.9931/.9805 vsfreshGemini.9752/.9735; strictsource1/2vs0/2. CarbonImage011 loses1signatureendpointpixel,Image001title/date complete; control loses5or7Image011pixels under declaredround/floorpolicy..."
+          "source_id": "100",
+          "summary": "2026-11-27 native credential absent. 2026-12-01 exact OpenRouter liquid/d1.3-ultra-20261130 catalog-listed but documented router wire cannot return the required variable-length typed image boxes. No authenticated prob..."
         }
       }
     },

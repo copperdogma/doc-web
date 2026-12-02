@@ -1338,6 +1338,21 @@ evals:
         metrics: {provider_cap_usd: 18, campaign_known_usd: 0.2698135, campaign_unknown_reserved_usd: 0.31476}
         note: "Image011 bounded .960 vsGemini.9752 tolerant; fixedXYXY10lost intermediatepixels. Actualgenuineassistedhighresrecipe loses740endpointdarkpixels andincludesprintedcaptions; rejecttestedassistedpath, nofull13/titleclaim. Attempt094/Story272; evidence docs/evals/evidence/094-hydrogen/summary.json. No defaults/commit/push."
     attempts:
+      - id: "100"
+        date: 2026-11-27
+        status: inconclusive
+        approach: "Scout 122 native Liquid d1.3-ultra illustration geometry access check"
+        note: >-
+          2026-11-27 native credential absent. 2026-12-01 exact OpenRouter
+          liquid/d1.3-ultra-20261130 catalog-listed but documented router wire
+          cannot return the required variable-length typed image boxes. No
+          authenticated probe or provider request. Reliability, capability,
+          and per-task economics unmeasured. US$0 actual and outstanding of
+          US$2.00. Retain the maintained Gemini geometry control. Evidence:
+          docs/evals/attempts/100-d13-ultra-geometry-access-stop.md.
+        retry_when:
+          - condition: dependency-available
+            note: "An authorized exact route with documented variable-length typed image boxes, verified pricing and spend admission, and confirmed fixture eligibility."
       - id: "089"
         date: 2026-11-10
         status: completed
