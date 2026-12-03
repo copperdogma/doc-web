@@ -1,0 +1,161 @@
+{
+  "controls": {
+    "gemini-4-hydrogen": {
+      "status": 200,
+      "identity": "models/gemini-4-hydrogen",
+      "methods": [
+        "generateContent",
+        "countTokens",
+        "batchGenerateContent"
+      ]
+    },
+    "gemini-3.8-flash": {
+      "status": 200,
+      "identity": "models/gemini-3.8-flash",
+      "methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    "gemini-3-flash-preview": {
+      "status": 200,
+      "identity": "models/gemini-3-flash-preview",
+      "methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    }
+  },
+  "counts": {
+    "ocr-barney-hydrogen": {
+      "status": 200,
+      "count": 2103,
+      "digest": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "admitted": true
+    },
+    "ocr-barney-flash": {
+      "status": 200,
+      "count": 2029,
+      "digest": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "admitted": true
+    },
+    "ocr-alverson-hydrogen": {
+      "status": 200,
+      "count": 2103,
+      "digest": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701",
+      "admitted": true
+    },
+    "ocr-alverson-flash": {
+      "status": 200,
+      "count": 2048,
+      "digest": "d636ebf258cf1e993cd60bc1691a29c41676f7edc97f7889ec210ddc92189e4d",
+      "admitted": true
+    },
+    "ocr-wills-hydrogen": {
+      "status": 200,
+      "count": 2103,
+      "digest": "b83ad78b27aa75eedbc61b691dc05c644b642e5c33a5756a2facd90e62e415a9",
+      "admitted": true
+    },
+    "ocr-wills-flash": {
+      "status": 200,
+      "count": 2022,
+      "digest": "e286676c7a24b22f2620d3be972950e9e5cf1811c18e3c1f9f427e9ea06b8dfa",
+      "admitted": true
+    },
+    "runtime-12-control-detector-4": {
+      "status": 200,
+      "count": 1795,
+      "digest": "c3239d023e9a7439ac0a5b7a3dfffc381333918ed9bdb49b885735f1acd8c20d",
+      "admitted": true
+    },
+    "runtime-12-control-caption-1": {
+      "status": 200,
+      "count": 1302,
+      "digest": "d07180467cf1c95a0eb6e12998e97d9f6a29e1db9d14ec71d551159a08dfef6d",
+      "admitted": true
+    },
+    "runtime-12-control-caption-2": {
+      "status": 200,
+      "count": 1302,
+      "digest": "b8c4381b8d4643bd8d0dcbf0854e7f32f202956cb580c01b8b6ed13948733a80",
+      "admitted": true
+    },
+    "runtime-12-control-caption-3": {
+      "status": 200,
+      "count": 1302,
+      "digest": "311aefecd035b0dffc0cc425f59467f7a10c4c96c1cd8d9bf41d7382427cb201",
+      "admitted": true
+    },
+    "runtime-12-control-caption-4": {
+      "status": 200,
+      "count": 1302,
+      "digest": "fae751f585c6e62797112ce67a625198a58872ae5143cb4c34225f12a98336b6",
+      "admitted": true
+    },
+    "runtime-122-control-detector-3": {
+      "status": 200,
+      "count": 1774,
+      "digest": "b37984917ea1510f4bbe98ec7db1356d7d2f8617185a1abee6937d3292db3b3a",
+      "admitted": true
+    },
+    "runtime-122-control-caption-1": {
+      "status": 200,
+      "count": 1281,
+      "digest": "ac340ba820c8ce65cd3908e5b8e080781590adcfc6689eda5cd95c4f8824a505",
+      "admitted": true
+    },
+    "runtime-122-control-caption-2": {
+      "status": 200,
+      "count": 1281,
+      "digest": "3ae8f4bc17de384ef136dcd8d145576a9b7bb7eb28443771a4dd73a0f3f49eb7",
+      "admitted": true
+    },
+    "runtime-122-control-caption-3": {
+      "status": 200,
+      "count": 1281,
+      "digest": "547781084edde43880313c8efeb40e1c8d9020294827d343f30051e987d044a1",
+      "admitted": true
+    }
+  },
+  "google_price_page_status": 301,
+  "key_status": 200,
+  "endpoints_status": 200,
+  "zdr_status": 200,
+  "exact_route": {
+    "name": "PrimeIntellect | z-ai/glm-5.4-20261202",
+    "tag": "primeintellect",
+    "pricing": {
+      "prompt": "0.0000012",
+      "completion": "0.000004",
+      "input_cache_read": "0.0000001",
+      "discount": 0
+    },
+    "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "response_format",
+      "structured_outputs",
+      "tools",
+      "tool_choice",
+      "logprobs",
+      "top_logprobs",
+      "reasoning_effort"
+    ],
+    "context_length": 1048576,
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null
+  },
+  "zdr_match": {
+    "model_id": "z-ai/glm-5.4",
+    "tag": "primeintellect",
+    "safety_retention": false
+  }
+}

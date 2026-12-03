@@ -1,0 +1,35 @@
+{
+  "paid_calls": 7,
+  "provider_usd": 0.1782516,
+  "accounted_nanousd": 179402618,
+  "unknown_nanousd": 0,
+  "shared_caption_receipts": 1,
+  "crop_hashes": {
+    "candidate": [
+      "62446e4c6d838621db8cce6962a9d792e7ea4f32a7f2db57310f3674a22083d9",
+      "ea38608313e712aebe40ec02527e60c06458e882e6375aab58bbc548258f0b7d",
+      "2c8b13c9f435659f4253830f6d20f431bda9b0191c4a71fb15865af0576c6da4",
+      "ab3b72990670baeec55e83548014f6fb0c00f7d0dec6ee76440e08a8c723acea"
+    ],
+    "control": [
+      "0c278ee8e646d42d04fd0b8a3e109bf06325499bc75ad6cac6ab5c24f371a342",
+      "d387a2e85d3e6d2c18babd0e2d6804bda2dec6ab8103d1cd12e12a77e911ee70",
+      "979aea17f322250d38e2c2afa03fed60aec61cbbfe0609be80265284039c0923",
+      "0423d9e8734dcd69b714d6d4dcc8a6ea6e21b484369ea11da0db54569cea9ba6"
+    ],
+    "candidate-replay": [
+      "62446e4c6d838621db8cce6962a9d792e7ea4f32a7f2db57310f3674a22083d9",
+      "ea38608313e712aebe40ec02527e60c06458e882e6375aab58bbc548258f0b7d",
+      "2c8b13c9f435659f4253830f6d20f431bda9b0191c4a71fb15865af0576c6da4",
+      "ab3b72990670baeec55e83548014f6fb0c00f7d0dec6ee76440e08a8c723acea"
+    ]
+  },
+  "tests_passed": 27,
+  "signed_runtime_caps": "not applicable; provider and ledger bounds verified",
+  "ruff": "pass",
+  "compile": "pass",
+  "methodology_graph": "checked",
+  "replay_transport": "macOS deny-network, original owner driver and matching crop image hashes",
+  "credential_cleanup": "Existing owner-managed DOC_WEB_OPENROUTER_API_KEY and DOC_WEB_GEMINI_API_KEY through primary dotenv and normal wrapper. Temporary injection unused. Isolated .env absent.",
+  "source_network": "free native provider count requests and OpenRouter read-only key/route queries preserved in preflight.json; seven inference requests are exclusively inside closed lane wallets"
+}

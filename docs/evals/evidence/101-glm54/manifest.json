@@ -1,0 +1,295 @@
+{
+  "remote_base": "1d61817076e0fd425b1699114656289edeab50ca",
+  "owner": "Doc Web",
+  "branch": "codex/glm54-20261203-doc-web",
+  "worktree": "/Users/cam/.codex/worktrees/glm54-20261203/doc-web",
+  "worktree_disposition": "Retained with sealed ignored evidence; no commit, push, activation, or credential injection.",
+  "raw_artifacts": {
+    "output/fixtures/scout124-glm54/loc-wills.jpg": {
+      "size_bytes": 114594,
+      "sha256": "5ba0e3cde1eb6c09e275809a8410c7b5f5ee170f2088c60a6bf494ea331b6157"
+    },
+    "output/fixtures/scout124-glm54/ocr-alverson-flash.request.json": {
+      "size_bytes": 568176,
+      "sha256": "d636ebf258cf1e993cd60bc1691a29c41676f7edc97f7889ec210ddc92189e4d"
+    },
+    "output/fixtures/scout124-glm54/ocr-alverson-glm.request.json": {
+      "size_bytes": 568449,
+      "sha256": "e237146a9772267be6d409d40447729e395274d733f21515c31d371e3a615506"
+    },
+    "output/fixtures/scout124-glm54/ocr-alverson-hydrogen.request.json": {
+      "size_bytes": 568202,
+      "sha256": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-flash.answer.txt": {
+      "size_bytes": 1517,
+      "sha256": "e7caf230ab4b535228cdd92f1499f0e3cc26949e4f96328a64a9f4efe40a8bb7"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-flash.request.json": {
+      "size_bytes": 204560,
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-flash.response.json": {
+      "size_bytes": 17443,
+      "sha256": "a74b877de9192fd557003a78370a6c8754419a3ae0e8aebd6226a553392b4881"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-glm.answer.txt": {
+      "size_bytes": 1504,
+      "sha256": "6a77a7f0a9d5e4dc3f6bac7ac3ba97b241e6f00f241acb881c54cea9b01afc82"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-glm.generation-pending-0.json": {
+      "size_bytes": 91,
+      "sha256": "19562be02ea112f4c5d1099bfe4343ca9bc2cfacbab2c4ea0a1f45b9f8094929"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-glm.generation-pending-1.json": {
+      "size_bytes": 91,
+      "sha256": "19562be02ea112f4c5d1099bfe4343ca9bc2cfacbab2c4ea0a1f45b9f8094929"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-glm.generation-pending-2.json": {
+      "size_bytes": 91,
+      "sha256": "19562be02ea112f4c5d1099bfe4343ca9bc2cfacbab2c4ea0a1f45b9f8094929"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-glm.generation.json": {
+      "size_bytes": 1437,
+      "sha256": "19c2bf25f6aa8c61d658b923e5beec745646176393a63be5322009af5546c963"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-glm.request.json": {
+      "size_bytes": 204833,
+      "sha256": "1f54ee70a3d193d4533eb3f5186652cdf7ed4205992825713414ca4c788dbb46"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-glm.response.json": {
+      "size_bytes": 12804,
+      "sha256": "81660d3a48817144cd197330d940a3600ee881a77c1e3e826f82118a48c16ca6"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-hydrogen.answer.txt": {
+      "size_bytes": 1503,
+      "sha256": "4da51b810d5caab916c0ecb27e7b58be854e25314d77e6c3b51bd4edf88c142a"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-hydrogen.request.json": {
+      "size_bytes": 204586,
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0"
+    },
+    "output/fixtures/scout124-glm54/ocr-barney-hydrogen.response.json": {
+      "size_bytes": 44350,
+      "sha256": "66e740cff3f1968bb1f23569600e3d310737e27671f2b0981f581aae232dec53"
+    },
+    "output/fixtures/scout124-glm54/ocr-wills-flash.request.json": {
+      "size_bytes": 156400,
+      "sha256": "e286676c7a24b22f2620d3be972950e9e5cf1811c18e3c1f9f427e9ea06b8dfa"
+    },
+    "output/fixtures/scout124-glm54/ocr-wills-glm.request.json": {
+      "size_bytes": 156673,
+      "sha256": "12c32de03147e5cded47c5b005441e8af1464bf3ba24b0ffe91a19d123a87076"
+    },
+    "output/fixtures/scout124-glm54/ocr-wills-hydrogen.request.json": {
+      "size_bytes": 156426,
+      "sha256": "b83ad78b27aa75eedbc61b691dc05c644b642e5c33a5756a2facd90e62e415a9"
+    },
+    "output/fixtures/scout124-glm54/openrouter.openapi.json": {
+      "size_bytes": 3324787,
+      "sha256": "5b259f7e010fb8b4836ba0d3f9e7063ad602f1a14dd8eccc4c8674036bc6ed4d"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-candidate-detector-4.answer.txt": {
+      "size_bytes": 1612,
+      "sha256": "a47a219fc64e2115029b8ba50376121b76c1a72e0bc00cba4410fe38477652af"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-candidate-detector-4.generation-pending-0.json": {
+      "size_bytes": 91,
+      "sha256": "26af4a0e6c94f6e87bab8b860f5da4f7c253e4b82d26b798b719f742ca83b3f1"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-candidate-detector-4.generation-pending-1.json": {
+      "size_bytes": 91,
+      "sha256": "26af4a0e6c94f6e87bab8b860f5da4f7c253e4b82d26b798b719f742ca83b3f1"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-candidate-detector-4.generation-pending-2.json": {
+      "size_bytes": 91,
+      "sha256": "26af4a0e6c94f6e87bab8b860f5da4f7c253e4b82d26b798b719f742ca83b3f1"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-candidate-detector-4.generation.json": {
+      "size_bytes": 1436,
+      "sha256": "8022378e9104d067137bba5dda831604e942607b65dfa43ce01fa6c19282750b"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-candidate-detector-4.request.json": {
+      "size_bytes": 1501184,
+      "sha256": "7a8d4c16d84c5f067167b4afba7c3c81f6e2991e4822548fd6d13d27398d98ba"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-candidate-detector-4.response.json": {
+      "size_bytes": 3523,
+      "sha256": "b016269f8d142d6784d6c7484a1dd13220aa01745b224bf42081e3038bb9cb75"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-control-caption-1.request.json": {
+      "size_bytes": 1497599,
+      "sha256": "d07180467cf1c95a0eb6e12998e97d9f6a29e1db9d14ec71d551159a08dfef6d"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-control-caption-2.request.json": {
+      "size_bytes": 1497599,
+      "sha256": "b8c4381b8d4643bd8d0dcbf0854e7f32f202956cb580c01b8b6ed13948733a80"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-control-caption-3.request.json": {
+      "size_bytes": 1497599,
+      "sha256": "311aefecd035b0dffc0cc425f59467f7a10c4c96c1cd8d9bf41d7382427cb201"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-control-caption-4.answer.txt": {
+      "size_bytes": 270,
+      "sha256": "88cf4f629aa68cccb0f30fc9155e245617d55256bceee24b190e0da920f684c0"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-control-caption-4.request.json": {
+      "size_bytes": 1497599,
+      "sha256": "fae751f585c6e62797112ce67a625198a58872ae5143cb4c34225f12a98336b6"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-control-caption-4.response.json": {
+      "size_bytes": 16417,
+      "sha256": "074b31befa4974d4c172f840ddbe6e34a2876f0270e9383f6457d3259c4b7cd4"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-control-detector-4-recovery.answer.txt": {
+      "size_bytes": 1551,
+      "sha256": "b119c5320ed29028fdfb13bf4af2c63bd3729e3b3b895fa09ea2320454667b2f"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-control-detector-4-recovery.response.json": {
+      "size_bytes": 23971,
+      "sha256": "b59769330bc1d4247e8bc31135e21258e464895ade20de9a83f135fc67e04c59"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-control-detector-4.answer.txt": {
+      "size_bytes": 1215,
+      "sha256": "6debb7301073fe31bd7cb795923e2aa38a418e7c4caa6bfb6f69d61e39432368"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-control-detector-4.request.json": {
+      "size_bytes": 1499717,
+      "sha256": "c3239d023e9a7439ac0a5b7a3dfffc381333918ed9bdb49b885735f1acd8c20d"
+    },
+    "output/fixtures/scout124-glm54/runtime-12-control-detector-4.response.json": {
+      "size_bytes": 28473,
+      "sha256": "1d6ef2dda2adf068e8b1ace49dda6db501568280f89e72aabef01f766204f0eb"
+    },
+    "output/fixtures/scout124-glm54/runtime-122-candidate-detector-3.request.json": {
+      "size_bytes": 9782699,
+      "sha256": "f7588f2c26db1d9c9ceda9f16f6392b87a1ed2a941b650bda323c1f4f3cb1570"
+    },
+    "output/fixtures/scout124-glm54/runtime-122-control-caption-1.request.json": {
+      "size_bytes": 9779114,
+      "sha256": "ac340ba820c8ce65cd3908e5b8e080781590adcfc6689eda5cd95c4f8824a505"
+    },
+    "output/fixtures/scout124-glm54/runtime-122-control-caption-2.request.json": {
+      "size_bytes": 9779114,
+      "sha256": "3ae8f4bc17de384ef136dcd8d145576a9b7bb7eb28443771a4dd73a0f3f49eb7"
+    },
+    "output/fixtures/scout124-glm54/runtime-122-control-caption-3.request.json": {
+      "size_bytes": 9779114,
+      "sha256": "547781084edde43880313c8efeb40e1c8d9020294827d343f30051e987d044a1"
+    },
+    "output/fixtures/scout124-glm54/runtime-122-control-detector-3.request.json": {
+      "size_bytes": 9781232,
+      "sha256": "b37984917ea1510f4bbe98ec7db1356d7d2f8617185a1abee6937d3292db3b3a"
+    },
+    "output/fixtures/scout124-glm54/scout124-glm54-crop-p12-candidate-pixels.json": {
+      "size_bytes": 1322,
+      "sha256": "07a81ceb2487986d073f9a08692945b6537523679f7153ee67ab932efcb89a43"
+    },
+    "output/fixtures/scout124-glm54/scout124-glm54-crop-p12-control-replay-pixels.json": {
+      "size_bytes": 1451,
+      "sha256": "ca04c77135ef93603e4a4526c44016f674ee074995896349813cea33606578fc"
+    },
+    "output/fixtures/scout124-glm54/verified-replay.log": {
+      "size_bytes": 3905,
+      "sha256": "ac7397203ad4c234ab4f9b2e3f178762f9a0bd83a018c85334cba4023a52ded6"
+    },
+    "output/fixtures/scout124-glm54/producing-code/1872b528781d8618ab3b10d34592d7d789cf6df06db4277d2a136cd9c3f80cf6-scout124_crop_runtime.py": {
+      "size_bytes": 3832,
+      "sha256": "1872b528781d8618ab3b10d34592d7d789cf6df06db4277d2a136cd9c3f80cf6"
+    },
+    "output/fixtures/scout124-glm54/producing-code/dd73608f0ab4010b91d76cf5317fd76bfc9b22dcb63b794463d51bc95de2cde8-scout124_docweb.py": {
+      "size_bytes": 22362,
+      "sha256": "dd73608f0ab4010b91d76cf5317fd76bfc9b22dcb63b794463d51bc95de2cde8"
+    },
+    "output/fixtures/scout124-glm54/runtime/candidate-p12.yaml": {
+      "size_bytes": 2046,
+      "sha256": "637fa780d74b7c1a9d99969a61c440e9e2051e14207710fed462914a2fc3029b"
+    },
+    "output/fixtures/scout124-glm54/runtime/candidate.yaml": {
+      "size_bytes": 2025,
+      "sha256": "930e47dc76e084c86b4431698a1196f7cc9281141a3a7289346dea3898da4fa9"
+    },
+    "output/fixtures/scout124-glm54/runtime/control-p12.yaml": {
+      "size_bytes": 1971,
+      "sha256": "f365b8dc52fa160417bc2743629a3fa89fabe0f7bb9760bcf38608e100b73384"
+    },
+    "output/fixtures/scout124-glm54/runtime/control.yaml": {
+      "size_bytes": 1950,
+      "sha256": "24fa5940667c3ca0189d0fb605a3479ca8b91bf1731c1e25ae969bbc3ddb035a"
+    },
+    "output/fixtures/scout124-glm54/runtime/guided_with_meta_provenance.py": {
+      "size_bytes": 240157,
+      "sha256": "f0e5a2667ff25240fed81f595f19669a2fe72d832435f1ff4db0e3267c20da6c"
+    },
+    "output/fixtures/scout124-glm54/runtime/pages_html.jsonl": {
+      "size_bytes": 2761,
+      "sha256": "b154d523ad97ace1d661f9093c01a18cd6d11393a730d7d6577ce4e7b08fee70"
+    },
+    "output/fixtures/scout124-glm54/runtime/registry.yaml": {
+      "size_bytes": 19653,
+      "sha256": "d44f253a9292953dbc966afb7eeff70ffedf0da8481ed0844cdc75caabd546d2"
+    },
+    "output/runs/scout124-glm54-crop-p12-candidate/02_crop_illustrations_guided_v1/images/page-012-000.jpg": {
+      "size_bytes": 145834,
+      "sha256": "62446e4c6d838621db8cce6962a9d792e7ea4f32a7f2db57310f3674a22083d9"
+    },
+    "output/runs/scout124-glm54-crop-p12-candidate/02_crop_illustrations_guided_v1/images/page-012-001.jpg": {
+      "size_bytes": 219714,
+      "sha256": "ea38608313e712aebe40ec02527e60c06458e882e6375aab58bbc548258f0b7d"
+    },
+    "output/runs/scout124-glm54-crop-p12-candidate/02_crop_illustrations_guided_v1/images/page-012-002.jpg": {
+      "size_bytes": 64567,
+      "sha256": "2c8b13c9f435659f4253830f6d20f431bda9b0191c4a71fb15865af0576c6da4"
+    },
+    "output/runs/scout124-glm54-crop-p12-candidate/02_crop_illustrations_guided_v1/images/page-012-003.jpg": {
+      "size_bytes": 68617,
+      "sha256": "ab3b72990670baeec55e83548014f6fb0c00f7d0dec6ee76440e08a8c723acea"
+    },
+    "output/runs/scout124-glm54-crop-p12-candidate/02_crop_illustrations_guided_v1/illustration_manifest.jsonl": {
+      "size_bytes": 6172,
+      "sha256": "1014baa9fa7bad18c3eb5fc099296f066ada9c5a4a9d7dad809e143f9890eed2"
+    },
+    "output/runs/scout124-glm54-crop-p12-control-replay/02_crop_illustrations_guided_v1/images/page-012-000.jpg": {
+      "size_bytes": 143906,
+      "sha256": "0c278ee8e646d42d04fd0b8a3e109bf06325499bc75ad6cac6ab5c24f371a342"
+    },
+    "output/runs/scout124-glm54-crop-p12-control-replay/02_crop_illustrations_guided_v1/images/page-012-001.jpg": {
+      "size_bytes": 241862,
+      "sha256": "d387a2e85d3e6d2c18babd0e2d6804bda2dec6ab8103d1cd12e12a77e911ee70"
+    },
+    "output/runs/scout124-glm54-crop-p12-control-replay/02_crop_illustrations_guided_v1/images/page-012-002.jpg": {
+      "size_bytes": 116776,
+      "sha256": "979aea17f322250d38e2c2afa03fed60aec61cbbfe0609be80265284039c0923"
+    },
+    "output/runs/scout124-glm54-crop-p12-control-replay/02_crop_illustrations_guided_v1/images/page-012-003.jpg": {
+      "size_bytes": 68403,
+      "sha256": "0423d9e8734dcd69b714d6d4dcc8a6ea6e21b484369ea11da0db54569cea9ba6"
+    },
+    "output/runs/scout124-glm54-crop-p12-control-replay/02_crop_illustrations_guided_v1/illustration_manifest.jsonl": {
+      "size_bytes": 5608,
+      "sha256": "b4f1a7815682ae6c95e26aaa6ea82da16b9de2719e127e43c616136372fe2c4f"
+    },
+    "output/runs/scout124-glm54-crop-p12-candidate-replay/02_crop_illustrations_guided_v1/images/page-012-000.jpg": {
+      "size_bytes": 145834,
+      "sha256": "62446e4c6d838621db8cce6962a9d792e7ea4f32a7f2db57310f3674a22083d9"
+    },
+    "output/runs/scout124-glm54-crop-p12-candidate-replay/02_crop_illustrations_guided_v1/images/page-012-001.jpg": {
+      "size_bytes": 219714,
+      "sha256": "ea38608313e712aebe40ec02527e60c06458e882e6375aab58bbc548258f0b7d"
+    },
+    "output/runs/scout124-glm54-crop-p12-candidate-replay/02_crop_illustrations_guided_v1/images/page-012-002.jpg": {
+      "size_bytes": 64567,
+      "sha256": "2c8b13c9f435659f4253830f6d20f431bda9b0191c4a71fb15865af0576c6da4"
+    },
+    "output/runs/scout124-glm54-crop-p12-candidate-replay/02_crop_illustrations_guided_v1/images/page-012-003.jpg": {
+      "size_bytes": 68617,
+      "sha256": "ab3b72990670baeec55e83548014f6fb0c00f7d0dec6ee76440e08a8c723acea"
+    },
+    "output/runs/scout124-glm54-crop-p12-candidate-replay/02_crop_illustrations_guided_v1/illustration_manifest.jsonl": {
+      "size_bytes": 6207,
+      "sha256": "f50800b24420b83e58a49b0349d955df6aafd9e419fac5b0e1ac1e600f190040"
+    }
+  },
+  "code_custody": "Producing scripts are kept separately from syntax-only final lint and reproducible provenance-annotation cleanup. Exact output-stage source is separately hashed. Candidate inherited fixture plumbing logs the placeholder Gemini label before parsing; the stamped artifact binds the exact GLM receipt/model/provider.",
+  "verification": "/Users/cam/miniconda3/bin/python benchmarks/scripts/scout124_docweb_verify.py"
+}

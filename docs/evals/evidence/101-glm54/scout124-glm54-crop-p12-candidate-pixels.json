@@ -1,0 +1,50 @@
+{
+  "manifest": "output/runs/scout124-glm54-crop-p12-candidate/02_crop_illustrations_guided_v1/illustration_manifest.jsonl",
+  "source_sha256": "2246934ed6dc9fcc2531ca4fa2d0913bbd5fca99eeea40093ce9de623f819265",
+  "dimensions": [
+    5100,
+    6600
+  ],
+  "boxes_normalized_xyxy": [
+    [
+      0.3749019607843137,
+      0.075,
+      0.5850980392156863,
+      0.205
+    ],
+    [
+      0.12,
+      0.68,
+      0.39,
+      0.86
+    ],
+    [
+      0.4349019607843137,
+      0.715,
+      0.7349019607843137,
+      0.775
+    ],
+    [
+      0.44,
+      0.808030303030303,
+      0.6650980392156862,
+      0.8563636363636363
+    ]
+  ],
+  "final_crop_geometry": {
+    "pass": false,
+    "score": 0.4332,
+    "reason": "box_count=0.00 (4/2) | iou_mean=0.549 | iou_min=0.292 | coverage=0.564 | total=0.433 | matches=[pred[0]<->gold[0] IoU=0.807, pred[1]<->gold[1] IoU=0.292, +2 extra predicted]"
+  },
+  "geometry_limit": "Descriptive only: maintained no-hints benchmark grouping differs from assisted final crop count.",
+  "integral_roi_loss": {
+    "upper_logo_lettering_date": 24254,
+    "lower_seal": 131474,
+    "top_signature_baseline_endpoint": 444,
+    "bottom_signature_baseline_endpoint": 296
+  },
+  "nonintegral_caption_pixels_inside": {
+    "printed_minister_caption": 0,
+    "printed_minister_in_charge_caption": 0
+  }
+}

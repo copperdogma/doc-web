@@ -46,7 +46,7 @@ evals:
     pipeline_stage: extract
     runner: custom
     command: "PYTHONPATH=. python benchmarks/scripts/run_literal_table_fidelity.py --manifest output/story244-eval/development.json --out output/story244-eval/fresh --variant literal"
-    story_refs: ["245", "253", "254", "255", "257", "258", "263", "264", "265", "267", "272", "273", "274"]
+    story_refs: ["245", "253", "254", "255", "257", "258", "263", "264", "265", "267", "272", "273", "274", "277"]
     category_refs: ["spec:2", "spec:3", "spec:6"]
     spec_refs: ["spec:2.1", "spec:2.2", "spec:3.1", "spec:6"]
     compromise_refs: ["C1", "C3", "C6"]
@@ -56,6 +56,10 @@ evals:
       silent_substitutions: 0
       harmful_control_changes: 0
     scores:
+      - model: "z-ai/glm-5.4-20261202 PrimeIntellect low/32768 Scout124"
+        measured: "2026-12-03"
+        metrics: {candidate_calls: 0, control_calls: 0, cost_usd: 0}
+        note: "Attempt101/Story277. Defer at admission: no exact original-image/schema predispatch counter or billed-input reconciliation under canonical 26000 input guard. Retain Sol 6.2, quality unmeasured."
       - model: "gpt-6.2-sol native medium/32768 Scout117"
         measured: "2026-11-17"
         git_sha: "0a9dc605+attempt098-uncommitted"
@@ -380,7 +384,7 @@ evals:
     config: benchmarks/tasks/image-crop-extraction.yaml
     scorer: benchmarks/scorers/image_crop_scorer.py
     golden: benchmarks/golden/
-    story_refs: ["133", "183", "207", "226", "232", "235", "236", "237", "238", "239", "249", "257", "258", "263", "264", "265", "267", "272", "273", "274", "275"]
+    story_refs: ["133", "183", "207", "226", "232", "235", "236", "237", "238", "239", "249", "257", "258", "263", "264", "265", "267", "272", "273", "274", "275", "277"]
     category_refs: ["spec:4", "spec:8"]
     compromise_refs: ["C4"]
     spec_compromise: C4
@@ -405,6 +409,10 @@ evals:
         evidence_status: fresh-bounded-detector-publication-unqualified
         note: Frozen fresh same-source detector ranking Sol, Luna, Gemini. Page safety/publication
           gates remain failed; runtime retained. See Attempt044 and tracked crop sheets.
+      - model: "z-ai/glm-5.4-20261202 PrimeIntellect high/32768 Scout124"
+        measured: "2026-12-03"
+        metrics: {actual_driver_pairs: 1, candidate_logo_missing_dark_pixels: 24254, candidate_seal_missing_dark_pixels: 131474, candidate_signature_endpoint_missing_dark_pixels: 740, control_missing_dark_pixels_total: 999, control_printed_caption_dark_pixels_retained: 26308, candidate_cost_usd: 0.0131668, candidate_latency_ms: 6721.34}
+        note: "Attempt101/Story277. Original Image011 with genuine shared caption and actual Paddle cleanup. Reject tested source gate; retain Flash preview/manual review. Control recovered in one exact-wire format retry, retaining the first production-parser failure. Portrait/full13 unmeasured."
       - model: "gemini-4-neon native HIGH/32768 Scout119"
         measured: "2026-11-18"
         git_sha: "4376bb7+attempt099-uncommitted"
@@ -4243,7 +4251,7 @@ evals:
     command: "python benchmarks/scripts/run_handwritten_notes_eval.py --image-recipe configs/recipes/recipe-images-ocr-html-handwritten-notes-gemini-rescue.yaml --pdf-recipe configs/recipes/recipe-pdf-ocr-html-handwritten-notes-gemini-rescue.yaml --image-case-id image-handwritten-rescue --pdf-case-id pdf-handwritten-rescue --instrument --output benchmarks/results/handwritten-notes-story189-real-expanded.json"
     scorer: benchmarks/scorers/handwritten_notes_transcription.py
     golden: benchmarks/golden/handwritten-notes/corpus.json
-    story_refs: ["179", "182", "185", "186", "189", "191", "192", "208", "230", "238", "239", "249", "257", "258", "263", "264", "265", "267", "272", "273", "274", "275"]
+    story_refs: ["179", "182", "185", "186", "189", "191", "192", "208", "230", "238", "239", "249", "257", "258", "263", "264", "265", "267", "272", "273", "274", "275", "277"]
     category_refs: ["spec:1", "spec:2", "spec:8"]
     compromise_refs: []
 
@@ -4253,6 +4261,10 @@ evals:
       note: "The target still marks the desired passing bar, but the widened default corpus now includes two real handwritten fixtures that the maintained rescue seam does not clear."
 
     scores:
+      - model: "z-ai/glm-5.4-20261202 PrimeIntellect high/32768 Scout124"
+        measured: "2026-12-03"
+        metrics: {candidate_barney_ratio: 0.896974, hydrogen_barney_ratio: 0.988481, gemini38_barney_ratio: 0.982418, candidate_cost_usd: 0.0077608, latency_ms: 6979.75}
+        note: "Attempt101/Story277. Exact original public LOC Barney and first-line metadata/HTML contract. Literal substitutions miss .99; retain reviewed Hydrogen lane. Alverson/independent LOC confirmation gated off."
       - model: "gemini-4-neon native HIGH/32768 Scout119"
         measured: "2026-11-18"
         git_sha: "4376bb7+attempt099-uncommitted"

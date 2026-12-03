@@ -1,0 +1,24 @@
+{
+  "source": "https://openrouter.ai/openapi.json",
+  "source_sha256": "5b259f7e010fb8b4836ba0d3f9e7063ad602f1a14dd8eccc4c8674036bc6ed4d",
+  "path_count": 135,
+  "related_paths": [
+    "/chat/completions",
+    "/generation",
+    "/generation/content",
+    "/generation/feedback",
+    "/models/count",
+    "/oauth/token",
+    "/presets/{slug}/chat/completions",
+    "/presets/{slug}/responses",
+    "/responses"
+  ],
+  "decisions": [
+    "No published exact multimodal token-count route for this pinned Chat Completions request. Model count refers to catalog entries, and generation usage is postdispatch.",
+    "Prime Intellect public inference documentation describes a standard completion endpoint and returned usage; no exact predispatch native vision tokenizer verified for this route.",
+    "The canonical Doc Web table reader requires the exact original request count before paid dispatch, a 26000 ceiling, and exact agreement with billed input. Generic estimates, posthoc usage, and full-context billing reservations do not satisfy it.",
+    "Zero table lane requests or reservations. Keep canonical GPT-6.2 Sol. Reopen on a demonstrated equivalent original-image predispatch counter that reconciles to billed input."
+  ],
+  "owner_gate": "modules/common/table_source_review.py",
+  "prime_documentation": "https://www.primeintellect.ai/inference"
+}

@@ -257,7 +257,8 @@
           "272",
           "273",
           "274",
-          "275"
+          "275",
+          "277"
         ],
         "adr_ids": [
           "ADR-001",
@@ -427,7 +428,8 @@
           "272",
           "273",
           "274",
-          "275"
+          "275",
+          "277"
         ],
         "adr_ids": [],
         "eval_ids": [
@@ -573,7 +575,8 @@
           "272",
           "273",
           "274",
-          "275"
+          "275",
+          "277"
         ],
         "adr_ids": [
           "ADR-001",
@@ -755,7 +758,8 @@
           "272",
           "273",
           "274",
-          "275"
+          "275",
+          "277"
         ],
         "adr_ids": [
           "ADR-002"
@@ -1013,7 +1017,8 @@
           "272",
           "273",
           "274",
-          "275"
+          "275",
+          "277"
         ],
         "eval_ids": [
           "literal-table-fidelity",
@@ -1098,7 +1103,8 @@
             "272",
             "273",
             "274",
-            "275"
+            "275",
+            "277"
           ],
           "eval_ids": [
             "literal-table-fidelity",
@@ -1150,7 +1156,8 @@
           "267",
           "272",
           "273",
-          "274"
+          "274",
+          "277"
         ],
         "eval_ids": [
           "literal-table-fidelity"
@@ -1205,7 +1212,8 @@
             "267",
             "272",
             "273",
-            "274"
+            "274",
+            "277"
           ],
           "eval_ids": [
             "literal-table-fidelity"
@@ -1383,7 +1391,8 @@
           "272",
           "273",
           "274",
-          "275"
+          "275",
+          "277"
         ],
         "eval_ids": [
           "image-crop-extraction",
@@ -1433,7 +1442,8 @@
             "272",
             "273",
             "274",
-            "275"
+            "275",
+            "277"
           ],
           "eval_ids": [
             "image-crop-extraction",
@@ -15868,6 +15878,72 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "277",
+      "title": "GLM-5.4 source fidelity evaluation",
+      "path": "docs/stories/story-277-glm54-source-fidelity.md",
+      "status": "Done",
+      "priority": "Medium",
+      "ideal_refs": [
+        "req:3",
+        "req:4",
+        "req:6"
+      ],
+      "spec_refs": [
+        "spec:2.1",
+        "spec:4.1",
+        "spec:4.2",
+        "spec:6"
+      ],
+      "decision_refs": [
+        "ADR-001",
+        "ADR-002"
+      ],
+      "adr_ids": [
+        "ADR-001",
+        "ADR-002"
+      ],
+      "depends_on": [],
+      "category_refs": [
+        "spec:2",
+        "spec:4",
+        "spec:6",
+        "spec:8"
+      ],
+      "compromise_refs": [
+        "C1",
+        "C4",
+        "C6"
+      ],
+      "input_coverage_refs": [
+        "handwritten-notes"
+      ],
+      "architecture_domains": [
+        "ocr_and_extraction"
+      ],
+      "roadmap_tags": [],
+      "blocker_summary": "",
+      "blocker_evidence": "",
+      "unblock_condition": "",
+      "last_work_log_entry": null,
+      "legacy_build_map_refs": "",
+      "metadata_source": "frontmatter",
+      "missing_frontmatter_keys": [],
+      "actionability": {
+        "source_kind": "story",
+        "source_id": "277",
+        "source_path": "docs/stories/story-277-glm54-source-fidelity.md",
+        "recommended_now": false,
+        "posture": "completed",
+        "why_now": "",
+        "last_relevant_action": {
+          "date": null,
+          "source_type": "story-status",
+          "source": "docs/stories/story-277-glm54-source-fidelity.md",
+          "summary": ""
+        }
+      }
     }
   ],
   "adrs": [
@@ -16014,7 +16090,8 @@
         "267",
         "272",
         "273",
-        "274"
+        "274",
+        "277"
       ],
       "compromise_refs": [
         "C1",
@@ -16029,6 +16106,16 @@
         "spec:8"
       ],
       "scores": [
+        {
+          "model": "z-ai/glm-5.4-20261202 PrimeIntellect low/32768 Scout124",
+          "measured": "2026-12-03",
+          "metrics": {
+            "candidate_calls": 0,
+            "control_calls": 0,
+            "cost_usd": 0
+          },
+          "note": "Attempt101/Story277. Defer at admission: no exact original-image/schema predispatch counter or billed-input reconciliation under canonical 26000 input guard. Retain Sol 6.2, quality unmeasured."
+        },
         {
           "model": "gpt-6.2-sol native medium/32768 Scout117",
           "measured": "2026-11-17",
@@ -16243,19 +16330,14 @@
         }
       ],
       "latest_score": {
-        "model": "gpt-6.2-sol native medium/32768 Scout117",
-        "measured": "2026-11-17",
-        "git_sha": "0a9dc605+attempt098-uncommitted",
+        "model": "z-ai/glm-5.4-20261202 PrimeIntellect low/32768 Scout124",
+        "measured": "2026-12-03",
         "metrics": {
-          "matched_pairs": 4,
-          "exact_clear_cells_per_arm": 56,
-          "mandatory_holds_per_arm": 2,
-          "candidate_total_usd": 0.061014,
-          "control_total_usd": 0.32317,
-          "candidate_mean_ms": 4337,
-          "control_mean_ms": 9837
+          "candidate_calls": 0,
+          "control_calls": 0,
+          "cost_usd": 0
         },
-        "note": "Canonical Sol source-only reader replaces older product readers. Independent20 source and real default-driver export/holds passed. Economics compared to executable older Astra. Attempt098/Story274."
+        "note": "Attempt101/Story277. Defer at admission: no exact original-image/schema predispatch counter or billed-input reconciliation under canonical 26000 input guard. Retain Sol 6.2, quality unmeasured."
       },
       "attempts": [
         {
@@ -16687,7 +16769,8 @@
         "272",
         "273",
         "274",
-        "275"
+        "275",
+        "277"
       ],
       "compromise_refs": [
         "C4"
@@ -16719,6 +16802,21 @@
           "result_file": "benchmarks/results/gpt6-image-rerun-20260927/gpt6-sol-detector-full.json",
           "evidence_status": "fresh-bounded-detector-publication-unqualified",
           "note": "Frozen fresh same-source detector ranking Sol, Luna, Gemini. Page safety/publication gates remain failed; runtime retained. See Attempt044 and tracked crop sheets."
+        },
+        {
+          "model": "z-ai/glm-5.4-20261202 PrimeIntellect high/32768 Scout124",
+          "measured": "2026-12-03",
+          "metrics": {
+            "actual_driver_pairs": 1,
+            "candidate_logo_missing_dark_pixels": 24254,
+            "candidate_seal_missing_dark_pixels": 131474,
+            "candidate_signature_endpoint_missing_dark_pixels": 740,
+            "control_missing_dark_pixels_total": 999,
+            "control_printed_caption_dark_pixels_retained": 26308,
+            "candidate_cost_usd": 0.0131668,
+            "candidate_latency_ms": 6721.34
+          },
+          "note": "Attempt101/Story277. Original Image011 with genuine shared caption and actual Paddle cleanup. Reject tested source gate; retain Flash preview/manual review. Control recovered in one exact-wire format retry, retaining the first production-parser failure. Portrait/full13 unmeasured."
         },
         {
           "model": "gemini-4-neon native HIGH/32768 Scout119",
@@ -17518,18 +17616,19 @@
         }
       ],
       "latest_score": {
-        "model": "gemini-4-neon native HIGH/32768 Scout119",
-        "measured": "2026-11-18",
-        "git_sha": "4376bb7+attempt099-uncommitted",
+        "model": "z-ai/glm-5.4-20261202 PrimeIntellect high/32768 Scout124",
+        "measured": "2026-12-03",
         "metrics": {
-          "original_assisted_pairs": 1,
-          "candidate_integral_roi_pixel_loss": 740,
-          "control_integral_roi_pixel_loss": 999,
-          "candidate_outside_caption_roi_dark_pixels": 26308,
-          "control_outside_caption_roi_dark_pixels": 26308,
-          "candidate_detector_cost_usd": 0.085404
+          "actual_driver_pairs": 1,
+          "candidate_logo_missing_dark_pixels": 24254,
+          "candidate_seal_missing_dark_pixels": 131474,
+          "candidate_signature_endpoint_missing_dark_pixels": 740,
+          "control_missing_dark_pixels_total": 999,
+          "control_printed_caption_dark_pixels_retained": 26308,
+          "candidate_cost_usd": 0.0131668,
+          "candidate_latency_ms": 6721.34
         },
-        "note": "Native original Image011 admitted. Actual assisted driver loses signature endpoint pixels and includes printed caption on both arms. Retain the current reviewed route. Portrait and full corpus unmeasured. Attempt099/Story275."
+        "note": "Attempt101/Story277. Original Image011 with genuine shared caption and actual Paddle cleanup. Reject tested source gate; retain Flash preview/manual review. Control recovered in one exact-wire format retry, retaining the first production-parser failure. Portrait/full13 unmeasured."
       },
       "attempts": [
         {
@@ -19568,7 +19667,8 @@
         "272",
         "273",
         "274",
-        "275"
+        "275",
+        "277"
       ],
       "compromise_refs": [],
       "category_refs": [
@@ -19581,6 +19681,18 @@
         "spec:8"
       ],
       "scores": [
+        {
+          "model": "z-ai/glm-5.4-20261202 PrimeIntellect high/32768 Scout124",
+          "measured": "2026-12-03",
+          "metrics": {
+            "candidate_barney_ratio": 0.896974,
+            "hydrogen_barney_ratio": 0.988481,
+            "gemini38_barney_ratio": 0.982418,
+            "candidate_cost_usd": 0.0077608,
+            "latency_ms": 6979.75
+          },
+          "note": "Attempt101/Story277. Exact original public LOC Barney and first-line metadata/HTML contract. Literal substitutions miss .99; retain reviewed Hydrogen lane. Alverson/independent LOC confirmation gated off."
+        },
         {
           "model": "gemini-4-neon native HIGH/32768 Scout119",
           "measured": "2026-11-18",
@@ -20006,16 +20118,16 @@
         }
       ],
       "latest_score": {
-        "model": "gemini-4-neon native HIGH/32768 Scout119",
-        "measured": "2026-11-18",
-        "git_sha": "4376bb7+attempt099-uncommitted",
+        "model": "z-ai/glm-5.4-20261202 PrimeIntellect high/32768 Scout124",
+        "measured": "2026-12-03",
         "metrics": {
-          "candidate_barney_ratio": 0.988125,
-          "hydrogen_barney_ratio": 0.987415,
-          "candidate_cost_usd": 0.141825,
-          "latency_ms": 87964
+          "candidate_barney_ratio": 0.896974,
+          "hydrogen_barney_ratio": 0.988481,
+          "gemini38_barney_ratio": 0.982418,
+          "candidate_cost_usd": 0.0077608,
+          "latency_ms": 6979.75
         },
-        "note": "Both exact served terminal runs miss the .99 threshold on matched public LOC Barney. Neon literal omissions and an added word fail source review. Retain reviewed Hydrogen configuration. Alverson and further confirmation unmeasured. Attempt099/Story275."
+        "note": "Attempt101/Story277. Exact original public LOC Barney and first-line metadata/HTML contract. Literal substitutions miss .99; retain reviewed Hydrogen lane. Alverson/independent LOC confirmation gated off."
       },
       "attempts": [
         {

@@ -1,0 +1,143 @@
+{
+  "closed": true,
+  "calls": [
+    {
+      "attempt": "runtime-12-candidate-detector-4",
+      "slot": "runtime-12-candidate-detector-4",
+      "model": "z-ai/glm-5.4-20261202",
+      "request_sha256": "7a8d4c16d84c5f067167b4afba7c3c81f6e2991e4822548fd6d13d27398d98ba",
+      "reservation": 1465779020,
+      "cost_nanousd": 13890974,
+      "state": "eligible",
+      "latency_ms": 6721.34,
+      "http": 200,
+      "response_sha256": "b016269f8d142d6784d6c7484a1dd13220aa01745b224bf42081e3038bb9cb75",
+      "provider_cost_usd": 0.0131668,
+      "served": {
+        "chat": "z-ai/glm-5.4",
+        "generation": "z-ai/glm-5.4-20261202",
+        "provider": "PrimeIntellect",
+        "upstream": null
+      },
+      "usage": {
+        "prompt_tokens": 8959,
+        "completion_tokens": 604,
+        "total_tokens": 9563,
+        "cost": 0.0131668,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0131668,
+          "upstream_inference_prompt_cost": 0.0107508,
+          "upstream_inference_completions_cost": 0.002416
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 118,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "attempt": "runtime-12-control-detector-4",
+      "slot": "runtime-12-control-detector-4",
+      "model": "gemini-3-flash-preview",
+      "request_sha256": "c3239d023e9a7439ac0a5b7a3dfffc381333918ed9bdb49b885735f1acd8c20d",
+      "reservation": 160000000,
+      "cost_nanousd": 24120500,
+      "state": "recoverable",
+      "latency_ms": 34574.45,
+      "http": 200,
+      "response_sha256": "1d6ef2dda2adf068e8b1ace49dda6db501568280f89e72aabef01f766204f0eb",
+      "served": "gemini-3-flash-preview",
+      "usage": {
+        "promptTokenCount": 1795,
+        "candidatesTokenCount": 523,
+        "totalTokenCount": 9536,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1102
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 693
+          }
+        ],
+        "thoughtsTokenCount": 7218,
+        "serviceTier": "standard"
+      },
+      "native_envelope_state": "eligible",
+      "failure": "Live control returned ambiguous image_box arrays with null captions. Actual driver rejected normalization, then failed closed because its fallback asked for a nonshared caption-count receipt. Retain response and use one exact-wire control contract recovery."
+    },
+    {
+      "attempt": "runtime-12-control-caption-4",
+      "slot": "runtime-12-control-caption-4",
+      "model": "gemini-3-flash-preview",
+      "request_sha256": "fae751f585c6e62797112ce67a625198a58872ae5143cb4c34225f12a98336b6",
+      "reservation": 160000000,
+      "cost_nanousd": 14142000,
+      "state": "eligible",
+      "latency_ms": 20121.6,
+      "http": 200,
+      "response_sha256": "074b31befa4974d4c172f840ddbe6e34a2876f0270e9383f6457d3259c4b7cd4",
+      "served": "gemini-3-flash-preview",
+      "usage": {
+        "promptTokenCount": 1302,
+        "candidatesTokenCount": 188,
+        "totalTokenCount": 5799,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1102
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 200
+          }
+        ],
+        "thoughtsTokenCount": 4309,
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "attempt": "runtime-12-control-detector-4-recovery",
+      "slot": "runtime-12-control-detector-4",
+      "model": "gemini-3-flash-preview",
+      "request_sha256": "c3239d023e9a7439ac0a5b7a3dfffc381333918ed9bdb49b885735f1acd8c20d",
+      "reservation": 160000000,
+      "cost_nanousd": 20061500,
+      "state": "eligible",
+      "latency_ms": 28381.96,
+      "http": 200,
+      "response_sha256": "b59769330bc1d4247e8bc31135e21258e464895ade20de9a83f135fc67e04c59",
+      "served": "gemini-3-flash-preview",
+      "usage": {
+        "promptTokenCount": 1795,
+        "candidatesTokenCount": 690,
+        "totalTokenCount": 8183,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 693
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1102
+          }
+        ],
+        "thoughtsTokenCount": 5698,
+        "serviceTier": "standard"
+      }
+    }
+  ],
+  "cap_nanousd": 5500000000,
+  "closed_at": "2026-12-03T15:13:47.912919+00:00",
+  "accounted_known_nanousd": 72214974,
+  "unknown_reserved_nanousd": 0
+}

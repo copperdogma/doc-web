@@ -1,3 +1,12 @@
+## [2026-12-03-01] — Measure GLM-5.4 source fidelity (Story 277)
+
+### Added
+
+- Record the paired Barney handwriting and original Image011 assisted crop
+  comparisons, including the Flash format recovery and shared caption replay.
+- Record the literal-table admission block, closed spend ledgers and source
+  custody. Retain the current readers and reviewed crop workflow.
+
 ## [2026-11-18-01] — Measure Gemini 4 Neon source fidelity (Story 275)
 
 ### Added
