@@ -1,0 +1,88 @@
+{
+  "base": "bbdc7901e39ec9efc97a5c6b49c4e271eca69dca",
+  "branch": "codex/minimax-m4-20261204-doc-web",
+  "worktree": "/Users/cam/.codex/worktrees/minimax-m4-20261204/doc-web",
+  "protected_artifacts": {
+    "output/fixtures/scout125-minimax-m4/alverson-flash.request.json": {
+      "sha256": "d636ebf258cf1e993cd60bc1691a29c41676f7edc97f7889ec210ddc92189e4d",
+      "size": 568176
+    },
+    "output/fixtures/scout125-minimax-m4/alverson-hydrogen.request.json": {
+      "sha256": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701",
+      "size": 568202
+    },
+    "output/fixtures/scout125-minimax-m4/alverson-m4.request.json": {
+      "sha256": "779e418c847eb0776cc76759dcc8be914f59e0373ba920186ed7926180a11c78",
+      "size": 568407
+    },
+    "output/fixtures/scout125-minimax-m4/barney-flash.answer.txt": {
+      "sha256": "75115094e15c0b1972e92cd78a4c1bfec5caf97002e8177d864730690ebacbf7",
+      "size": 1504
+    },
+    "output/fixtures/scout125-minimax-m4/barney-flash.request.json": {
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "size": 204560
+    },
+    "output/fixtures/scout125-minimax-m4/barney-flash.response.json": {
+      "sha256": "fc4c3e91ed93fc0a3a18b25a576789367182282d6363f586da3fff5912c382ba",
+      "size": 14622
+    },
+    "output/fixtures/scout125-minimax-m4/barney-hydrogen.answer.txt": {
+      "sha256": "3d7c4fe1c3b422d466e1100d40dd46ff66c541315a0cf2c9bb919cbb1fa044cf",
+      "size": 1508
+    },
+    "output/fixtures/scout125-minimax-m4/barney-hydrogen.request.json": {
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "size": 204586
+    },
+    "output/fixtures/scout125-minimax-m4/barney-hydrogen.response.json": {
+      "sha256": "862041b6704268968528629b8c47095feb8f8b9d6517bd87610f6997dade2726",
+      "size": 45311
+    },
+    "output/fixtures/scout125-minimax-m4/barney-m4.answer.txt": {
+      "sha256": "e724e5959c7f3a8f85895fdf2fc40d2556d5322bebd7cafa8564a4cb64bb6b46",
+      "size": 1529
+    },
+    "output/fixtures/scout125-minimax-m4/barney-m4.generation-pending-0.json": {
+      "sha256": "a200a159eea13af4846869775a4d8a632577e5a0d553efea7454d4d2d931e3d7",
+      "size": 91
+    },
+    "output/fixtures/scout125-minimax-m4/barney-m4.generation-pending-1.json": {
+      "sha256": "a200a159eea13af4846869775a4d8a632577e5a0d553efea7454d4d2d931e3d7",
+      "size": 91
+    },
+    "output/fixtures/scout125-minimax-m4/barney-m4.generation-pending-2.json": {
+      "sha256": "a200a159eea13af4846869775a4d8a632577e5a0d553efea7454d4d2d931e3d7",
+      "size": 91
+    },
+    "output/fixtures/scout125-minimax-m4/barney-m4.generation.json": {
+      "sha256": "9f5724667c45836b28789458ec3b9a12c2a354cd0fcdcc0b66815ed3ecce404c",
+      "size": 1438
+    },
+    "output/fixtures/scout125-minimax-m4/barney-m4.request.json": {
+      "sha256": "9350eecac3730eb93ab04f70492c68ad17db94247ed735d4ab0ac98710237642",
+      "size": 204791
+    },
+    "output/fixtures/scout125-minimax-m4/barney-m4.response.json": {
+      "sha256": "3ddb2cced4c5195b97c87607a2039d7895f322e2ac10ec31c911104e9c699ea1",
+      "size": 250205
+    },
+    "output/fixtures/scout125-minimax-m4/barney-review.jpg": {
+      "sha256": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+      "size": 150713
+    },
+    "output/fixtures/scout125-minimax-m4/wills-flash.request.json": {
+      "sha256": "e286676c7a24b22f2620d3be972950e9e5cf1811c18e3c1f9f427e9ea06b8dfa",
+      "size": 156400
+    },
+    "output/fixtures/scout125-minimax-m4/wills-hydrogen.request.json": {
+      "sha256": "b83ad78b27aa75eedbc61b691dc05c644b642e5c33a5756a2facd90e62e415a9",
+      "size": 156426
+    },
+    "output/fixtures/scout125-minimax-m4/wills-m4.request.json": {
+      "sha256": "e57fd7723bc90195d5e501268974f4a9bab6b9017d7ec3863443314b5ae7152e",
+      "size": 156631
+    }
+  },
+  "verifier": "python benchmarks/scripts/verify_scout125_docweb_handwriting.py"
+}

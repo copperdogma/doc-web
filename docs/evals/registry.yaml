@@ -4251,7 +4251,7 @@ evals:
     command: "python benchmarks/scripts/run_handwritten_notes_eval.py --image-recipe configs/recipes/recipe-images-ocr-html-handwritten-notes-gemini-rescue.yaml --pdf-recipe configs/recipes/recipe-pdf-ocr-html-handwritten-notes-gemini-rescue.yaml --image-case-id image-handwritten-rescue --pdf-case-id pdf-handwritten-rescue --instrument --output benchmarks/results/handwritten-notes-story189-real-expanded.json"
     scorer: benchmarks/scorers/handwritten_notes_transcription.py
     golden: benchmarks/golden/handwritten-notes/corpus.json
-    story_refs: ["179", "182", "185", "186", "189", "191", "192", "208", "230", "238", "239", "249", "257", "258", "263", "264", "265", "267", "272", "273", "274", "275", "277"]
+    story_refs: ["179", "182", "185", "186", "189", "191", "192", "208", "230", "238", "239", "249", "257", "258", "263", "264", "265", "267", "272", "273", "274", "275", "277", "278"]
     category_refs: ["spec:1", "spec:2", "spec:8"]
     compromise_refs: []
 
@@ -4261,6 +4261,11 @@ evals:
       note: "The target still marks the desired passing bar, but the widened default corpus now includes two real handwritten fixtures that the maintained rescue seam does not clear."
 
     scores:
+      - model: "minimax/minimax-m4-20261203 Minimax high/32768 Scout125"
+        measured: "2026-12-04"
+        git_sha: "bbdc7901+attempt102-uncommitted"
+        metrics: {cases: 1, candidate_barney_ratio: 0.865928, hydrogen_barney_ratio: 0.986695, gemini38_barney_ratio: 0.984505, candidate_cost_usd: 0.099671, latency_ms: 314085.11}
+        note: "Attempt102/Story278. Fresh same-source terminal outputs. M4 omitted cloth tents and cedar brush, missed .99, and used 31419 reasoning tokens. Retain reviewed Hydrogen and Flash; independent pages and exports gated off. US$0.212907180 accounted, $0 unresolved."
       - model: "z-ai/glm-5.4-20261202 PrimeIntellect high/32768 Scout124"
         measured: "2026-12-03"
         metrics: {candidate_barney_ratio: 0.896974, hydrogen_barney_ratio: 0.988481, gemini38_barney_ratio: 0.982418, candidate_cost_usd: 0.0077608, latency_ms: 6979.75}

@@ -162,6 +162,7 @@ Grouped by primary `spec:N` category. Stories without category refs remain in an
 | 242 | Opt-in Sol crop safety proposals with mandatory source review | Medium | Done | 240, 241 | [story-242](stories/story-242-sol-crop-safety-review-integration.md) |
 | 259 | Scout099 saved safety consumer feasibility | Medium | Done | 242 | [story-259](stories/story-259-scout099-safety-consumer-feasibility.md) |
 | 266 | Fable5.2 full safety and native caller qualification | Medium | Done | — | [story-266](stories/story-266-fable52-safety-qualification.md) |
+| 278 | MiniMax M4 reviewed handwriting evaluation | Medium | Done | 277 | [story-278](stories/story-278-minimax-m4-handwriting.md) |
 
 ### spec:5 — Document Consistency Planning
 

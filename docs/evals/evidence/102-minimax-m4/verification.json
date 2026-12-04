@@ -1,0 +1,29 @@
+{
+  "settled_nanousd": 212907180,
+  "unresolved_reserve_nanousd": 0,
+  "cap_nanousd": 7500000000,
+  "paid_or_attempted_posts": 3,
+  "scores": [
+    {
+      "slot": "barney-m4",
+      "ratio": 0.865928,
+      "metadata_first": true,
+      "latency_ms": 314085.11,
+      "subject_cost_usd": 0.099671
+    },
+    {
+      "slot": "barney-hydrogen",
+      "ratio": 0.986695,
+      "metadata_first": true,
+      "latency_ms": 65726.84,
+      "subject_cost_usd": 0.091572
+    },
+    {
+      "slot": "barney-flash",
+      "ratio": 0.984505,
+      "metadata_first": true,
+      "latency_ms": 26817.56,
+      "subject_cost_usd": 0.0136905
+    }
+  ]
+}

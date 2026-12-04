@@ -1,0 +1,142 @@
+{
+  "slots": {
+    "barney-m4": {
+      "case": "barney",
+      "arm": "m4",
+      "model": "minimax/minimax-m4-20261203",
+      "image": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+      "dimensions": [
+        640,
+        502
+      ],
+      "path": "output/fixtures/scout125-minimax-m4/barney-m4.request.json",
+      "sha256": "9350eecac3730eb93ab04f70492c68ad17db94247ed735d4ab0ac98710237642",
+      "reserve": 973707264
+    },
+    "barney-hydrogen": {
+      "case": "barney",
+      "arm": "hydrogen",
+      "model": "gemini-4-hydrogen",
+      "image": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+      "dimensions": [
+        640,
+        502
+      ],
+      "path": "output/fixtures/scout125-minimax-m4/barney-hydrogen.request.json",
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "reserve": 540000000
+    },
+    "barney-flash": {
+      "case": "barney",
+      "arm": "flash",
+      "model": "gemini-3.8-flash",
+      "image": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+      "dimensions": [
+        640,
+        502
+      ],
+      "path": "output/fixtures/scout125-minimax-m4/barney-flash.request.json",
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "reserve": 270000000
+    },
+    "alverson-m4": {
+      "case": "alverson",
+      "arm": "m4",
+      "model": "minimax/minimax-m4-20261203",
+      "image": "74876a4568c5fdc459b78fde2b6e3216038fcd6e247972432d31207fcc94c198",
+      "dimensions": [
+        638,
+        1024
+      ],
+      "path": "output/fixtures/scout125-minimax-m4/alverson-m4.request.json",
+      "sha256": "779e418c847eb0776cc76759dcc8be914f59e0373ba920186ed7926180a11c78",
+      "reserve": 973707264
+    },
+    "alverson-hydrogen": {
+      "case": "alverson",
+      "arm": "hydrogen",
+      "model": "gemini-4-hydrogen",
+      "image": "74876a4568c5fdc459b78fde2b6e3216038fcd6e247972432d31207fcc94c198",
+      "dimensions": [
+        638,
+        1024
+      ],
+      "path": "output/fixtures/scout125-minimax-m4/alverson-hydrogen.request.json",
+      "sha256": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701",
+      "reserve": 540000000
+    },
+    "alverson-flash": {
+      "case": "alverson",
+      "arm": "flash",
+      "model": "gemini-3.8-flash",
+      "image": "74876a4568c5fdc459b78fde2b6e3216038fcd6e247972432d31207fcc94c198",
+      "dimensions": [
+        638,
+        1024
+      ],
+      "path": "output/fixtures/scout125-minimax-m4/alverson-flash.request.json",
+      "sha256": "d636ebf258cf1e993cd60bc1691a29c41676f7edc97f7889ec210ddc92189e4d",
+      "reserve": 270000000
+    },
+    "wills-m4": {
+      "case": "wills",
+      "arm": "m4",
+      "model": "minimax/minimax-m4-20261203",
+      "image": "5ba0e3cde1eb6c09e275809a8410c7b5f5ee170f2088c60a6bf494ea331b6157",
+      "dimensions": [
+        725,
+        1124
+      ],
+      "path": "output/fixtures/scout125-minimax-m4/wills-m4.request.json",
+      "sha256": "e57fd7723bc90195d5e501268974f4a9bab6b9017d7ec3863443314b5ae7152e",
+      "reserve": 973707264
+    },
+    "wills-hydrogen": {
+      "case": "wills",
+      "arm": "hydrogen",
+      "model": "gemini-4-hydrogen",
+      "image": "5ba0e3cde1eb6c09e275809a8410c7b5f5ee170f2088c60a6bf494ea331b6157",
+      "dimensions": [
+        725,
+        1124
+      ],
+      "path": "output/fixtures/scout125-minimax-m4/wills-hydrogen.request.json",
+      "sha256": "b83ad78b27aa75eedbc61b691dc05c644b642e5c33a5756a2facd90e62e415a9",
+      "reserve": 540000000
+    },
+    "wills-flash": {
+      "case": "wills",
+      "arm": "flash",
+      "model": "gemini-3.8-flash",
+      "image": "5ba0e3cde1eb6c09e275809a8410c7b5f5ee170f2088c60a6bf494ea331b6157",
+      "dimensions": [
+        725,
+        1124
+      ],
+      "path": "output/fixtures/scout125-minimax-m4/wills-flash.request.json",
+      "sha256": "e286676c7a24b22f2620d3be972950e9e5cf1811c18e3c1f9f427e9ea06b8dfa",
+      "reserve": 270000000
+    }
+  },
+  "cap_nanousd": 7500000000,
+  "planned_nanousd": 7134829056,
+  "files": {
+    "benchmarks/scripts/scout125_docweb_handwriting.py": "66dd5c6730ac54364d0be4f6eaad4ce00fd5996dd5953e5ecbfa3eacfd668f67",
+    "benchmarks/scripts/scout124_docweb.py": "1d68fb3a9f70de29e1f89339c1e8a4e0bc8bfeacd93ab97c6d8b2f396d7855bf",
+    "benchmarks/scorers/handwritten_notes_transcription.py": "3e8ab803e94b22b139e78d51bd029f6502ecac03a170f2dd7955b86afd67ee6b",
+    "benchmarks/scripts/scout116_doc_web_score.py": "56e250da5250900aac1be02151bc755a45881339ff01e92ce95f6b975070b579",
+    "modules/extract/ocr_ai_gpt51_v1/main.py": "bd80f4d050a1eacc6442295471d9727bfd16ff674b84c2d64cec0e491cd96b95",
+    "testdata/handwritten-notes-barney-real.txt": "78827ef175378bd2c55d0405fc35213acfc17e348b5edd48b1e089525a83e2bf",
+    "testdata/handwritten-notes-alverson-real.txt": "54291e20b842e2299fee392cd881a202f181263da10f4e85cb8ca49dfe74ac27",
+    "docs/evals/evidence/101-glm54/wills-page-1-golden.txt": "eb4206845bd7f263bfdd4c648f443a7ec28287b54f48a8a88fc87ab1573a40c0",
+    "docs/evals/evidence/101-glm54/sources.json": "e918a1eda038c809d476fb503a4340c25e169cb17b39d7cd6ce900ab3869dabc"
+  },
+  "concurrency": 1,
+  "subject_output_cache": false,
+  "judges": [],
+  "progression": [
+    "barney",
+    "alverson",
+    "wills"
+  ]
+}

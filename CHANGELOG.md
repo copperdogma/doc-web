@@ -1,3 +1,8 @@
+## [2026-12-04-01] — Measure MiniMax M4 handwriting fidelity (Story 278)
+
+- Record the matched public Barney comparison, source-fidelity stop, measured
+  latency and closed spend ledger. Retain reviewed Hydrogen and Flash.
+
 ## [2026-12-03-01] — Measure GLM-5.4 source fidelity (Story 277)
 
 ### Added

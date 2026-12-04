@@ -429,7 +429,8 @@
           "273",
           "274",
           "275",
-          "277"
+          "277",
+          "278"
         ],
         "adr_ids": [],
         "eval_ids": [
@@ -759,7 +760,8 @@
           "273",
           "274",
           "275",
-          "277"
+          "277",
+          "278"
         ],
         "adr_ids": [
           "ADR-002"
@@ -15944,6 +15946,59 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "278",
+      "title": "MiniMax M4 reviewed handwriting evaluation",
+      "path": "docs/stories/story-278-minimax-m4-handwriting.md",
+      "status": "Done",
+      "priority": "Medium",
+      "ideal_refs": [
+        "req:3",
+        "req:6"
+      ],
+      "spec_refs": [
+        "spec:4",
+        "spec:8"
+      ],
+      "decision_refs": [],
+      "adr_ids": [],
+      "depends_on": [
+        "277"
+      ],
+      "category_refs": [
+        "spec:4",
+        "spec:8"
+      ],
+      "compromise_refs": [],
+      "input_coverage_refs": [
+        "handwritten-notes"
+      ],
+      "architecture_domains": [
+        "ocr_and_extraction"
+      ],
+      "roadmap_tags": [],
+      "blocker_summary": "",
+      "blocker_evidence": "",
+      "unblock_condition": "",
+      "last_work_log_entry": null,
+      "legacy_build_map_refs": "",
+      "metadata_source": "frontmatter",
+      "missing_frontmatter_keys": [],
+      "actionability": {
+        "source_kind": "story",
+        "source_id": "278",
+        "source_path": "docs/stories/story-278-minimax-m4-handwriting.md",
+        "recommended_now": false,
+        "posture": "completed",
+        "why_now": "",
+        "last_relevant_action": {
+          "date": null,
+          "source_type": "story-status",
+          "source": "docs/stories/story-278-minimax-m4-handwriting.md",
+          "summary": ""
+        }
+      }
     }
   ],
   "adrs": [
@@ -19668,7 +19723,8 @@
         "273",
         "274",
         "275",
-        "277"
+        "277",
+        "278"
       ],
       "compromise_refs": [],
       "category_refs": [
@@ -19681,6 +19737,20 @@
         "spec:8"
       ],
       "scores": [
+        {
+          "model": "minimax/minimax-m4-20261203 Minimax high/32768 Scout125",
+          "measured": "2026-12-04",
+          "git_sha": "bbdc7901+attempt102-uncommitted",
+          "metrics": {
+            "cases": 1,
+            "candidate_barney_ratio": 0.865928,
+            "hydrogen_barney_ratio": 0.986695,
+            "gemini38_barney_ratio": 0.984505,
+            "candidate_cost_usd": 0.099671,
+            "latency_ms": 314085.11
+          },
+          "note": "Attempt102/Story278. Fresh same-source terminal outputs. M4 omitted cloth tents and cedar brush, missed .99, and used 31419 reasoning tokens. Retain reviewed Hydrogen and Flash; independent pages and exports gated off. US$0.212907180 accounted, $0 unresolved."
+        },
         {
           "model": "z-ai/glm-5.4-20261202 PrimeIntellect high/32768 Scout124",
           "measured": "2026-12-03",
@@ -20118,16 +20188,18 @@
         }
       ],
       "latest_score": {
-        "model": "z-ai/glm-5.4-20261202 PrimeIntellect high/32768 Scout124",
-        "measured": "2026-12-03",
+        "model": "minimax/minimax-m4-20261203 Minimax high/32768 Scout125",
+        "measured": "2026-12-04",
+        "git_sha": "bbdc7901+attempt102-uncommitted",
         "metrics": {
-          "candidate_barney_ratio": 0.896974,
-          "hydrogen_barney_ratio": 0.988481,
-          "gemini38_barney_ratio": 0.982418,
-          "candidate_cost_usd": 0.0077608,
-          "latency_ms": 6979.75
+          "cases": 1,
+          "candidate_barney_ratio": 0.865928,
+          "hydrogen_barney_ratio": 0.986695,
+          "gemini38_barney_ratio": 0.984505,
+          "candidate_cost_usd": 0.099671,
+          "latency_ms": 314085.11
         },
-        "note": "Attempt101/Story277. Exact original public LOC Barney and first-line metadata/HTML contract. Literal substitutions miss .99; retain reviewed Hydrogen lane. Alverson/independent LOC confirmation gated off."
+        "note": "Attempt102/Story278. Fresh same-source terminal outputs. M4 omitted cloth tents and cedar brush, missed .99, and used 31419 reasoning tokens. Retain reviewed Hydrogen and Flash; independent pages and exports gated off. US$0.212907180 accounted, $0 unresolved."
       },
       "attempts": [
         {

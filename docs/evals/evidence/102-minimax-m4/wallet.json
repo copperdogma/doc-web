@@ -1,0 +1,133 @@
+{
+  "cap_nanousd": 7500000000,
+  "closed": true,
+  "calls": [
+    {
+      "arm": "m4",
+      "model": "minimax/minimax-m4-20261203",
+      "sha256": "9350eecac3730eb93ab04f70492c68ad17db94247ed735d4ab0ac98710237642",
+      "reserve": 973707264,
+      "slot": "barney-m4",
+      "attempt": "barney-m4",
+      "state": "eligible",
+      "cost_nanousd": 107644680,
+      "http": 200,
+      "latency_ms": 314085.11,
+      "response_sha256": "3ddb2cced4c5195b97c87607a2039d7895f322e2ac10ec31c911104e9c699ea1",
+      "subject_cost_usd": 0.099671,
+      "served": {
+        "chat": "minimax/minimax-m4",
+        "generation": "minimax/minimax-m4-20261203",
+        "provider": "Minimax",
+        "upstream": null,
+        "provider_responses": [
+          {
+            "model_permaslug": "minimax/minimax-m4-20261203",
+            "provider_name": "Minimax"
+          }
+        ]
+      },
+      "usage": {
+        "prompt_tokens": 1507,
+        "completion_tokens": 31794,
+        "total_tokens": 33301,
+        "cost": 0.099671,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 128,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.099671,
+          "upstream_inference_prompt_cost": 0.0011096,
+          "upstream_inference_completions_cost": 0.0985614
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 31419,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "native_usage": {
+        "native_tokens_prompt": 1507,
+        "native_tokens_completion": 31794,
+        "native_tokens_reasoning": 31419
+      }
+    },
+    {
+      "arm": "hydrogen",
+      "model": "gemini-4-hydrogen",
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "reserve": 540000000,
+      "slot": "barney-hydrogen",
+      "attempt": "barney-hydrogen",
+      "state": "eligible",
+      "cost_nanousd": 91572000,
+      "http": 200,
+      "latency_ms": 65726.84,
+      "response_sha256": "862041b6704268968528629b8c47095feb8f8b9d6517bd87610f6997dade2726",
+      "subject_cost_usd": 0.091572,
+      "served": "gemini-4-hydrogen",
+      "usage": {
+        "promptTokenCount": 2058,
+        "candidatesTokenCount": 381,
+        "totalTokenCount": 13856,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 985
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1073
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 381
+          }
+        ],
+        "thoughtsTokenCount": 11417,
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "arm": "flash",
+      "model": "gemini-3.8-flash",
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "reserve": 270000000,
+      "slot": "barney-flash",
+      "attempt": "barney-flash",
+      "state": "eligible",
+      "cost_nanousd": 13690500,
+      "http": 200,
+      "latency_ms": 26817.56,
+      "response_sha256": "fc4c3e91ed93fc0a3a18b25a576789367182282d6363f586da3fff5912c382ba",
+      "subject_cost_usd": 0.0136905,
+      "served": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 2029,
+        "candidatesTokenCount": 382,
+        "totalTokenCount": 5274,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1073
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 956
+          }
+        ],
+        "thoughtsTokenCount": 2863,
+        "serviceTier": "standard"
+      }
+    }
+  ],
+  "closed_reason": "valid Barney source-fidelity miss; two fresh controls complete",
+  "settled_nanousd": 212907180,
+  "unresolved_reserved_nanousd": 0
+}

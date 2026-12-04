@@ -1,0 +1,88 @@
+{
+  "controls": {
+    "hydrogen": {
+      "status": 200,
+      "identity": "models/gemini-4-hydrogen",
+      "methods": [
+        "generateContent",
+        "countTokens",
+        "batchGenerateContent"
+      ]
+    },
+    "flash": {
+      "status": 200,
+      "identity": "models/gemini-3.8-flash",
+      "methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    }
+  },
+  "counts": {
+    "barney-hydrogen": {
+      "status": 200,
+      "count": 2103,
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "admitted": true
+    },
+    "alverson-hydrogen": {
+      "status": 200,
+      "count": 2103,
+      "sha256": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701",
+      "admitted": true
+    },
+    "wills-hydrogen": {
+      "status": 200,
+      "count": 2103,
+      "sha256": "b83ad78b27aa75eedbc61b691dc05c644b642e5c33a5756a2facd90e62e415a9",
+      "admitted": true
+    },
+    "barney-flash": {
+      "status": 200,
+      "count": 2029,
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "admitted": true
+    },
+    "alverson-flash": {
+      "status": 200,
+      "count": 2048,
+      "sha256": "d636ebf258cf1e993cd60bc1691a29c41676f7edc97f7889ec210ddc92189e4d",
+      "admitted": true
+    },
+    "wills-flash": {
+      "status": 200,
+      "count": 2022,
+      "sha256": "e286676c7a24b22f2620d3be972950e9e5cf1811c18e3c1f9f427e9ea06b8dfa",
+      "admitted": true
+    }
+  },
+  "key_status": 200,
+  "endpoint_status": 200,
+  "zdr_registry_status": 200,
+  "zdr_listed": false,
+  "route": {
+    "name": "Minimax | minimax/minimax-m4-20261203",
+    "tag": "minimax",
+    "context_length": 1000000,
+    "max_completion_tokens": 524288,
+    "pricing": {
+      "prompt": "0.0000008",
+      "completion": "0.0000031",
+      "input_cache_read": "0.00000005",
+      "discount": 0
+    },
+    "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "tools",
+      "tool_choice",
+      "response_format",
+      "reasoning_effort"
+    ]
+  }
+}
