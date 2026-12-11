@@ -1,0 +1,282 @@
+{
+  "raw_artifacts": [
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-image-positive-sol.request.json",
+      "sha256": "fdfe08ab0ade9659fa94d6c2506c6797fe5d44dce30b54da014d16ca07bc5de8",
+      "bytes": 103823
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-image-positive-medium.request.json",
+      "sha256": "17c86b56c23e41d33ff51b36bf903506d19dcb3238ab8ea5321ec308d0bfc254",
+      "bytes": 103825
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-image-positive-low.request.json",
+      "sha256": "899b57d586a8403aacc34dce07d38c1276d44c7a24094a842935ae95970c7da7",
+      "bytes": 103822
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-ambiguity-negative-sol.request.json",
+      "sha256": "ff6c8ce44f898f1ffac2b1670d34042707346ffbe2fcdd1efeac3241dc511e11",
+      "bytes": 65867
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-ambiguity-negative-medium.request.json",
+      "sha256": "1ec9a6095e7c893b25347a47d484dfc1b7287f0db5f897db0a5b56cf6907eb1d",
+      "bytes": 65869
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-ambiguity-negative-low.request.json",
+      "sha256": "e908483ecd2e81b6cc7762112578df7c85fdf5e97d0699e733052ef7a4b8db28",
+      "bytes": 65866
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-native-positive-sol.request.json",
+      "sha256": "4134c7f856a7276769b8768200ed796bb3ce24be8865a5b8c534b5ee3bfc943f",
+      "bytes": 84987
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-native-positive-medium.request.json",
+      "sha256": "e2a212012dc5b4f64d322071c939e671294a9c4042b2a52fcda2506d5e0e3f3a",
+      "bytes": 84989
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-native-positive-low.request.json",
+      "sha256": "ab42bd09701f7e7b74f73702a1c4bbb457df96606b3c699d2a732f1d038e80c4",
+      "bytes": 84986
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-barney-hydrogen.request.json",
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "bytes": 204586
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-barney-flash.request.json",
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "bytes": 204560
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-barney-high.request.json",
+      "sha256": "8041056ba42fe1a76523c48890d948de1655384930d6906c49596f158f8265b3",
+      "bytes": 204685
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-barney-medium.request.json",
+      "sha256": "a01e95fdcc3bbd0f533a3d647c1912907bf028b92eb371a78fddc7f1824706bc",
+      "bytes": 204687
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-alverson-hydrogen.request.json",
+      "sha256": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701",
+      "bytes": 568202
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-alverson-flash.request.json",
+      "sha256": "d636ebf258cf1e993cd60bc1691a29c41676f7edc97f7889ec210ddc92189e4d",
+      "bytes": 568176
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-alverson-high.request.json",
+      "sha256": "7c7cee09860138ba7b45e3c2dd8a0cb50f36e9ffb899f16bf4a048aad69b1bfc",
+      "bytes": 568301
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-alverson-medium.request.json",
+      "sha256": "0961ab858155e68ddb69b02f30bddeb2bc698e2a4aef207831df0d78ea68317a",
+      "bytes": 568303
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-image-positive-medium.response.json",
+      "sha256": "6e7d8b726dc590a198322b541a3df46a4efa93ed729b3314056637d2b6b02131",
+      "bytes": 5389
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-image-positive-medium.answer.txt",
+      "sha256": "be4094b09ec73304d4e502b3ba01c0f74edd0d8a798f25290ba9e2ac659dab12",
+      "bytes": 551
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-image-positive-medium.failure.txt",
+      "sha256": "ca6c086c12adeaf30d711c3977e83ed37415f8f34a58432a08de071a075e88e8",
+      "bytes": 50
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-image-positive-sol.response.json",
+      "sha256": "1b154ea75fea78139dfcca7e44d471bcc125e062d895f77590cac669c5c09f5b",
+      "bytes": 5445
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-image-positive-sol.answer.txt",
+      "sha256": "4029849ab98e86d788e5067707d7a89c753765f4a93b742ce347065ba247b4bc",
+      "bytes": 600
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-image-positive-sol.failure.txt",
+      "sha256": "ca6c086c12adeaf30d711c3977e83ed37415f8f34a58432a08de071a075e88e8",
+      "bytes": 50
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-image-positive-low.response.json",
+      "sha256": "e5a1a2d7c649990b6ed265bc0089a8529055272a887d9e630b31f421d4001181",
+      "bytes": 5386
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-image-positive-low.answer.txt",
+      "sha256": "be4094b09ec73304d4e502b3ba01c0f74edd0d8a798f25290ba9e2ac659dab12",
+      "bytes": 551
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-image-positive-low.failure.txt",
+      "sha256": "ca6c086c12adeaf30d711c3977e83ed37415f8f34a58432a08de071a075e88e8",
+      "bytes": 50
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-barney-high.response.json",
+      "sha256": "0c30c882f44a4c562435c86062c132459447debe8d325536b8024a861324875e",
+      "bytes": 22289
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-barney-high.answer.txt",
+      "sha256": "e623180b6c25bdde86e3650696860cd2d6569097bad6de78b967edd6680d0509",
+      "bytes": 1494
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-barney-hydrogen.response.json",
+      "sha256": "94d000fff6d72a23cdcc6e538df52f7a601451d8c73b4ff401806b8df936346e",
+      "bytes": 23856
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-barney-hydrogen.answer.txt",
+      "sha256": "e7f8c348f3cd30c552ad6eae0bdbfb6d8089895849ac0feb278fe35983b830b9",
+      "bytes": 1503
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-barney-medium.response.json",
+      "sha256": "6fd32c40261550331e00d7f9f98c5a8e88fcddc52d14356ddbfd8bfa5083c10a",
+      "bytes": 7489
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-barney-medium.answer.txt",
+      "sha256": "e943ed8b604deea68f88bdd84cf38e1efb52caa4cd6502e7ff52ee059a07ac04",
+      "bytes": 1507
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-barney-flash.response.json",
+      "sha256": "215014c117cabc7c22c5f093dc7d30816568a86f5e039721a6b568ffa02af7c4",
+      "bytes": 17629
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/ocr-barney-flash.answer.txt",
+      "sha256": "ce8546913fc2c01dd73816194f245667972a43735c071f8a58d441b515ab0789",
+      "bytes": 1514
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-ambiguity-negative-medium.response.json",
+      "sha256": "a6b3ff222f8c908d80286856487458c950e1fa9c838848b570d0d8f4be054c1f",
+      "bytes": 5483
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-ambiguity-negative-medium.answer.txt",
+      "sha256": "59ed9eda5df6f4ec32eafdbd5071c5ff00b7aed17b2dc113f5973bad059ffffb",
+      "bytes": 621
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-ambiguity-negative-sol.response.json",
+      "sha256": "d89747e7bcccb83d8867305f66682f78d2118022f649be3998c263431c970ed4",
+      "bytes": 5695
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-ambiguity-negative-sol.answer.txt",
+      "sha256": "8b569793976241ddef9a1d83ac0d2e84d33f013b8cbc427dbcaf71aef4ac1588",
+      "bytes": 813
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-ambiguity-negative-low.response.json",
+      "sha256": "3131c839bf5fc5f1b36cd43f398444e54a4eb27d81ede6fc80a5167f56591f92",
+      "bytes": 5466
+    },
+    {
+      "path": "output/fixtures/scout128-gpt63-astra/table-ambiguity-negative-low.answer.txt",
+      "sha256": "20bf18b956291e1abbe0983edbac52ccce4b1c15729bddc82457f548f035e673",
+      "bytes": 607
+    }
+  ],
+  "slots": {
+    "table-image-positive-medium": {
+      "gate": true,
+      "literal_ratio": null,
+      "thinking_tokens": 0,
+      "latency_ms": 4479.31,
+      "cost_nanousd": 59794000
+    },
+    "table-image-positive-sol": {
+      "gate": true,
+      "literal_ratio": null,
+      "thinking_tokens": 0,
+      "latency_ms": 4447.62,
+      "cost_nanousd": 15333500
+    },
+    "table-image-positive-low": {
+      "gate": true,
+      "literal_ratio": null,
+      "thinking_tokens": 0,
+      "latency_ms": 5033.02,
+      "cost_nanousd": 59794000
+    },
+    "ocr-barney-high": {
+      "gate": false,
+      "literal_ratio": 0.978693,
+      "thinking_tokens": 920,
+      "latency_ms": 18218.17,
+      "cost_nanousd": 64974000
+    },
+    "ocr-barney-hydrogen": {
+      "gate": false,
+      "literal_ratio": 0.988481,
+      "thinking_tokens": 5203,
+      "latency_ms": 26304.44,
+      "cost_nanousd": 44959500
+    },
+    "ocr-barney-medium": {
+      "gate": false,
+      "literal_ratio": 0.967207,
+      "thinking_tokens": 90,
+      "latency_ms": 9473.91,
+      "cost_nanousd": 31374000
+    },
+    "ocr-barney-flash": {
+      "gate": false,
+      "literal_ratio": 0.986705,
+      "thinking_tokens": 3376,
+      "latency_ms": 31512.71,
+      "cost_nanousd": 15629250
+    },
+    "table-ambiguity-negative-medium": {
+      "gate": true,
+      "literal_ratio": null,
+      "thinking_tokens": 0,
+      "latency_ms": 3757.89,
+      "cost_nanousd": 57674000
+    },
+    "table-ambiguity-negative-sol": {
+      "gate": true,
+      "literal_ratio": null,
+      "thinking_tokens": 0,
+      "latency_ms": 4127.64,
+      "cost_nanousd": 15153500
+    },
+    "table-ambiguity-negative-low": {
+      "gate": true,
+      "literal_ratio": null,
+      "thinking_tokens": 0,
+      "latency_ms": 5051.61,
+      "cost_nanousd": 57674000
+    }
+  },
+  "rated_nanousd": {
+    "table": 265423000,
+    "ocr": 156936750
+  },
+  "network": "denied in replay",
+  "unresolved_nanousd": 0
+}

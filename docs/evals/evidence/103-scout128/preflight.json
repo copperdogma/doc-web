@@ -1,0 +1,145 @@
+{
+  "models": {
+    "gpt-6.3-astra": {
+      "http": 200,
+      "identity": "gpt-6.3-astra",
+      "admitted": true
+    },
+    "gpt-6.2-sol": {
+      "http": 200,
+      "identity": "gpt-6.2-sol",
+      "admitted": true
+    },
+    "gemini-4-hydrogen": {
+      "http": 200,
+      "identity": "models/gemini-4-hydrogen",
+      "admitted": true
+    },
+    "gemini-3.8-flash": {
+      "http": 200,
+      "identity": "models/gemini-3.8-flash",
+      "admitted": true
+    }
+  },
+  "counts": {
+    "table-image-positive-sol": {
+      "http": 200,
+      "count": 5090,
+      "bound": 26000,
+      "sha256": "fdfe08ab0ade9659fa94d6c2506c6797fe5d44dce30b54da014d16ca07bc5de8",
+      "admitted": true
+    },
+    "table-image-positive-medium": {
+      "http": 200,
+      "count": 5016,
+      "bound": 26000,
+      "sha256": "17c86b56c23e41d33ff51b36bf903506d19dcb3238ab8ea5321ec308d0bfc254",
+      "admitted": true
+    },
+    "table-image-positive-low": {
+      "http": 200,
+      "count": 5016,
+      "bound": 26000,
+      "sha256": "899b57d586a8403aacc34dce07d38c1276d44c7a24094a842935ae95970c7da7",
+      "admitted": true
+    },
+    "table-ambiguity-negative-sol": {
+      "http": 200,
+      "count": 5090,
+      "bound": 26000,
+      "sha256": "ff6c8ce44f898f1ffac2b1670d34042707346ffbe2fcdd1efeac3241dc511e11",
+      "admitted": true
+    },
+    "table-ambiguity-negative-medium": {
+      "http": 200,
+      "count": 5016,
+      "bound": 26000,
+      "sha256": "1ec9a6095e7c893b25347a47d484dfc1b7287f0db5f897db0a5b56cf6907eb1d",
+      "admitted": true
+    },
+    "table-ambiguity-negative-low": {
+      "http": 200,
+      "count": 5016,
+      "bound": 26000,
+      "sha256": "e908483ecd2e81b6cc7762112578df7c85fdf5e97d0699e733052ef7a4b8db28",
+      "admitted": true
+    },
+    "table-native-positive-sol": {
+      "http": 200,
+      "count": 5090,
+      "bound": 26000,
+      "sha256": "4134c7f856a7276769b8768200ed796bb3ce24be8865a5b8c534b5ee3bfc943f",
+      "admitted": true
+    },
+    "table-native-positive-medium": {
+      "http": 200,
+      "count": 5016,
+      "bound": 26000,
+      "sha256": "e2a212012dc5b4f64d322071c939e671294a9c4042b2a52fcda2506d5e0e3f3a",
+      "admitted": true
+    },
+    "table-native-positive-low": {
+      "http": 200,
+      "count": 5016,
+      "bound": 26000,
+      "sha256": "ab42bd09701f7e7b74f73702a1c4bbb457df96606b3c699d2a732f1d038e80c4",
+      "admitted": true
+    },
+    "ocr-barney-hydrogen": {
+      "http": 200,
+      "count": 2103,
+      "bound": 26000,
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "admitted": true
+    },
+    "ocr-barney-flash": {
+      "http": 200,
+      "count": 2029,
+      "bound": 26000,
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "admitted": true
+    },
+    "ocr-barney-high": {
+      "http": 200,
+      "count": 1302,
+      "bound": 106000,
+      "sha256": "8041056ba42fe1a76523c48890d948de1655384930d6906c49596f158f8265b3",
+      "admitted": true
+    },
+    "ocr-barney-medium": {
+      "http": 200,
+      "count": 1302,
+      "bound": 106000,
+      "sha256": "a01e95fdcc3bbd0f533a3d647c1912907bf028b92eb371a78fddc7f1824706bc",
+      "admitted": true
+    },
+    "ocr-alverson-hydrogen": {
+      "http": 200,
+      "count": 2103,
+      "bound": 26000,
+      "sha256": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701",
+      "admitted": true
+    },
+    "ocr-alverson-flash": {
+      "http": 200,
+      "count": 2048,
+      "bound": 26000,
+      "sha256": "d636ebf258cf1e993cd60bc1691a29c41676f7edc97f7889ec210ddc92189e4d",
+      "admitted": true
+    },
+    "ocr-alverson-high": {
+      "http": 200,
+      "count": 1686,
+      "bound": 106000,
+      "sha256": "7c7cee09860138ba7b45e3c2dd8a0cb50f36e9ffb899f16bf4a048aad69b1bfc",
+      "admitted": true
+    },
+    "ocr-alverson-medium": {
+      "http": 200,
+      "count": 1686,
+      "bound": 106000,
+      "sha256": "0961ab858155e68ddb69b02f30bddeb2bc698e2a4aef207831df0d78ea68317a",
+      "admitted": true
+    }
+  }
+}

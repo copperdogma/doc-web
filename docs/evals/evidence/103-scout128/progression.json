@@ -1,0 +1,12 @@
+{
+  "table-ambiguity-negative-medium": {
+    "prior_slot": "table-image-positive-medium",
+    "source_review": "Exact 23/23 cells, exact structure, no holds. Matched Sol also exact.",
+    "native_response_reconciled": true
+  },
+  "table-ambiguity-negative-low": {
+    "prior_slot": "table-image-positive-low",
+    "source_review": "Exact 23/23 cells, exact structure, no holds. Matched Sol also exact.",
+    "native_response_reconciled": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "table": {
+    "attempts": 6,
+    "cap_nanousd": 14000000000,
+    "rated_upper_nanousd": 265423000,
+    "rated_lower_nanousd": 265423000,
+    "unresolved_reserve_nanousd": 0,
+    "states": {
+      "eligible": 6
+    }
+  },
+  "ocr": {
+    "attempts": 4,
+    "cap_nanousd": 12000000000,
+    "rated_upper_nanousd": 156936750,
+    "rated_lower_nanousd": 156936750,
+    "unresolved_reserve_nanousd": 0,
+    "states": {
+      "eligible": 4
+    }
+  }
+}

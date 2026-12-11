@@ -1,0 +1,279 @@
+{
+  "matrix_sha256": "cbbc8c5246d98457110b369cc1f3898d02d1d083190c0d585d9d847aae7d1088",
+  "closed": false,
+  "calls": [
+    {
+      "lane": "table",
+      "case": "image-positive",
+      "arm": "medium",
+      "model": "gpt-6.3-astra",
+      "sha256": "17c86b56c23e41d33ff51b36bf903506d19dcb3238ab8ea5321ec308d0bfc254",
+      "image_sha256": "faf29a9b7cdd8758657bf524beed9067230b6c01e16bc4f41c43332c5dc6c2a9",
+      "source": "testdata/literal-table-fidelity/confirmation-v2/image-positive/page.png",
+      "golden": "testdata/literal-table-fidelity/confirmation-v2/image-positive/golden.html",
+      "reserve_nanousd": 1570720000,
+      "slot": "table-image-positive-medium",
+      "attempt": "table-image-positive-medium",
+      "group": "astra",
+      "state": "blocked",
+      "cost_nanousd": 59794000,
+      "http": 200,
+      "latency_ms": 4479.31,
+      "response_sha256": "6e7d8b726dc590a198322b541a3df46a4efa93ed729b3314056637d2b6b02131",
+      "cost_lower_nanousd": 59794000,
+      "served": "gpt-6.3-astra",
+      "usage": {
+        "input_tokens": 5016,
+        "input_tokens_details": {
+          "cache_write_tokens": 5013,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5013
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 241,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5257
+      },
+      "effort_echo": "medium",
+      "classification": "ValueError"
+    },
+    {
+      "lane": "table",
+      "case": "image-positive",
+      "arm": "sol",
+      "model": "gpt-6.2-sol",
+      "sha256": "fdfe08ab0ade9659fa94d6c2506c6797fe5d44dce30b54da014d16ca07bc5de8",
+      "image_sha256": "faf29a9b7cdd8758657bf524beed9067230b6c01e16bc4f41c43332c5dc6c2a9",
+      "source": "testdata/literal-table-fidelity/confirmation-v2/image-positive/page.png",
+      "golden": "testdata/literal-table-fidelity/confirmation-v2/image-positive/golden.html",
+      "reserve_nanousd": 392680000,
+      "slot": "table-image-positive-sol",
+      "attempt": "table-image-positive-sol",
+      "group": "sol",
+      "state": "blocked",
+      "cost_nanousd": 15333500,
+      "http": 200,
+      "latency_ms": 4447.62,
+      "response_sha256": "1b154ea75fea78139dfcca7e44d471bcc125e062d895f77590cac669c5c09f5b",
+      "cost_lower_nanousd": 15333500,
+      "served": "gpt-6.2-sol",
+      "usage": {
+        "input_tokens": 5090,
+        "input_tokens_details": {
+          "cache_write_tokens": 5087,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5087
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 261,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5351
+      },
+      "effort_echo": "medium",
+      "classification": "ValueError"
+    },
+    {
+      "lane": "table",
+      "case": "image-positive",
+      "arm": "low",
+      "model": "gpt-6.3-astra",
+      "sha256": "899b57d586a8403aacc34dce07d38c1276d44c7a24094a842935ae95970c7da7",
+      "image_sha256": "faf29a9b7cdd8758657bf524beed9067230b6c01e16bc4f41c43332c5dc6c2a9",
+      "source": "testdata/literal-table-fidelity/confirmation-v2/image-positive/page.png",
+      "golden": "testdata/literal-table-fidelity/confirmation-v2/image-positive/golden.html",
+      "reserve_nanousd": 1570720000,
+      "slot": "table-image-positive-low",
+      "attempt": "table-image-positive-low",
+      "group": "astra",
+      "state": "blocked",
+      "cost_nanousd": 59794000,
+      "http": 200,
+      "latency_ms": 5033.02,
+      "response_sha256": "e5a1a2d7c649990b6ed265bc0089a8529055272a887d9e630b31f421d4001181",
+      "cost_lower_nanousd": 59794000,
+      "served": "gpt-6.3-astra",
+      "usage": {
+        "input_tokens": 5016,
+        "input_tokens_details": {
+          "cache_write_tokens": 5013,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5013
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 241,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5257
+      },
+      "effort_echo": "low",
+      "classification": "ValueError"
+    },
+    {
+      "lane": "ocr",
+      "case": "barney",
+      "arm": "high",
+      "model": "gpt-6.3-astra",
+      "sha256": "8041056ba42fe1a76523c48890d948de1655384930d6906c49596f158f8265b3",
+      "image_sha256": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+      "source": "testdata/handwritten-notes-barney-real-images/page-001.jpg",
+      "golden": "testdata/handwritten-notes-barney-real.txt",
+      "reserve_nanousd": 2370720000,
+      "slot": "ocr-barney-high",
+      "attempt": "ocr-barney-high",
+      "group": "astra",
+      "state": "eligible",
+      "cost_nanousd": 64974000,
+      "http": 200,
+      "latency_ms": 18218.17,
+      "response_sha256": "0c30c882f44a4c562435c86062c132459447debe8d325536b8024a861324875e",
+      "cost_lower_nanousd": 64974000,
+      "served": "gpt-6.3-astra",
+      "usage": {
+        "input_tokens": 1302,
+        "input_tokens_details": {
+          "cache_write_tokens": 1299,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1299
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1299,
+        "output_tokens_details": {
+          "reasoning_tokens": 920
+        },
+        "total_tokens": 2601
+      },
+      "effort_echo": "high"
+    },
+    {
+      "lane": "ocr",
+      "case": "barney",
+      "arm": "hydrogen",
+      "model": "gemini-4-hydrogen",
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "image_sha256": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+      "source": "testdata/handwritten-notes-barney-real-images/page-001.jpg",
+      "golden": "testdata/handwritten-notes-barney-real.txt",
+      "reserve_nanousd": 540000000,
+      "slot": "ocr-barney-hydrogen",
+      "attempt": "ocr-barney-hydrogen",
+      "group": "google",
+      "state": "eligible",
+      "cost_nanousd": 44959500,
+      "http": 200,
+      "latency_ms": 26304.44,
+      "response_sha256": "94d000fff6d72a23cdcc6e538df52f7a601451d8c73b4ff401806b8df936346e",
+      "served": "gemini-4-hydrogen",
+      "usage": {
+        "promptTokenCount": 2058,
+        "candidatesTokenCount": 380,
+        "totalTokenCount": 7641,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 985
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1073
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 380
+          }
+        ],
+        "thoughtsTokenCount": 5203,
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "lane": "ocr",
+      "case": "barney",
+      "arm": "medium",
+      "model": "gpt-6.3-astra",
+      "sha256": "a01e95fdcc3bbd0f533a3d647c1912907bf028b92eb371a78fddc7f1824706bc",
+      "image_sha256": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+      "source": "testdata/handwritten-notes-barney-real-images/page-001.jpg",
+      "golden": "testdata/handwritten-notes-barney-real.txt",
+      "reserve_nanousd": 2370720000,
+      "slot": "ocr-barney-medium",
+      "attempt": "ocr-barney-medium",
+      "group": "astra",
+      "state": "eligible",
+      "cost_nanousd": 31374000,
+      "http": 200,
+      "latency_ms": 9473.91,
+      "response_sha256": "6fd32c40261550331e00d7f9f98c5a8e88fcddc52d14356ddbfd8bfa5083c10a",
+      "cost_lower_nanousd": 31374000,
+      "served": "gpt-6.3-astra",
+      "usage": {
+        "input_tokens": 1302,
+        "input_tokens_details": {
+          "cache_write_tokens": 1299,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1299
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 459,
+        "output_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "total_tokens": 1761
+      },
+      "effort_echo": "medium"
+    },
+    {
+      "lane": "ocr",
+      "case": "barney",
+      "arm": "flash",
+      "model": "gemini-3.8-flash",
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "image_sha256": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+      "source": "testdata/handwritten-notes-barney-real-images/page-001.jpg",
+      "golden": "testdata/handwritten-notes-barney-real.txt",
+      "reserve_nanousd": 270000000,
+      "slot": "ocr-barney-flash",
+      "attempt": "ocr-barney-flash",
+      "group": "google",
+      "state": "eligible",
+      "cost_nanousd": 15629250,
+      "http": 200,
+      "latency_ms": 31512.71,
+      "response_sha256": "215014c117cabc7c22c5f093dc7d30816568a86f5e039721a6b568ffa02af7c4",
+      "served": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 2029,
+        "candidatesTokenCount": 386,
+        "totalTokenCount": 5791,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1073
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 956
+          }
+        ],
+        "thoughtsTokenCount": 3376,
+        "serviceTier": "standard"
+      }
+    }
+  ]
+}

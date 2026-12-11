@@ -1,0 +1,238 @@
+{
+  "base": "ddb8ea4f380d45a4318439c69217a3f0ef317f12",
+  "cases": {
+    "table-image-positive-sol": {
+      "lane": "table",
+      "case": "image-positive",
+      "arm": "sol",
+      "model": "gpt-6.2-sol",
+      "sha256": "fdfe08ab0ade9659fa94d6c2506c6797fe5d44dce30b54da014d16ca07bc5de8",
+      "image_sha256": "faf29a9b7cdd8758657bf524beed9067230b6c01e16bc4f41c43332c5dc6c2a9",
+      "source": "testdata/literal-table-fidelity/confirmation-v2/image-positive/page.png",
+      "golden": "testdata/literal-table-fidelity/confirmation-v2/image-positive/golden.html",
+      "reserve_nanousd": 392680000
+    },
+    "table-image-positive-medium": {
+      "lane": "table",
+      "case": "image-positive",
+      "arm": "medium",
+      "model": "gpt-6.3-astra",
+      "sha256": "17c86b56c23e41d33ff51b36bf903506d19dcb3238ab8ea5321ec308d0bfc254",
+      "image_sha256": "faf29a9b7cdd8758657bf524beed9067230b6c01e16bc4f41c43332c5dc6c2a9",
+      "source": "testdata/literal-table-fidelity/confirmation-v2/image-positive/page.png",
+      "golden": "testdata/literal-table-fidelity/confirmation-v2/image-positive/golden.html",
+      "reserve_nanousd": 1570720000
+    },
+    "table-image-positive-low": {
+      "lane": "table",
+      "case": "image-positive",
+      "arm": "low",
+      "model": "gpt-6.3-astra",
+      "sha256": "899b57d586a8403aacc34dce07d38c1276d44c7a24094a842935ae95970c7da7",
+      "image_sha256": "faf29a9b7cdd8758657bf524beed9067230b6c01e16bc4f41c43332c5dc6c2a9",
+      "source": "testdata/literal-table-fidelity/confirmation-v2/image-positive/page.png",
+      "golden": "testdata/literal-table-fidelity/confirmation-v2/image-positive/golden.html",
+      "reserve_nanousd": 1570720000
+    },
+    "table-ambiguity-negative-sol": {
+      "lane": "table",
+      "case": "ambiguity-negative",
+      "arm": "sol",
+      "model": "gpt-6.2-sol",
+      "sha256": "ff6c8ce44f898f1ffac2b1670d34042707346ffbe2fcdd1efeac3241dc511e11",
+      "image_sha256": "75458854bfe3331d761c99f9ac67ad35bf1b5c28620074fd31c08ba5d6052adf",
+      "source": "testdata/literal-table-fidelity/confirmation-v2/ambiguity-negative/page.png",
+      "golden": "testdata/literal-table-fidelity/confirmation-v2/ambiguity-negative/golden.html",
+      "reserve_nanousd": 392680000
+    },
+    "table-ambiguity-negative-medium": {
+      "lane": "table",
+      "case": "ambiguity-negative",
+      "arm": "medium",
+      "model": "gpt-6.3-astra",
+      "sha256": "1ec9a6095e7c893b25347a47d484dfc1b7287f0db5f897db0a5b56cf6907eb1d",
+      "image_sha256": "75458854bfe3331d761c99f9ac67ad35bf1b5c28620074fd31c08ba5d6052adf",
+      "source": "testdata/literal-table-fidelity/confirmation-v2/ambiguity-negative/page.png",
+      "golden": "testdata/literal-table-fidelity/confirmation-v2/ambiguity-negative/golden.html",
+      "reserve_nanousd": 1570720000
+    },
+    "table-ambiguity-negative-low": {
+      "lane": "table",
+      "case": "ambiguity-negative",
+      "arm": "low",
+      "model": "gpt-6.3-astra",
+      "sha256": "e908483ecd2e81b6cc7762112578df7c85fdf5e97d0699e733052ef7a4b8db28",
+      "image_sha256": "75458854bfe3331d761c99f9ac67ad35bf1b5c28620074fd31c08ba5d6052adf",
+      "source": "testdata/literal-table-fidelity/confirmation-v2/ambiguity-negative/page.png",
+      "golden": "testdata/literal-table-fidelity/confirmation-v2/ambiguity-negative/golden.html",
+      "reserve_nanousd": 1570720000
+    },
+    "table-native-positive-sol": {
+      "lane": "table",
+      "case": "native-positive",
+      "arm": "sol",
+      "model": "gpt-6.2-sol",
+      "sha256": "4134c7f856a7276769b8768200ed796bb3ce24be8865a5b8c534b5ee3bfc943f",
+      "image_sha256": "ab4ff79d69653ffb7907326424b7d24a7380a909585eb77c7b803bf99eab3c0f",
+      "source": "testdata/literal-table-fidelity/confirmation-v2/native-positive/page.png",
+      "golden": "testdata/literal-table-fidelity/confirmation-v2/native-positive/golden.html",
+      "reserve_nanousd": 392680000
+    },
+    "table-native-positive-medium": {
+      "lane": "table",
+      "case": "native-positive",
+      "arm": "medium",
+      "model": "gpt-6.3-astra",
+      "sha256": "e2a212012dc5b4f64d322071c939e671294a9c4042b2a52fcda2506d5e0e3f3a",
+      "image_sha256": "ab4ff79d69653ffb7907326424b7d24a7380a909585eb77c7b803bf99eab3c0f",
+      "source": "testdata/literal-table-fidelity/confirmation-v2/native-positive/page.png",
+      "golden": "testdata/literal-table-fidelity/confirmation-v2/native-positive/golden.html",
+      "reserve_nanousd": 1570720000
+    },
+    "table-native-positive-low": {
+      "lane": "table",
+      "case": "native-positive",
+      "arm": "low",
+      "model": "gpt-6.3-astra",
+      "sha256": "ab42bd09701f7e7b74f73702a1c4bbb457df96606b3c699d2a732f1d038e80c4",
+      "image_sha256": "ab4ff79d69653ffb7907326424b7d24a7380a909585eb77c7b803bf99eab3c0f",
+      "source": "testdata/literal-table-fidelity/confirmation-v2/native-positive/page.png",
+      "golden": "testdata/literal-table-fidelity/confirmation-v2/native-positive/golden.html",
+      "reserve_nanousd": 1570720000
+    },
+    "ocr-barney-hydrogen": {
+      "lane": "ocr",
+      "case": "barney",
+      "arm": "hydrogen",
+      "model": "gemini-4-hydrogen",
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "image_sha256": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+      "source": "testdata/handwritten-notes-barney-real-images/page-001.jpg",
+      "golden": "testdata/handwritten-notes-barney-real.txt",
+      "reserve_nanousd": 540000000
+    },
+    "ocr-barney-flash": {
+      "lane": "ocr",
+      "case": "barney",
+      "arm": "flash",
+      "model": "gemini-3.8-flash",
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "image_sha256": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+      "source": "testdata/handwritten-notes-barney-real-images/page-001.jpg",
+      "golden": "testdata/handwritten-notes-barney-real.txt",
+      "reserve_nanousd": 270000000
+    },
+    "ocr-barney-high": {
+      "lane": "ocr",
+      "case": "barney",
+      "arm": "high",
+      "model": "gpt-6.3-astra",
+      "sha256": "8041056ba42fe1a76523c48890d948de1655384930d6906c49596f158f8265b3",
+      "image_sha256": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+      "source": "testdata/handwritten-notes-barney-real-images/page-001.jpg",
+      "golden": "testdata/handwritten-notes-barney-real.txt",
+      "reserve_nanousd": 2370720000
+    },
+    "ocr-barney-medium": {
+      "lane": "ocr",
+      "case": "barney",
+      "arm": "medium",
+      "model": "gpt-6.3-astra",
+      "sha256": "a01e95fdcc3bbd0f533a3d647c1912907bf028b92eb371a78fddc7f1824706bc",
+      "image_sha256": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+      "source": "testdata/handwritten-notes-barney-real-images/page-001.jpg",
+      "golden": "testdata/handwritten-notes-barney-real.txt",
+      "reserve_nanousd": 2370720000
+    },
+    "ocr-alverson-hydrogen": {
+      "lane": "ocr",
+      "case": "alverson",
+      "arm": "hydrogen",
+      "model": "gemini-4-hydrogen",
+      "sha256": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701",
+      "image_sha256": "74876a4568c5fdc459b78fde2b6e3216038fcd6e247972432d31207fcc94c198",
+      "source": "testdata/handwritten-notes-alverson-real-images/page-001.jpg",
+      "golden": "testdata/handwritten-notes-alverson-real.txt",
+      "reserve_nanousd": 540000000
+    },
+    "ocr-alverson-flash": {
+      "lane": "ocr",
+      "case": "alverson",
+      "arm": "flash",
+      "model": "gemini-3.8-flash",
+      "sha256": "d636ebf258cf1e993cd60bc1691a29c41676f7edc97f7889ec210ddc92189e4d",
+      "image_sha256": "74876a4568c5fdc459b78fde2b6e3216038fcd6e247972432d31207fcc94c198",
+      "source": "testdata/handwritten-notes-alverson-real-images/page-001.jpg",
+      "golden": "testdata/handwritten-notes-alverson-real.txt",
+      "reserve_nanousd": 270000000
+    },
+    "ocr-alverson-high": {
+      "lane": "ocr",
+      "case": "alverson",
+      "arm": "high",
+      "model": "gpt-6.3-astra",
+      "sha256": "7c7cee09860138ba7b45e3c2dd8a0cb50f36e9ffb899f16bf4a048aad69b1bfc",
+      "image_sha256": "74876a4568c5fdc459b78fde2b6e3216038fcd6e247972432d31207fcc94c198",
+      "source": "testdata/handwritten-notes-alverson-real-images/page-001.jpg",
+      "golden": "testdata/handwritten-notes-alverson-real.txt",
+      "reserve_nanousd": 2370720000
+    },
+    "ocr-alverson-medium": {
+      "lane": "ocr",
+      "case": "alverson",
+      "arm": "medium",
+      "model": "gpt-6.3-astra",
+      "sha256": "0961ab858155e68ddb69b02f30bddeb2bc698e2a4aef207831df0d78ea68317a",
+      "image_sha256": "74876a4568c5fdc459b78fde2b6e3216038fcd6e247972432d31207fcc94c198",
+      "source": "testdata/handwritten-notes-alverson-real-images/page-001.jpg",
+      "golden": "testdata/handwritten-notes-alverson-real.txt",
+      "reserve_nanousd": 2370720000
+    }
+  },
+  "cap_nanousd": {
+    "table": 14000000000,
+    "ocr": 12000000000
+  },
+  "max_planned_reserve_nanousd": {
+    "table": 12565760000,
+    "ocr": 11642880000
+  },
+  "concurrency": 1,
+  "subject_output_cache": false,
+  "judges": [],
+  "fixture_classes": {
+    "table": "authored synthetic",
+    "ocr": "rights-reviewed public LOC"
+  },
+  "files": {
+    "benchmarks/scripts/scout128_doc_web.py": "a1dbdc71bbba26e79bbcc20924efefdc200b5dd796dee01c8c400898837ef1f4",
+    "configs/recipes/recipe-pdf-literal-tables-html.yaml": "18231159a9bc509d9b0857d214e60a842b9056228fce6e203d5d0b113a6afb8b",
+    "docs/evals/evidence/102-minimax-m4/matrix.json": "d834ac462bed67e1d388fc7471e1cc044fbdf60def7c785bfa34d8430d9b6d8f",
+    "modules/common/table_source_review.py": "f8df50c8ea4f0999c974798c217f7f33058608fb47003b4f30fcfed32ace6ee2",
+    "modules/adapter/literal_table_review_v1/main.py": "ee1070cb15d48177ed28354acaa510394bc806df5b070efdde2c111aeaa9db17",
+    "modules/extract/ocr_ai_gpt51_v1/main.py": "bd80f4d050a1eacc6442295471d9727bfd16ff674b84c2d64cec0e491cd96b95",
+    "doc_web/literal_tables.py": "f88035148e70db6e32332a459459da04088660aab4444d97ab6af9dc256dfffb",
+    "doc_web/literal_fidelity.py": "39e4ec0148dd886af7e87d5a762bb043068d1c1a3d06fe742c9820e10fae344a",
+    "benchmarks/scorers/handwritten_notes_transcription.py": "3e8ab803e94b22b139e78d51bd029f6502ecac03a170f2dd7955b86afd67ee6b",
+    "benchmarks/scripts/scout116_doc_web_score.py": "56e250da5250900aac1be02151bc755a45881339ff01e92ce95f6b975070b579",
+    "benchmarks/scripts/scout116_doc_web.py": "637d3f0c1cdc0d08db034b345165e31e17161b34a449d04d3bb007c9013c1175",
+    "benchmarks/scripts/scout124_docweb.py": "1d68fb3a9f70de29e1f89339c1e8a4e0bc8bfeacd93ab97c6d8b2f396d7855bf",
+    "testdata/literal-table-fidelity/confirmation-v2/image-positive/page.png": "faf29a9b7cdd8758657bf524beed9067230b6c01e16bc4f41c43332c5dc6c2a9",
+    "testdata/literal-table-fidelity/confirmation-v2/image-positive/golden.html": "f475d70caf451d94b9346e449fa23ea125c73e016440063e46b01a7103358162",
+    "testdata/literal-table-fidelity/confirmation-v2/image-positive/source.json": "9e57abd8a22e13999d2e9226839599186de8b65c6f1790c572d6823c4dd1735f",
+    "testdata/literal-table-fidelity/confirmation-v2/ambiguity-negative/page.png": "75458854bfe3331d761c99f9ac67ad35bf1b5c28620074fd31c08ba5d6052adf",
+    "testdata/literal-table-fidelity/confirmation-v2/ambiguity-negative/golden.html": "131d0c4b32d751505fde26346bd11c4be57fd0d06aa495490a3373b4eff4b68d",
+    "testdata/literal-table-fidelity/confirmation-v2/ambiguity-negative/source.json": "51cb64fe970a8c2ab19f1833b981158d5c36e82f45d9531758237a1c6a74df37",
+    "testdata/literal-table-fidelity/confirmation-v2/native-positive/page.png": "ab4ff79d69653ffb7907326424b7d24a7380a909585eb77c7b803bf99eab3c0f",
+    "testdata/literal-table-fidelity/confirmation-v2/native-positive/golden.html": "d951fa83a93a2aa489301fb0407f1f76fda6839e5e7bff2718d224795ff4c0ba",
+    "testdata/literal-table-fidelity/confirmation-v2/native-positive/source.json": "215a697e99c6b5934f27df124ee7207242eac306c5d1e3527476b8e6aca937ff",
+    "testdata/handwritten-notes-barney-real-images/page-001.jpg": "aaf212e6091d913ded7117dd61f1437a83c57af4f974809e7fb96c11a813d9c5",
+    "testdata/handwritten-notes-barney-real.txt": "78827ef175378bd2c55d0405fc35213acfc17e348b5edd48b1e089525a83e2bf",
+    "docs/evals/evidence/094-hydrogen/rendered/ocr-barney-candidate.json": "feed8f917d7cc67c2ec3c83f112e602b4053a5ac1beb31be37093a9eda0ce7f0",
+    "docs/evals/evidence/094-hydrogen/rendered/ocr-barney-control.json": "f4482092b0954d423a511c1e929d3ab4fc29cde2ea058a37ffc39454b4fdd1ea",
+    "testdata/handwritten-notes-alverson-real-images/page-001.jpg": "74876a4568c5fdc459b78fde2b6e3216038fcd6e247972432d31207fcc94c198",
+    "testdata/handwritten-notes-alverson-real.txt": "54291e20b842e2299fee392cd881a202f181263da10f4e85cb8ca49dfe74ac27",
+    "docs/evals/evidence/094-hydrogen/rendered/ocr-alverson-candidate.json": "ffe297b68ea7dc279cd669c894e5b5a0e5fce7b102309c74aca9b50d1dcdf65e",
+    "docs/evals/evidence/094-hydrogen/rendered/ocr-alverson-control.json": "9ae0c91026148143e0e5cb7a2a5a764c7a5c3c45347db878bfa6dcc3aacaeaf7"
+  }
+}

@@ -1,3 +1,9 @@
+## [2026-12-11-01] — Screen GPT-6.3 Astra for tables and handwriting (Story 279)
+
+- Record two fresh literal-table panels and the public Barney comparison
+  with exact provider usage and offline receipt replay. Keep Sol as the
+  table source reader and retain the reviewed Hydrogen and Flash roles.
+
 ## [2026-12-04-01] — Measure MiniMax M4 handwriting fidelity (Story 278)
 
 - Record the matched public Barney comparison, source-fidelity stop, measured

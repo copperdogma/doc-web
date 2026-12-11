@@ -46,7 +46,7 @@ evals:
     pipeline_stage: extract
     runner: custom
     command: "PYTHONPATH=. python benchmarks/scripts/run_literal_table_fidelity.py --manifest output/story244-eval/development.json --out output/story244-eval/fresh --variant literal"
-    story_refs: ["245", "253", "254", "255", "257", "258", "263", "264", "265", "267", "272", "273", "274", "277"]
+    story_refs: ["245", "253", "254", "255", "257", "258", "263", "264", "265", "267", "272", "273", "274", "277", "279"]
     category_refs: ["spec:2", "spec:3", "spec:6"]
     spec_refs: ["spec:2.1", "spec:2.2", "spec:3.1", "spec:6"]
     compromise_refs: ["C1", "C3", "C6"]
@@ -56,6 +56,11 @@ evals:
       silent_substitutions: 0
       harmful_control_changes: 0
     scores:
+      - model: "gpt-6.3-astra native medium and low/32768 Scout128"
+        measured: "2026-12-11"
+        git_sha: "ddb8ea4+attempt103-uncommitted"
+        metrics: {cases_per_arm: 2, clear_cells_per_arm: 29, mandatory_holds_per_arm: 2, harmful_control_changes: 0, astra_medium_cost_usd: 0.117468, astra_low_cost_usd: 0.117468, sol_medium_cost_usd: 0.030487, astra_medium_latency_ms: 8237.20, astra_low_latency_ms: 10084.63, sol_medium_latency_ms: 8575.26}
+        note: "Attempt103/Story279. Both Astra levels tie fresh canonical Sol on 29 clear cells and two required holds. Medium only 3.9% faster; both Astra levels cost 3.85x Sol. Retain Sol; native13 not triggered. $0.265423 rated, $0 unresolved."
       - model: "z-ai/glm-5.4-20261202 PrimeIntellect low/32768 Scout124"
         measured: "2026-12-03"
         metrics: {candidate_calls: 0, control_calls: 0, cost_usd: 0}
@@ -136,6 +141,11 @@ evals:
           Fullownerrecord attempts/085-gpt61-terra-source-fidelity.md; inclusiveUSD.27373875/12 unknown0.'
 
     attempts:
+      - id: "103"
+        date: "2026-12-11"
+        status: failed
+        approach: "Scout128 exact native GPT-6.3 Astra medium and low versus current Sol 6.2 source-only reader on two authored images."
+        note: "Both levels tie Sol in source fidelity and holds, yet fail the operating-benefit gate. No native13 dispatch or export qualification. Attempt103/Story279."
       - id: "089"
         date: 2026-11-10
         status: completed
@@ -4251,7 +4261,7 @@ evals:
     command: "python benchmarks/scripts/run_handwritten_notes_eval.py --image-recipe configs/recipes/recipe-images-ocr-html-handwritten-notes-gemini-rescue.yaml --pdf-recipe configs/recipes/recipe-pdf-ocr-html-handwritten-notes-gemini-rescue.yaml --image-case-id image-handwritten-rescue --pdf-case-id pdf-handwritten-rescue --instrument --output benchmarks/results/handwritten-notes-story189-real-expanded.json"
     scorer: benchmarks/scorers/handwritten_notes_transcription.py
     golden: benchmarks/golden/handwritten-notes/corpus.json
-    story_refs: ["179", "182", "185", "186", "189", "191", "192", "208", "230", "238", "239", "249", "257", "258", "263", "264", "265", "267", "272", "273", "274", "275", "277", "278"]
+    story_refs: ["179", "182", "185", "186", "189", "191", "192", "208", "230", "238", "239", "249", "257", "258", "263", "264", "265", "267", "272", "273", "274", "275", "277", "278", "279"]
     category_refs: ["spec:1", "spec:2", "spec:8"]
     compromise_refs: []
 
@@ -4261,6 +4271,11 @@ evals:
       note: "The target still marks the desired passing bar, but the widened default corpus now includes two real handwritten fixtures that the maintained rescue seam does not clear."
 
     scores:
+      - model: "gpt-6.3-astra native high and medium/32768 Scout128"
+        measured: "2026-12-11"
+        git_sha: "ddb8ea4+attempt103-uncommitted"
+        metrics: {cases_per_arm: 1, astra_high_ratio: 0.978693, astra_medium_ratio: 0.967207, hydrogen_ratio: 0.988481, flash_ratio: 0.986705, astra_high_cost_usd: 0.064974, astra_medium_cost_usd: 0.031374, hydrogen_cost_usd: 0.0449595, flash_cost_usd: 0.01562925}
+        note: "Attempt103/Story279. Both Astra efforts delivered valid HTML/metadata and missed the .99 Barney gate with source substitutions. Retain reviewed Hydrogen and Flash; Alverson held. $0.15693675 rated, $0 unresolved."
       - model: "minimax/minimax-m4-20261203 Minimax high/32768 Scout125"
         measured: "2026-12-04"
         git_sha: "bbdc7901+attempt102-uncommitted"
@@ -4847,6 +4862,11 @@ evals:
           inclusiveUSD.27373875/12 unknown0.
 
     attempts:
+      - id: "103"
+        date: "2026-12-11"
+        status: failed
+        approach: "Scout128 exact native GPT-6.3 Astra high and medium matched to fresh Hydrogen and Flash on the original public LOC Barney spread."
+        note: "Both candidate arms had valid terminal output below .99. Retain current roles. Alverson and consumer proof remained gated. Attempt103/Story279."
       - id: "089"
         date: 2026-11-10
         status: completed
