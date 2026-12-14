@@ -1,0 +1,126 @@
+{
+  "owner": "Doc Web",
+  "worktree": "/Users/cam/.codex/worktrees/deepseek1214/doc-web",
+  "branch": "codex/deepseek1214",
+  "base": "e14d1178da661f14235d2af6621630e591ffb936",
+  "classification": "Public source inputs and protected provider responses, owner-only ignored storage.",
+  "regeneration": "docs/evals/attempts/104-deepseek1214-source-fidelity.md",
+  "files": {
+    "benchmarks/scripts/scout129_docweb.py": {
+      "bytes": 22868,
+      "sha256": "f1014273c6cc6599e176e85944022487ba07916973fa6cec5f2ff774ed947644"
+    },
+    "benchmarks/scripts/scout129_receipts.py": {
+      "bytes": 3650,
+      "sha256": "83dc42a3869b09d4e25c967f26b6f0f4ab26d82519d3e65ce144c939eba9b8bd"
+    },
+    "output/fixtures/scout129-ds1214/loc-wills.jpg": {
+      "bytes": 114594,
+      "sha256": "5ba0e3cde1eb6c09e275809a8410c7b5f5ee170f2088c60a6bf494ea331b6157"
+    },
+    "output/fixtures/scout129-ds1214/ocr-alverson-ds.request.json": {
+      "bytes": 568456,
+      "sha256": "b37e926894d472c7561b411f3e64a2c8169bfeedba2e87a049080c8c81d45ff8"
+    },
+    "output/fixtures/scout129-ds1214/ocr-alverson-flash.request.json": {
+      "bytes": 568176,
+      "sha256": "d636ebf258cf1e993cd60bc1691a29c41676f7edc97f7889ec210ddc92189e4d"
+    },
+    "output/fixtures/scout129-ds1214/ocr-alverson-hydrogen.request.json": {
+      "bytes": 568202,
+      "sha256": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701"
+    },
+    "output/fixtures/scout129-ds1214/ocr-barney-ds-recovery.response.json": {
+      "bytes": 954,
+      "sha256": "f03f45c054d355f48a3f3c0d08c5bc5ceefded64ef9a74dc1cc8878d1ceffd3f"
+    },
+    "output/fixtures/scout129-ds1214/ocr-barney-ds.request.json": {
+      "bytes": 204840,
+      "sha256": "915c81b3a9ef94f58384ad46446f9a3b18c4d293a2d09c2f57a579bd47806cd7"
+    },
+    "output/fixtures/scout129-ds1214/ocr-barney-ds.response.json": {
+      "bytes": 955,
+      "sha256": "21d4a9075c697f23e29136b99bf3ef5b5f3687d30ddb5e8670ff11dcce619711"
+    },
+    "output/fixtures/scout129-ds1214/ocr-barney-flash.request.json": {
+      "bytes": 204560,
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124"
+    },
+    "output/fixtures/scout129-ds1214/ocr-barney-hydrogen.request.json": {
+      "bytes": 204586,
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0"
+    },
+    "output/fixtures/scout129-ds1214/ocr-wills-ds.request.json": {
+      "bytes": 156680,
+      "sha256": "c77db2569975323b0e47428501972ef695e226b0dea8d024f0b14205abb1e0de"
+    },
+    "output/fixtures/scout129-ds1214/ocr-wills-flash.request.json": {
+      "bytes": 156400,
+      "sha256": "e286676c7a24b22f2620d3be972950e9e5cf1811c18e3c1f9f427e9ea06b8dfa"
+    },
+    "output/fixtures/scout129-ds1214/ocr-wills-hydrogen.request.json": {
+      "bytes": 156426,
+      "sha256": "b83ad78b27aa75eedbc61b691dc05c644b642e5c33a5756a2facd90e62e415a9"
+    },
+    "output/fixtures/scout129-ds1214/runtime-12-candidate-detector-4-recovery.response.json": {
+      "bytes": 954,
+      "sha256": "4f92481940958e33b324fcb3ac711c95d3962fe602109751cdead2f9a94bc5ab"
+    },
+    "output/fixtures/scout129-ds1214/runtime-12-candidate-detector-4.request.json": {
+      "bytes": 1501191,
+      "sha256": "28b16858068f7cd60ae40353938ce65193f8645374326d9bdd7bdf993b365354"
+    },
+    "output/fixtures/scout129-ds1214/runtime-12-candidate-detector-4.response.json": {
+      "bytes": 955,
+      "sha256": "a7814e2e0beedfe8f0e1faba4e1500be20cdce72bb9dc8e44c533586bc3d8e63"
+    },
+    "output/fixtures/scout129-ds1214/runtime-12-control-caption-1.request.json": {
+      "bytes": 1497599,
+      "sha256": "d07180467cf1c95a0eb6e12998e97d9f6a29e1db9d14ec71d551159a08dfef6d"
+    },
+    "output/fixtures/scout129-ds1214/runtime-12-control-caption-2.request.json": {
+      "bytes": 1497599,
+      "sha256": "b8c4381b8d4643bd8d0dcbf0854e7f32f202956cb580c01b8b6ed13948733a80"
+    },
+    "output/fixtures/scout129-ds1214/runtime-12-control-caption-3.request.json": {
+      "bytes": 1497599,
+      "sha256": "311aefecd035b0dffc0cc425f59467f7a10c4c96c1cd8d9bf41d7382427cb201"
+    },
+    "output/fixtures/scout129-ds1214/runtime-12-control-caption-4.request.json": {
+      "bytes": 1497599,
+      "sha256": "fae751f585c6e62797112ce67a625198a58872ae5143cb4c34225f12a98336b6"
+    },
+    "output/fixtures/scout129-ds1214/runtime-12-control-detector-4.request.json": {
+      "bytes": 1499717,
+      "sha256": "c3239d023e9a7439ac0a5b7a3dfffc381333918ed9bdb49b885735f1acd8c20d"
+    },
+    "output/fixtures/scout129-ds1214/runtime-122-candidate-detector-3.request.json": {
+      "bytes": 9782706,
+      "sha256": "b6fb34c7ed3b1899a8a256bae11776658384213c0347e5ae94594afcc77c1edb"
+    },
+    "output/fixtures/scout129-ds1214/runtime-122-control-caption-1.request.json": {
+      "bytes": 9779114,
+      "sha256": "ac340ba820c8ce65cd3908e5b8e080781590adcfc6689eda5cd95c4f8824a505"
+    },
+    "output/fixtures/scout129-ds1214/runtime-122-control-caption-2.request.json": {
+      "bytes": 9779114,
+      "sha256": "3ae8f4bc17de384ef136dcd8d145576a9b7bb7eb28443771a4dd73a0f3f49eb7"
+    },
+    "output/fixtures/scout129-ds1214/runtime-122-control-caption-3.request.json": {
+      "bytes": 9779114,
+      "sha256": "547781084edde43880313c8efeb40e1c8d9020294827d343f30051e987d044a1"
+    },
+    "output/fixtures/scout129-ds1214/runtime-122-control-detector-3.request.json": {
+      "bytes": 9781232,
+      "sha256": "b37984917ea1510f4bbe98ec7db1356d7d2f8617185a1abee6937d3292db3b3a"
+    },
+    "tests/test_scout129_docweb.py": {
+      "bytes": 1257,
+      "sha256": "fe5c62ceeb6157d21c7f41e2f39c160a6cdcdf5d3b8cdf15e6018070c07fd408"
+    },
+    "tools/scout129_crop_runtime.py": {
+      "bytes": 4230,
+      "sha256": "25d749f2606028086f555d8a42346904f9ab625a0f6371cbff5ef074a77c5dd8"
+    }
+  }
+}

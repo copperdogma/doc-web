@@ -1,0 +1,44 @@
+{
+  "closed": true,
+  "calls": [
+    {
+      "attempt": "runtime-12-candidate-detector-4",
+      "slot": "runtime-12-candidate-detector-4",
+      "model": "deepseek/deepseek-v4.1-flash-20261214",
+      "request_sha256": "28b16858068f7cd60ae40353938ce65193f8645374326d9bdd7bdf993b365354",
+      "reservation": 187000000,
+      "cost_nanousd": 0,
+      "state": "recoverable",
+      "latency_ms": 2089.14,
+      "http": 429,
+      "response_sha256": "a7814e2e0beedfe8f0e1faba4e1500be20cdce72bb9dc8e44c533586bc3d8e63",
+      "error_code": 429,
+      "error_message": "Provider returned error",
+      "failure": "ValueError: provider rejected request or omitted usage",
+      "limit_source": "upstream_provider_shared_pool",
+      "provider": "Cloudflare",
+      "billing": "https://openrouter.ai/pricing"
+    },
+    {
+      "attempt": "runtime-12-candidate-detector-4-recovery",
+      "slot": "runtime-12-candidate-detector-4",
+      "model": "deepseek/deepseek-v4.1-flash-20261214",
+      "request_sha256": "28b16858068f7cd60ae40353938ce65193f8645374326d9bdd7bdf993b365354",
+      "reservation": 187000000,
+      "cost_nanousd": 0,
+      "state": "capacity-stop",
+      "latency_ms": 762.34,
+      "http": 429,
+      "response_sha256": "4f92481940958e33b324fcb3ac711c95d3962fe602109751cdead2f9a94bc5ab",
+      "error_code": 429,
+      "error_message": "Provider returned error",
+      "failure": "ValueError: provider rejected request or omitted usage",
+      "limit_source": "upstream_provider_shared_pool",
+      "provider": "Cloudflare",
+      "billing": "https://openrouter.ai/pricing"
+    }
+  ],
+  "cap_nanousd": 1750000000,
+  "accounted_known_nanousd": 0,
+  "unknown_reserved_nanousd": 0
+}

@@ -259,7 +259,8 @@
           "274",
           "275",
           "277",
-          "279"
+          "279",
+          "280"
         ],
         "adr_ids": [
           "ADR-001",
@@ -432,7 +433,8 @@
           "274",
           "275",
           "277",
-          "278"
+          "278",
+          "280"
         ],
         "adr_ids": [],
         "eval_ids": [
@@ -580,7 +582,8 @@
           "274",
           "275",
           "277",
-          "279"
+          "279",
+          "280"
         ],
         "adr_ids": [
           "ADR-001",
@@ -765,7 +768,8 @@
           "275",
           "277",
           "278",
-          "279"
+          "279",
+          "280"
         ],
         "adr_ids": [
           "ADR-002"
@@ -1025,7 +1029,8 @@
           "274",
           "275",
           "277",
-          "279"
+          "279",
+          "280"
         ],
         "eval_ids": [
           "literal-table-fidelity",
@@ -1044,11 +1049,11 @@
           ],
           "why_now": "",
           "last_relevant_action": {
-            "date": "2026-12-11",
+            "date": "2026-12-14",
             "source_type": "eval-attempt",
             "source": "docs/evals/registry.yaml",
-            "source_id": "103",
-            "summary": "Both levels tie Sol in source fidelity and holds, yet fail the operating-benefit gate. No native13 dispatch or export qualification. Attempt103/Story279."
+            "source_id": "107",
+            "summary": "Exact original multimodal count unavailable, no calls. Retain Sol 6.2. Attempt107/Story280, service cost across roles USD 0.11689855."
           },
           "story_ids": [
             "131",
@@ -1114,7 +1119,8 @@
             "274",
             "275",
             "277",
-            "279"
+            "279",
+            "280"
           ],
           "eval_ids": [
             "literal-table-fidelity",
@@ -1168,7 +1174,8 @@
           "273",
           "274",
           "277",
-          "279"
+          "279",
+          "280"
         ],
         "eval_ids": [
           "literal-table-fidelity"
@@ -1185,11 +1192,11 @@
           ],
           "why_now": "",
           "last_relevant_action": {
-            "date": "2026-12-11",
+            "date": "2026-12-14",
             "source_type": "eval-attempt",
             "source": "docs/evals/registry.yaml",
-            "source_id": "103",
-            "summary": "Both levels tie Sol in source fidelity and holds, yet fail the operating-benefit gate. No native13 dispatch or export qualification. Attempt103/Story279."
+            "source_id": "107",
+            "summary": "Exact original multimodal count unavailable, no calls. Retain Sol 6.2. Attempt107/Story280, service cost across roles USD 0.11689855."
           },
           "story_ids": [
             "022",
@@ -1227,7 +1234,8 @@
             "273",
             "274",
             "277",
-            "279"
+            "279",
+            "280"
           ],
           "eval_ids": [
             "literal-table-fidelity"
@@ -1408,7 +1416,8 @@
           "273",
           "274",
           "275",
-          "277"
+          "277",
+          "280"
         ],
         "eval_ids": [
           "image-crop-extraction",
@@ -1459,7 +1468,8 @@
             "273",
             "274",
             "275",
-            "277"
+            "277",
+            "280"
           ],
           "eval_ids": [
             "image-crop-extraction",
@@ -16076,6 +16086,72 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "280",
+      "title": "DeepSeek V4.1 Flash 1214 source fidelity evaluation",
+      "path": "docs/stories/story-280-deepseek1214-source-fidelity.md",
+      "status": "Done",
+      "priority": "Medium",
+      "ideal_refs": [
+        "req:3",
+        "req:4",
+        "req:6"
+      ],
+      "spec_refs": [
+        "spec:2.1",
+        "spec:4.1",
+        "spec:4.2",
+        "spec:6"
+      ],
+      "decision_refs": [
+        "ADR-001",
+        "ADR-002"
+      ],
+      "adr_ids": [
+        "ADR-001",
+        "ADR-002"
+      ],
+      "depends_on": [],
+      "category_refs": [
+        "spec:2",
+        "spec:4",
+        "spec:6",
+        "spec:8"
+      ],
+      "compromise_refs": [
+        "C1",
+        "C4",
+        "C6"
+      ],
+      "input_coverage_refs": [
+        "handwritten-notes"
+      ],
+      "architecture_domains": [
+        "ocr_and_extraction"
+      ],
+      "roadmap_tags": [],
+      "blocker_summary": "",
+      "blocker_evidence": "",
+      "unblock_condition": "",
+      "last_work_log_entry": null,
+      "legacy_build_map_refs": "",
+      "metadata_source": "frontmatter",
+      "missing_frontmatter_keys": [],
+      "actionability": {
+        "source_kind": "story",
+        "source_id": "280",
+        "source_path": "docs/stories/story-280-deepseek1214-source-fidelity.md",
+        "recommended_now": false,
+        "posture": "completed",
+        "why_now": "",
+        "last_relevant_action": {
+          "date": null,
+          "source_type": "story-status",
+          "source": "docs/stories/story-280-deepseek1214-source-fidelity.md",
+          "summary": ""
+        }
+      }
     }
   ],
   "adrs": [
@@ -16224,7 +16300,8 @@
         "273",
         "274",
         "277",
-        "279"
+        "279",
+        "280"
       ],
       "compromise_refs": [
         "C1",
@@ -16500,6 +16577,30 @@
       },
       "attempts": [
         {
+          "id": "107",
+          "date": "2026-12-14",
+          "status": "inconclusive",
+          "approach": "Scout129 DeepSeek V4.1 Flash 1214 DeepSeek-only approved access window. Attempt106 Cloudflare was redirected at free preflight.",
+          "note": "Exact original multimodal count unavailable, no calls. Retain Sol 6.2. Attempt107/Story280, service cost across roles USD 0.11689855.",
+          "retry_when": []
+        },
+        {
+          "id": "105",
+          "date": "2026-12-14",
+          "status": "inconclusive",
+          "approach": "Scout129 DeepSeek V4.1 Flash 1214 via OpenRouter DeepSeek only, public fixtures and unchanged account settings.",
+          "note": "Zero calls. Exact original multimodal preflight counter still unavailable. Retain Sol 6.2. Quality unmeasured. USD 0 and no outstanding exposure. Attempt105/Story280.",
+          "retry_when": []
+        },
+        {
+          "id": "104",
+          "date": "2026-12-14",
+          "status": "inconclusive",
+          "approach": "Scout129 DeepSeek V4.1 Flash 1214 via OpenRouter Cloudflare only, ZDR.",
+          "note": "Low planned, zero calls. Exact original multimodal preflight counter unavailable. Retain Sol 6.2. Quality unmeasured. USD 0 and no outstanding exposure. Attempt104/Story280.",
+          "retry_when": []
+        },
+        {
           "id": "103",
           "date": "2026-12-11",
           "status": "failed",
@@ -16642,11 +16743,11 @@
         ],
         "why_now": "",
         "last_relevant_action": {
-          "date": "2026-12-11",
+          "date": "2026-12-14",
           "source_type": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "source_id": "103",
-          "summary": "Both levels tie Sol in source fidelity and holds, yet fail the operating-benefit gate. No native13 dispatch or export qualification. Attempt103/Story279."
+          "source_id": "107",
+          "summary": "Exact original multimodal count unavailable, no calls. Retain Sol 6.2. Attempt107/Story280, service cost across roles USD 0.11689855."
         }
       }
     },
@@ -16939,7 +17040,8 @@
         "273",
         "274",
         "275",
-        "277"
+        "277",
+        "280"
       ],
       "compromise_refs": [
         "C4"
@@ -17801,6 +17903,30 @@
       },
       "attempts": [
         {
+          "id": "107",
+          "date": "2026-12-14",
+          "status": "failed",
+          "approach": "Scout129 DeepSeek V4.1 Flash 1214 DeepSeek-only approved access window. Attempt106 Cloudflare was redirected at free preflight.",
+          "note": "Actual driver lost 5399 logo, 139 seal, 740 signature dark pixels, $0.00598185 / 38.901s detector. Flash Preview returned unparseable arrays twice, no final control pixels. Retain operator review. Attempt107/Story280, service cost across roles USD 0.11689855.",
+          "retry_when": []
+        },
+        {
+          "id": "105",
+          "date": "2026-12-14",
+          "status": "inconclusive",
+          "approach": "Scout129 DeepSeek V4.1 Flash 1214 via OpenRouter DeepSeek only, public fixtures and unchanged account settings.",
+          "note": "No dispatch. DeepSeek-only endpoint excluded by the owner account policy confirmed on the shared route. Retain reviewed Flash. Quality unmeasured. USD 0 and no outstanding exposure. Attempt105/Story280.",
+          "retry_when": []
+        },
+        {
+          "id": "104",
+          "date": "2026-12-14",
+          "status": "inconclusive",
+          "approach": "Scout129 DeepSeek V4.1 Flash 1214 via OpenRouter Cloudflare only, ZDR.",
+          "note": "Image011 strict detector high/32768 returned two Cloudflare upstream capacity 429s. Retain assisted Flash and review. Quality unmeasured. USD 0 and no outstanding exposure. Attempt104/Story280.",
+          "retry_when": []
+        },
+        {
           "id": "100",
           "date": "2026-11-27",
           "status": "inconclusive",
@@ -18354,15 +18480,16 @@
         "posture": "wait-for-trigger",
         "retry_trigger_status": "waiting",
         "retry_when": [
-          "dependency-available"
+          "golden-fix",
+          "new-subject-model"
         ],
         "why_now": "Attempt063 qualified Gemini4 Argon13/13 but leaves cover-edge/source/runtime/safety equivalence unqualified and costs/latency higher than fresh control. New identity alone does not warrant another same-line campaign;...",
         "last_relevant_action": {
-          "date": "2026-11-27",
+          "date": "2026-12-14",
           "source_type": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "source_id": "100",
-          "summary": "2026-11-27 native credential absent. 2026-12-01 exact OpenRouter liquid/d1.3-ultra-20261130 catalog-listed but documented router wire cannot return the required variable-length typed image boxes. No authenticated prob..."
+          "source_id": "107",
+          "summary": "Actual driver lost 5399 logo, 139 seal, 740 signature dark pixels, $0.00598185 / 38.901s detector. Flash Preview returned unparseable arrays twice, no final control pixels. Retain operator review. Attempt107/Story280,..."
         }
       }
     },
@@ -19839,7 +19966,8 @@
         "275",
         "277",
         "278",
-        "279"
+        "279",
+        "280"
       ],
       "compromise_refs": [],
       "category_refs": [
@@ -20338,6 +20466,30 @@
       },
       "attempts": [
         {
+          "id": "107",
+          "date": "2026-12-14",
+          "status": "failed",
+          "approach": "Scout129 DeepSeek V4.1 Flash 1214 DeepSeek-only approved access window. Attempt106 Cloudflare was redirected at free preflight.",
+          "note": "Barney .914901 / $0.00691995 / 39.113s vs Hydrogen .987396 and Flash .981322. All below .99. Retain reviewed roles. Attempt107/Story280, service cost across roles USD 0.11689855.",
+          "retry_when": []
+        },
+        {
+          "id": "105",
+          "date": "2026-12-14",
+          "status": "inconclusive",
+          "approach": "Scout129 DeepSeek V4.1 Flash 1214 via OpenRouter DeepSeek only, public fixtures and unchanged account settings.",
+          "note": "Barney high/32768 HTTP 404 at router before inference. Paid-model training account policy excludes the DeepSeek endpoint. Retain Hydrogen and Flash. Quality unmeasured. USD 0 and no outstanding exposure. Attempt105/Story280.",
+          "retry_when": []
+        },
+        {
+          "id": "104",
+          "date": "2026-12-14",
+          "status": "inconclusive",
+          "approach": "Scout129 DeepSeek V4.1 Flash 1214 via OpenRouter Cloudflare only, ZDR.",
+          "note": "Barney high/32768 returned two Cloudflare upstream capacity 429s. Retain reviewed Hydrogen and Flash. Quality unmeasured. USD 0 and no outstanding exposure. Attempt104/Story280.",
+          "retry_when": []
+        },
+        {
           "id": "103",
           "date": "2026-12-11",
           "status": "failed",
@@ -20575,11 +20727,11 @@
         ],
         "why_now": "Retry only when a materially stronger model or OCR substrate appears that could plausibly clear Barney and the corrected Alverson front-page truth surface.",
         "last_relevant_action": {
-          "date": "2026-12-11",
+          "date": "2026-12-14",
           "source_type": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "source_id": "103",
-          "summary": "Both candidate arms had valid terminal output below .99. Retain current roles. Alverson and consumer proof remained gated. Attempt103/Story279."
+          "source_id": "107",
+          "summary": "Barney .914901 / $0.00691995 / 39.113s vs Hydrogen .987396 and Flash .981322. All below .99. Retain reviewed roles. Attempt107/Story280, service cost across roles USD 0.11689855."
         }
       }
     },

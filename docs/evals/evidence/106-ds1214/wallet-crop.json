@@ -1,0 +1,8 @@
+{
+  "closed": true,
+  "calls": [],
+  "cap_nanousd": 1750000000,
+  "accounted_known_nanousd": 0,
+  "unknown_reserved_nanousd": 0,
+  "reason": "Redirected before dispatch. No model generation attempted."
+}

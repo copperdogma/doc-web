@@ -1,0 +1,8 @@
+--- tools/scout129_crop_runtime.py
++++ tools/scout129_upstream_crop_runtime.py
+@@ -15 +15 @@
+-from benchmarks.scripts import scout129_docweb as owner  # noqa: E402
++from benchmarks.scripts import scout129_upstream as owner  # noqa: E402
+@@ -34 +34 @@
+-    text = text.replace(old, f'"OpenRouter Cloudflare [{owner.MODEL}]" if rescue_model == "{former.owner.NEON}"')
++    text = text.replace(old, f'"OpenRouter DeepSeek [{owner.MODEL}]" if rescue_model == "{former.owner.NEON}"')

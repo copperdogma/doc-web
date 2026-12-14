@@ -1,0 +1,148 @@
+{
+  "closed": true,
+  "calls": [
+    {
+      "attempt": "runtime-12-candidate-detector-4",
+      "slot": "runtime-12-candidate-detector-4",
+      "model": "deepseek/deepseek-v4.1-flash-20261214",
+      "request_sha256": "1f5713b9b7b5ef2241f9aa4231f949e287494f56c4e94cc5b6601ac4e4755ea7",
+      "reservation": 385000000,
+      "cost_nanousd": 6460398,
+      "state": "eligible",
+      "latency_ms": 38901.04,
+      "http": 200,
+      "retry_after": null,
+      "response_sha256": "6bab0ff58d331e67dad3b17fda8836fc30803fc442a5be00c1ada7ce4933f439",
+      "provider_cost_usd": 0.00598185,
+      "served": {
+        "chat": "deepseek/deepseek-v4.1-flash-1214",
+        "generation": "deepseek/deepseek-v4.1-flash-20261214",
+        "provider": "DeepSeek",
+        "upstream": null
+      },
+      "usage": {
+        "prompt_tokens": 2103,
+        "completion_tokens": 9444,
+        "total_tokens": 11547,
+        "cost": 0.00598185,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00598185,
+          "upstream_inference_prompt_cost": 0.00031545,
+          "upstream_inference_completions_cost": 0.0056664
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 9020,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "attempt": "runtime-12-control-caption-4",
+      "slot": "runtime-12-control-caption-4",
+      "model": "gemini-3-flash-preview",
+      "request_sha256": "fae751f585c6e62797112ce67a625198a58872ae5143cb4c34225f12a98336b6",
+      "reservation": 160000000,
+      "cost_nanousd": 14142000,
+      "state": "eligible",
+      "latency_ms": 20291.46,
+      "http": 200,
+      "retry_after": null,
+      "response_sha256": "7cb8d4cdc6cb17b1815c1f99711faf03b815ae7d86faebb7904851909fdb1623",
+      "served": "gemini-3-flash-preview",
+      "usage": {
+        "promptTokenCount": 1302,
+        "candidatesTokenCount": 188,
+        "totalTokenCount": 5799,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 200
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1102
+          }
+        ],
+        "thoughtsTokenCount": 4309,
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "attempt": "runtime-12-control-detector-4",
+      "slot": "runtime-12-control-detector-4",
+      "model": "gemini-3-flash-preview",
+      "request_sha256": "c3239d023e9a7439ac0a5b7a3dfffc381333918ed9bdb49b885735f1acd8c20d",
+      "reservation": 160000000,
+      "cost_nanousd": 24120500,
+      "state": "recoverable",
+      "latency_ms": 34954.09,
+      "http": 200,
+      "retry_after": null,
+      "response_sha256": "1313eef6dec79b50634c8e4d1f867a02ac7c98105bb62b77515ed8c690e782da",
+      "served": "gemini-3-flash-preview",
+      "usage": {
+        "promptTokenCount": 1795,
+        "candidatesTokenCount": 523,
+        "totalTokenCount": 9536,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1102
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 693
+          }
+        ],
+        "thoughtsTokenCount": 7218,
+        "serviceTier": "standard"
+      },
+      "native_envelope_state": "eligible",
+      "failure": "Unkeyed array boxes including null-caption artwork rejected by native parser, fallback required a mismatched caption receipt. One unchanged operational recovery under the original contract."
+    },
+    {
+      "attempt": "runtime-12-control-detector-4-recovery",
+      "slot": "runtime-12-control-detector-4",
+      "model": "gemini-3-flash-preview",
+      "request_sha256": "c3239d023e9a7439ac0a5b7a3dfffc381333918ed9bdb49b885735f1acd8c20d",
+      "reservation": 160000000,
+      "cost_nanousd": 24120500,
+      "state": "contract-stop",
+      "latency_ms": 31387.41,
+      "http": 200,
+      "retry_after": null,
+      "response_sha256": "7d9990d92b0b876d513e6f1e252564e888439501a291a9694f8cd01e56fd196c",
+      "served": "gemini-3-flash-preview",
+      "usage": {
+        "promptTokenCount": 1795,
+        "candidatesTokenCount": 523,
+        "totalTokenCount": 9536,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 693
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1102
+          }
+        ],
+        "thoughtsTokenCount": 7218,
+        "serviceTier": "standard"
+      },
+      "native_envelope_state": "eligible",
+      "failure": "Unchanged recovery returned identical unkeyed box arrays. Actual parser rejected again, CV fallback asked for a mismatched caption count."
+    }
+  ],
+  "cap_nanousd": 3000000000,
+  "accounted_known_nanousd": 68843398,
+  "unknown_reserved_nanousd": 0
+}

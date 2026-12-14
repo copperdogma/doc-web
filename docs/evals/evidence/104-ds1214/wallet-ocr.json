@@ -1,0 +1,44 @@
+{
+  "closed": true,
+  "calls": [
+    {
+      "attempt": "ocr-barney-ds",
+      "slot": "ocr-barney-ds",
+      "model": "deepseek/deepseek-v4.1-flash-20261214",
+      "request_sha256": "915c81b3a9ef94f58384ad46446f9a3b18c4d293a2d09c2f57a579bd47806cd7",
+      "reservation": 187000000,
+      "cost_nanousd": 0,
+      "state": "recoverable",
+      "latency_ms": 2439.1,
+      "http": 429,
+      "response_sha256": "21d4a9075c697f23e29136b99bf3ef5b5f3687d30ddb5e8670ff11dcce619711",
+      "error_code": 429,
+      "error_message": "Provider returned error",
+      "failure": "ValueError: provider rejected request or omitted usage",
+      "limit_source": "upstream_provider_shared_pool",
+      "provider": "Cloudflare",
+      "billing": "https://openrouter.ai/pricing"
+    },
+    {
+      "attempt": "ocr-barney-ds-recovery",
+      "slot": "ocr-barney-ds",
+      "model": "deepseek/deepseek-v4.1-flash-20261214",
+      "request_sha256": "915c81b3a9ef94f58384ad46446f9a3b18c4d293a2d09c2f57a579bd47806cd7",
+      "reservation": 187000000,
+      "cost_nanousd": 0,
+      "state": "capacity-stop",
+      "latency_ms": 588.67,
+      "http": 429,
+      "response_sha256": "f03f45c054d355f48a3f3c0d08c5bc5ceefded64ef9a74dc1cc8878d1ceffd3f",
+      "error_code": 429,
+      "error_message": "Provider returned error",
+      "failure": "ValueError: provider rejected request or omitted usage",
+      "limit_source": "upstream_provider_shared_pool",
+      "provider": "Cloudflare",
+      "billing": "https://openrouter.ai/pricing"
+    }
+  ],
+  "cap_nanousd": 4250000000,
+  "accounted_known_nanousd": 0,
+  "unknown_reserved_nanousd": 0
+}

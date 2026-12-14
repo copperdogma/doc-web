@@ -1,0 +1,119 @@
+{
+  "closed": true,
+  "calls": [
+    {
+      "attempt": "ocr-barney-ds",
+      "slot": "ocr-barney-ds",
+      "model": "deepseek/deepseek-v4.1-flash-20261214",
+      "request_sha256": "8e83ee25d3d4b92db04169d2d5a4a9e5ee87b8d302135df93694933d2263afa1",
+      "reservation": 385000000,
+      "cost_nanousd": 7473546,
+      "state": "eligible",
+      "latency_ms": 39113.08,
+      "http": 200,
+      "retry_after": null,
+      "response_sha256": "9e0d3df0b45b2102d3edd94e090e73e257d3e80efdca85eebade9b13f7fcd425",
+      "provider_cost_usd": 0.00691995,
+      "served": {
+        "chat": "deepseek/deepseek-v4.1-flash-1214",
+        "generation": "deepseek/deepseek-v4.1-flash-20261214",
+        "provider": "DeepSeek",
+        "upstream": null
+      },
+      "usage": {
+        "prompt_tokens": 1161,
+        "completion_tokens": 11243,
+        "total_tokens": 12404,
+        "cost": 0.00691995,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00691995,
+          "upstream_inference_prompt_cost": 0.00017415,
+          "upstream_inference_completions_cost": 0.0067458
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 10869,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "attempt": "ocr-barney-hydrogen",
+      "slot": "ocr-barney-hydrogen",
+      "model": "gemini-4-hydrogen",
+      "request_sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "reservation": 540000000,
+      "cost_nanousd": 31384500,
+      "state": "eligible",
+      "latency_ms": 18698.26,
+      "http": 200,
+      "retry_after": null,
+      "response_sha256": "34d489dd34ef2e2626b8a959fc314066d157e079c23df10fc4b73cee996eea25",
+      "served": "gemini-4-hydrogen",
+      "usage": {
+        "promptTokenCount": 2058,
+        "candidatesTokenCount": 385,
+        "totalTokenCount": 5831,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 985
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1073
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 385
+          }
+        ],
+        "thoughtsTokenCount": 3388,
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "attempt": "ocr-barney-flash",
+      "slot": "ocr-barney-flash",
+      "model": "gemini-3.8-flash",
+      "request_sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "reservation": 270000000,
+      "cost_nanousd": 10229250,
+      "state": "eligible",
+      "latency_ms": 17752.88,
+      "http": 200,
+      "retry_after": null,
+      "response_sha256": "faaffd056f00881901e2226d52dbc4c43b2454dff7067e05d189876ed796f54b",
+      "served": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 2029,
+        "candidatesTokenCount": 383,
+        "totalTokenCount": 4351,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1073
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 956
+          }
+        ],
+        "thoughtsTokenCount": 1939,
+        "serviceTier": "standard"
+      }
+    }
+  ],
+  "cap_nanousd": 5000000000,
+  "accounted_known_nanousd": 49087296,
+  "unknown_reserved_nanousd": 0
+}

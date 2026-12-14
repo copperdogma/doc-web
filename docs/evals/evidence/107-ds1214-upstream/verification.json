@@ -1,0 +1,26 @@
+{
+  "paid_calls": 7,
+  "provider_usd": 0.11689855,
+  "accounted_nanousd": 117930694,
+  "unknown_nanousd": 0,
+  "shared_caption_receipts": 1,
+  "crop_hashes": {
+    "candidate": [
+      "2fffce10131dea3450b160baaf978625955d6c771262d807956580a1aa62b451",
+      "a857c355305970237b7b6b7f822020a767429a15e72a15a6512717a912bf1f07",
+      "5f03e95efceaac70072971d11e8d3a61609cf2ce95e42e83fea2d398525aef19",
+      "e36b06f13d46051eadabc4c3b3c6ea9131a72345318edabd5b1976198657c3ea"
+    ],
+    "candidate-replay": [
+      "2fffce10131dea3450b160baaf978625955d6c771262d807956580a1aa62b451",
+      "a857c355305970237b7b6b7f822020a767429a15e72a15a6512717a912bf1f07",
+      "5f03e95efceaac70072971d11e8d3a61609cf2ce95e42e83fea2d398525aef19",
+      "e36b06f13d46051eadabc4c3b3c6ea9131a72345318edabd5b1976198657c3ea"
+    ]
+  },
+  "router_received_usd": 0.0129018,
+  "google_usage_rated_usd": 0.10399675,
+  "credit_fee_reserve_usd": 0.001032144,
+  "actual_account_fee": "not measured",
+  "paid_judge_usd": 0
+}

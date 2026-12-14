@@ -46,7 +46,7 @@ evals:
     pipeline_stage: extract
     runner: custom
     command: "PYTHONPATH=. python benchmarks/scripts/run_literal_table_fidelity.py --manifest output/story244-eval/development.json --out output/story244-eval/fresh --variant literal"
-    story_refs: ["245", "253", "254", "255", "257", "258", "263", "264", "265", "267", "272", "273", "274", "277", "279"]
+    story_refs: ["245", "253", "254", "255", "257", "258", "263", "264", "265", "267", "272", "273", "274", "277", "279", "280"]
     category_refs: ["spec:2", "spec:3", "spec:6"]
     spec_refs: ["spec:2.1", "spec:2.2", "spec:3.1", "spec:6"]
     compromise_refs: ["C1", "C3", "C6"]
@@ -141,6 +141,21 @@ evals:
           Fullownerrecord attempts/085-gpt61-terra-source-fidelity.md; inclusiveUSD.27373875/12 unknown0.'
 
     attempts:
+      - id: "107"
+        date: "2026-12-14"
+        status: inconclusive
+        approach: "Scout129 DeepSeek V4.1 Flash 1214 DeepSeek-only approved access window. Attempt106 Cloudflare was redirected at free preflight."
+        note: "Exact original multimodal count unavailable, no calls. Retain Sol 6.2. Attempt107/Story280, service cost across roles USD 0.11689855."
+      - id: "105"
+        date: "2026-12-14"
+        status: inconclusive
+        approach: "Scout129 DeepSeek V4.1 Flash 1214 via OpenRouter DeepSeek only, public fixtures and unchanged account settings."
+        note: "Zero calls. Exact original multimodal preflight counter still unavailable. Retain Sol 6.2. Quality unmeasured. USD 0 and no outstanding exposure. Attempt105/Story280."
+      - id: "104"
+        date: "2026-12-14"
+        status: inconclusive
+        approach: "Scout129 DeepSeek V4.1 Flash 1214 via OpenRouter Cloudflare only, ZDR."
+        note: "Low planned, zero calls. Exact original multimodal preflight counter unavailable. Retain Sol 6.2. Quality unmeasured. USD 0 and no outstanding exposure. Attempt104/Story280."
       - id: "103"
         date: "2026-12-11"
         status: failed
@@ -394,7 +409,7 @@ evals:
     config: benchmarks/tasks/image-crop-extraction.yaml
     scorer: benchmarks/scorers/image_crop_scorer.py
     golden: benchmarks/golden/
-    story_refs: ["133", "183", "207", "226", "232", "235", "236", "237", "238", "239", "249", "257", "258", "263", "264", "265", "267", "272", "273", "274", "275", "277"]
+    story_refs: ["133", "183", "207", "226", "232", "235", "236", "237", "238", "239", "249", "257", "258", "263", "264", "265", "267", "272", "273", "274", "275", "277", "280"]
     category_refs: ["spec:4", "spec:8"]
     compromise_refs: ["C4"]
     spec_compromise: C4
@@ -1356,6 +1371,21 @@ evals:
         metrics: {provider_cap_usd: 18, campaign_known_usd: 0.2698135, campaign_unknown_reserved_usd: 0.31476}
         note: "Image011 bounded .960 vsGemini.9752 tolerant; fixedXYXY10lost intermediatepixels. Actualgenuineassistedhighresrecipe loses740endpointdarkpixels andincludesprintedcaptions; rejecttestedassistedpath, nofull13/titleclaim. Attempt094/Story272; evidence docs/evals/evidence/094-hydrogen/summary.json. No defaults/commit/push."
     attempts:
+      - id: "107"
+        date: "2026-12-14"
+        status: failed
+        approach: "Scout129 DeepSeek V4.1 Flash 1214 DeepSeek-only approved access window. Attempt106 Cloudflare was redirected at free preflight."
+        note: "Actual driver lost 5399 logo, 139 seal, 740 signature dark pixels, $0.00598185 / 38.901s detector. Flash Preview returned unparseable arrays twice, no final control pixels. Retain operator review. Attempt107/Story280, service cost across roles USD 0.11689855."
+      - id: "105"
+        date: "2026-12-14"
+        status: inconclusive
+        approach: "Scout129 DeepSeek V4.1 Flash 1214 via OpenRouter DeepSeek only, public fixtures and unchanged account settings."
+        note: "No dispatch. DeepSeek-only endpoint excluded by the owner account policy confirmed on the shared route. Retain reviewed Flash. Quality unmeasured. USD 0 and no outstanding exposure. Attempt105/Story280."
+      - id: "104"
+        date: "2026-12-14"
+        status: inconclusive
+        approach: "Scout129 DeepSeek V4.1 Flash 1214 via OpenRouter Cloudflare only, ZDR."
+        note: "Image011 strict detector high/32768 returned two Cloudflare upstream capacity 429s. Retain assisted Flash and review. Quality unmeasured. USD 0 and no outstanding exposure. Attempt104/Story280."
       - id: "100"
         date: 2026-11-27
         status: inconclusive
@@ -4261,7 +4291,7 @@ evals:
     command: "python benchmarks/scripts/run_handwritten_notes_eval.py --image-recipe configs/recipes/recipe-images-ocr-html-handwritten-notes-gemini-rescue.yaml --pdf-recipe configs/recipes/recipe-pdf-ocr-html-handwritten-notes-gemini-rescue.yaml --image-case-id image-handwritten-rescue --pdf-case-id pdf-handwritten-rescue --instrument --output benchmarks/results/handwritten-notes-story189-real-expanded.json"
     scorer: benchmarks/scorers/handwritten_notes_transcription.py
     golden: benchmarks/golden/handwritten-notes/corpus.json
-    story_refs: ["179", "182", "185", "186", "189", "191", "192", "208", "230", "238", "239", "249", "257", "258", "263", "264", "265", "267", "272", "273", "274", "275", "277", "278", "279"]
+    story_refs: ["179", "182", "185", "186", "189", "191", "192", "208", "230", "238", "239", "249", "257", "258", "263", "264", "265", "267", "272", "273", "274", "275", "277", "278", "279", "280"]
     category_refs: ["spec:1", "spec:2", "spec:8"]
     compromise_refs: []
 
@@ -4862,6 +4892,21 @@ evals:
           inclusiveUSD.27373875/12 unknown0.
 
     attempts:
+      - id: "107"
+        date: "2026-12-14"
+        status: failed
+        approach: "Scout129 DeepSeek V4.1 Flash 1214 DeepSeek-only approved access window. Attempt106 Cloudflare was redirected at free preflight."
+        note: "Barney .914901 / $0.00691995 / 39.113s vs Hydrogen .987396 and Flash .981322. All below .99. Retain reviewed roles. Attempt107/Story280, service cost across roles USD 0.11689855."
+      - id: "105"
+        date: "2026-12-14"
+        status: inconclusive
+        approach: "Scout129 DeepSeek V4.1 Flash 1214 via OpenRouter DeepSeek only, public fixtures and unchanged account settings."
+        note: "Barney high/32768 HTTP 404 at router before inference. Paid-model training account policy excludes the DeepSeek endpoint. Retain Hydrogen and Flash. Quality unmeasured. USD 0 and no outstanding exposure. Attempt105/Story280."
+      - id: "104"
+        date: "2026-12-14"
+        status: inconclusive
+        approach: "Scout129 DeepSeek V4.1 Flash 1214 via OpenRouter Cloudflare only, ZDR."
+        note: "Barney high/32768 returned two Cloudflare upstream capacity 429s. Retain reviewed Hydrogen and Flash. Quality unmeasured. USD 0 and no outstanding exposure. Attempt104/Story280."
       - id: "103"
         date: "2026-12-11"
         status: failed

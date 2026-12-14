@@ -1,0 +1,21 @@
+{
+  "source": "https://openrouter.ai/openapi.json",
+  "source_sha256": "8ea173b04effd4a1a3c2edc049393b9d4f5ee0b0d885b8ac161cab8a7abcf36c",
+  "path_count": 141,
+  "related_paths": [
+    "/chat/completions",
+    "/generation",
+    "/generation/content",
+    "/generation/feedback",
+    "/guardrails/policies/account",
+    "/guardrails/policies/account/{id}",
+    "/models/count",
+    "/oauth/token",
+    "/presets/{slug}/chat/completions",
+    "/presets/{slug}/responses",
+    "/responses"
+  ],
+  "gate": "modules/common/table_source_review.py",
+  "decision": "No exact predispatch count for the full multimodal Chat Completions contract. /models/count counts models. Completion usage is postdispatch. Defer before sending either arm.",
+  "route": "DeepSeek via OpenRouter, 2026-12-14"
+}

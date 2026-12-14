@@ -1,0 +1,26 @@
+{
+  "closed": true,
+  "calls": [
+    {
+      "attempt": "ocr-barney-ds",
+      "slot": "ocr-barney-ds",
+      "model": "deepseek/deepseek-v4.1-flash-20261214",
+      "request_sha256": "8e83ee25d3d4b92db04169d2d5a4a9e5ee87b8d302135df93694933d2263afa1",
+      "reservation": 385000000,
+      "cost_nanousd": 0,
+      "state": "blocked",
+      "latency_ms": 112.57,
+      "http": 404,
+      "retry_after": null,
+      "response_sha256": "0155b54d728f07b628a29379c093e2f760c115c44c7d62b96b81b687714fa1ac",
+      "error_code": 404,
+      "error_message": "0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\nPaid model training violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy",
+      "billing": "https://openrouter.ai/pricing",
+      "limit_source": null,
+      "failure": "ValueError: provider rejected request or omitted usage"
+    }
+  ],
+  "cap_nanousd": 5000000000,
+  "accounted_known_nanousd": 0,
+  "unknown_reserved_nanousd": 0
+}

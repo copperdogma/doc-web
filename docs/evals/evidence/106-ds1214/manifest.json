@@ -1,0 +1,86 @@
+{
+  "output/fixtures/scout129-ds1214-retry/runtime-12-control-caption-1.request.json": {
+    "sha256": "d07180467cf1c95a0eb6e12998e97d9f6a29e1db9d14ec71d551159a08dfef6d",
+    "bytes": 1497599
+  },
+  "output/fixtures/scout129-ds1214-retry/ocr-alverson-hydrogen.request.json": {
+    "sha256": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701",
+    "bytes": 568202
+  },
+  "output/fixtures/scout129-ds1214-retry/ocr-wills-ds.request.json": {
+    "sha256": "c77db2569975323b0e47428501972ef695e226b0dea8d024f0b14205abb1e0de",
+    "bytes": 156680
+  },
+  "output/fixtures/scout129-ds1214-retry/runtime-122-candidate-detector-3.request.json": {
+    "sha256": "b6fb34c7ed3b1899a8a256bae11776658384213c0347e5ae94594afcc77c1edb",
+    "bytes": 9782706
+  },
+  "output/fixtures/scout129-ds1214-retry/runtime-122-control-caption-2.request.json": {
+    "sha256": "3ae8f4bc17de384ef136dcd8d145576a9b7bb7eb28443771a4dd73a0f3f49eb7",
+    "bytes": 9779114
+  },
+  "output/fixtures/scout129-ds1214-retry/ocr-barney-ds.request.json": {
+    "sha256": "915c81b3a9ef94f58384ad46446f9a3b18c4d293a2d09c2f57a579bd47806cd7",
+    "bytes": 204840
+  },
+  "output/fixtures/scout129-ds1214-retry/ocr-wills-hydrogen.request.json": {
+    "sha256": "b83ad78b27aa75eedbc61b691dc05c644b642e5c33a5756a2facd90e62e415a9",
+    "bytes": 156426
+  },
+  "output/fixtures/scout129-ds1214-retry/ocr-wills-flash.request.json": {
+    "sha256": "e286676c7a24b22f2620d3be972950e9e5cf1811c18e3c1f9f427e9ea06b8dfa",
+    "bytes": 156400
+  },
+  "output/fixtures/scout129-ds1214-retry/ocr-barney-flash.request.json": {
+    "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+    "bytes": 204560
+  },
+  "output/fixtures/scout129-ds1214-retry/runtime-122-control-caption-3.request.json": {
+    "sha256": "547781084edde43880313c8efeb40e1c8d9020294827d343f30051e987d044a1",
+    "bytes": 9779114
+  },
+  "output/fixtures/scout129-ds1214-retry/runtime-122-control-caption-1.request.json": {
+    "sha256": "ac340ba820c8ce65cd3908e5b8e080781590adcfc6689eda5cd95c4f8824a505",
+    "bytes": 9779114
+  },
+  "output/fixtures/scout129-ds1214-retry/ocr-alverson-flash.request.json": {
+    "sha256": "d636ebf258cf1e993cd60bc1691a29c41676f7edc97f7889ec210ddc92189e4d",
+    "bytes": 568176
+  },
+  "output/fixtures/scout129-ds1214-retry/runtime-12-control-caption-2.request.json": {
+    "sha256": "b8c4381b8d4643bd8d0dcbf0854e7f32f202956cb580c01b8b6ed13948733a80",
+    "bytes": 1497599
+  },
+  "output/fixtures/scout129-ds1214-retry/runtime-12-control-detector-4.request.json": {
+    "sha256": "c3239d023e9a7439ac0a5b7a3dfffc381333918ed9bdb49b885735f1acd8c20d",
+    "bytes": 1499717
+  },
+  "output/fixtures/scout129-ds1214-retry/runtime-12-control-caption-3.request.json": {
+    "sha256": "311aefecd035b0dffc0cc425f59467f7a10c4c96c1cd8d9bf41d7382427cb201",
+    "bytes": 1497599
+  },
+  "output/fixtures/scout129-ds1214-retry/runtime-12-control-caption-4.request.json": {
+    "sha256": "fae751f585c6e62797112ce67a625198a58872ae5143cb4c34225f12a98336b6",
+    "bytes": 1497599
+  },
+  "output/fixtures/scout129-ds1214-retry/ocr-barney-hydrogen.request.json": {
+    "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+    "bytes": 204586
+  },
+  "output/fixtures/scout129-ds1214-retry/ocr-alverson-ds.request.json": {
+    "sha256": "b37e926894d472c7561b411f3e64a2c8169bfeedba2e87a049080c8c81d45ff8",
+    "bytes": 568456
+  },
+  "output/fixtures/scout129-ds1214-retry/runtime-12-candidate-detector-4.request.json": {
+    "sha256": "28b16858068f7cd60ae40353938ce65193f8645374326d9bdd7bdf993b365354",
+    "bytes": 1501191
+  },
+  "output/fixtures/scout129-ds1214-retry/runtime-122-control-detector-3.request.json": {
+    "sha256": "b37984917ea1510f4bbe98ec7db1356d7d2f8617185a1abee6937d3292db3b3a",
+    "bytes": 9781232
+  },
+  "benchmarks/scripts/scout129_retry.py": {
+    "sha256": "6c69784a61df8a04d889d64ec5a35f8eaba373ee62e4a30e7a1fc504fda4227a",
+    "bytes": 1211
+  }
+}

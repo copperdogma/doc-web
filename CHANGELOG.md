@@ -1,3 +1,9 @@
+## [2026-12-14-01] — Evaluate DeepSeek 1214 source fidelity (Story 280)
+
+- Preserve the Cloudflare capacity and initial provider policy stops. During
+  authorized access DeepSeek lost source wording and clipped the logo and
+  signatures. Retain reviewed readers, assisted crops and literal table guard.
+
 ## [2026-12-11-01] — Screen GPT-6.3 Astra for tables and handwriting (Story 279)
 
 - Record two fresh literal-table panels and the public Barney comparison

@@ -1,0 +1,50 @@
+{
+  "manifest": "output/runs/scout129-ds1214-crop-p12-candidate/02_crop_illustrations_guided_v1/illustration_manifest.jsonl",
+  "source_sha256": "2246934ed6dc9fcc2531ca4fa2d0913bbd5fca99eeea40093ce9de623f819265",
+  "dimensions": [
+    5100,
+    6600
+  ],
+  "boxes_normalized_xyxy": [
+    [
+      0.3749019607843137,
+      0.05803030303030303,
+      0.5850980392156863,
+      0.22303030303030302
+    ],
+    [
+      0.11901960784313725,
+      0.686060606060606,
+      0.38901960784313727,
+      0.905
+    ],
+    [
+      0.4380392156862745,
+      0.801969696969697,
+      0.6660784313725491,
+      0.8433333333333334
+    ],
+    [
+      0.423921568627451,
+      0.698939393939394,
+      0.73,
+      0.7610606060606061
+    ]
+  ],
+  "final_crop_geometry": {
+    "pass": false,
+    "score": 0.4865,
+    "reason": "box_count=0.00 (4/2) | iou_mean=0.588 | iou_min=0.350 | coverage=0.652 | total=0.487 | matches=[pred[0]<->gold[0] IoU=0.826, pred[1]<->gold[1] IoU=0.350, +2 extra predicted]"
+  },
+  "geometry_limit": "Descriptive only: maintained no-hints benchmark grouping differs from assisted final crop count.",
+  "integral_roi_loss": {
+    "upper_logo_lettering_date": 5399,
+    "lower_seal": 139,
+    "top_signature_baseline_endpoint": 444,
+    "bottom_signature_baseline_endpoint": 296
+  },
+  "nonintegral_caption_pixels_inside": {
+    "printed_minister_caption": 0,
+    "printed_minister_in_charge_caption": 0
+  }
+}

@@ -1,0 +1,75 @@
+--- benchmarks/scripts/scout129_docweb.py
++++ benchmarks/scripts/scout129_upstream.py
+@@ -29,2 +29,2 @@
+-E = ROOT / "docs/evals/evidence/104-ds1214"
+-RAW = ROOT / "output/fixtures/scout129-ds1214"
++E = ROOT / "docs/evals/evidence/105-ds1214-upstream"
++RAW = ROOT / "output/fixtures/scout129-ds1214-upstream"
+@@ -39,3 +39,3 @@
+-CAPS = {"ocr": 4_250_000_000, "crop": 1_750_000_000, "table": 2_000_000_000}
+-# Include up to 5.5% credit purchasing overhead on Router settled/held costs.
+-ROUTER_RESERVE = 187_000_000  # ceil(USD0.1769472 × 1.055), padded
++CAPS = {"ocr": 5_000_000_000, "crop": 3_000_000_000, "table": 0}
++# Include up to 8% credit purchasing overhead on Router settled/held costs.
++ROUTER_RESERVE = 385_000_000  # ceil(USD0.3538944 × 1.08), padded
+@@ -46,3 +46,3 @@
+-    "only": ["cloudflare"], "order": ["cloudflare"], "allow_fallbacks": False,
+-    "require_parameters": True, "zdr": True, "data_collection": "deny",
+-    "max_price": {"prompt": 0.15, "completion": 0.60},
++    "only": ["deepseek"], "order": ["deepseek"], "allow_fallbacks": False,
++    "require_parameters": True,
++    "max_price": {"prompt": 0.30, "completion": 1.20},
+@@ -154 +154 @@
+-    hashed = [Path(__file__), ROOT / "tools/scout129_crop_runtime.py",
++    hashed = [Path(__file__), ROOT / "tools/scout129_upstream_crop_runtime.py",
+@@ -168 +168 @@
+-             "crop": 3 * (ROUTER_RESERVE + 2 * BOUNDS[DETECT][-1]), "table": 0}})
++             "crop": 4 * ROUTER_RESERVE + 6 * BOUNDS[DETECT][-1], "table": 0}})
+@@ -194 +194,4 @@
+-        endpoints = client.get(OR + f"models/{ALIAS}/endpoints", headers=hdr)
++        account = client.get(OR + f"models/{ALIAS}/endpoints", headers=hdr)
++        account.raise_for_status()
++        result["account_visible"] = [x["tag"] for x in account.json()["data"]["endpoints"]]
++        endpoints = client.get(OR + f"models/{ALIAS}/endpoints")
+@@ -203,2 +206,2 @@
+-        ep, = [r for r in endpoints.json()["data"]["endpoints"] if r["tag"] == "cloudflare" and r["name"].endswith(MODEL)]
+-        zr, = [r for r in zdr.json()["data"] if r["tag"] == "cloudflare" and r["model_id"] == ALIAS]
++        ep, = [r for r in endpoints.json()["data"]["endpoints"] if r["tag"] == "deepseek" and r["name"].endswith(MODEL)]
++        zr = [r for r in zdr.json()["data"] if r["tag"] == "deepseek" and r["model_id"] == ALIAS]
+@@ -206 +209 @@
+-        if not (zr["safety_retention"] is False
++        if not (ep["status"] == 0
+@@ -208,2 +211,2 @@
+-                and Decimal(price["prompt"]) <= Decimal("0.00000015")
+-                and Decimal(price["completion"]) <= Decimal("0.0000006")
++                and Decimal(price["prompt"]) <= Decimal("0.0000003")
++                and Decimal(price["completion"]) <= Decimal("0.0000012")
+@@ -212 +215 @@
+-            raise ValueError("Cloudflare route no longer meets the frozen configuration")
++            raise ValueError("DeepSeek route no longer meets the frozen configuration")
+@@ -214 +217 @@
+-        result["zdr_match"] = {k: zr[k] for k in ("model_id", "tag", "safety_retention")}
++        result["zdr_match"] = bool(zr)
+@@ -254 +257 @@
+-    return int((Decimal(str(cost)) * Decimal("1.055") * 10**9).to_integral_value(rounding=ROUND_CEILING))
++    return int((Decimal(str(cost)) * Decimal("1.08") * 10**9).to_integral_value(rounding=ROUND_CEILING))
+@@ -274 +277 @@
+-    # only the exact fresh catalog row plus Cloudflare's own upstream identity can
++    # only the exact fresh catalog row plus DeepSeek's own upstream identity can
+@@ -284 +287 @@
+-    if not provider_names[0] or any(x.lower().replace(" ", "") != "cloudflare" for x in provider_names if x):
++    if not provider_names[0] or any(x.lower().replace(" ", "") != "deepseek" for x in provider_names if x):
+@@ -336 +339 @@
+-    if preflight["key_status"] != 200 or preflight["exact_route"]["tag"] != "cloudflare":
++    if preflight["key_status"] != 200 or preflight["exact_route"]["tag"] != "deepseek":
+@@ -369,0 +373 @@
++                event["retry_after"] = response.headers.get("retry-after")
+@@ -389 +393,7 @@
+-                    if model == MODEL and response.status_code in (400, 401, 402, 403, 404, 422, 429, 503) and not d.get("error", {}).get("metadata", {}).get("provider_name"):
++                    if model == MODEL and not any(k in d for k in ("usage", "choices", "id")) and d.get("error"):
++                        event["cost_nanousd"] = 0
++                        event["billing"] = "https://openrouter.ai/pricing"
++                        event["limit_source"] = d["error"].get("metadata", {}).get("limit_source")
++                        if response.status_code in (429, 502, 503, 504):
++                            event["state"] = "recoverable"
++                    elif model == MODEL and response.status_code in (400, 401, 402, 403, 404, 422, 429, 503) and not d.get("error", {}).get("metadata", {}).get("provider_name"):
