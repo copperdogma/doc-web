@@ -1,0 +1,350 @@
+{
+  "closed": true,
+  "calls": [
+    {
+      "lane": "table",
+      "model": "gemini-helium",
+      "case": "image-positive",
+      "request": "output/fixtures/scout131/image-positive.request.json",
+      "sha256": "df2efef3669c8b20a7283dbedd592e68f83509ebee75949c13fab423881ee847",
+      "reserve_nanousd": 404760000,
+      "attempt": "image-positive",
+      "cost_nanousd": 10131000,
+      "in_flight": false,
+      "http": 200,
+      "response": "output/fixtures/scout131/image-positive.response.json",
+      "response_sha256": "a6ee4a2b08aa755d703f1b6cb801e243b23bfca5bff9c6a97ca2df2d6b2511dd",
+      "error": {
+        "reason": []
+      },
+      "served_model": "gemini-helium",
+      "finish": [
+        "STOP"
+      ],
+      "usage": {
+        "promptTokenCount": 1944,
+        "candidatesTokenCount": 175,
+        "totalTokenCount": 2906,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 842
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1102
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 175
+          }
+        ],
+        "thoughtsTokenCount": 787,
+        "serviceTier": "standard"
+      },
+      "confidence": "eligible",
+      "latency_ms": 5183
+    },
+    {
+      "lane": "ocr",
+      "model": "gemini-helium",
+      "case": "barney",
+      "request": "output/fixtures/scout131/barney-gemini-helium.request.json",
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "reserve_nanousd": 404760000,
+      "attempt": "barney-gemini-helium",
+      "cost_nanousd": 161074500,
+      "in_flight": false,
+      "http": 200,
+      "response": "output/fixtures/scout131/barney-gemini-helium.response.json",
+      "response_sha256": "5e295579c24feca052c98e2316e3150b4797763b310a7cc4c8c2a5a76b99302f",
+      "error": {
+        "reason": []
+      },
+      "served_model": "gemini-helium",
+      "finish": [
+        "STOP"
+      ],
+      "usage": {
+        "promptTokenCount": 2058,
+        "candidatesTokenCount": 395,
+        "totalTokenCount": 23123,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 985
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1073
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 395
+          }
+        ],
+        "thoughtsTokenCount": 20670,
+        "serviceTier": "standard"
+      },
+      "confidence": "eligible",
+      "latency_ms": 72919
+    },
+    {
+      "lane": "crop",
+      "model": "gemini-helium",
+      "case": 12,
+      "request": "output/fixtures/scout131/runtime-12-candidate-detector-4.request.json",
+      "sha256": "c943c0bd54b8f67f987a0d6235d56bd6a1ddf9552d1860521b02c6ccf1088c25",
+      "reserve_nanousd": 404760000,
+      "attempt": "runtime-12-candidate-detector-4",
+      "cost_nanousd": 26829000,
+      "in_flight": false,
+      "http": 200,
+      "response": "output/fixtures/scout131/runtime-12-candidate-detector-4.response.json",
+      "response_sha256": "7321928ef4d2164198e0e464fd6c9082108d58a58331da4919125ac692f8179b",
+      "error": {
+        "reason": []
+      },
+      "served_model": "gemini-helium",
+      "finish": [
+        "STOP"
+      ],
+      "usage": {
+        "promptTokenCount": 2546,
+        "candidatesTokenCount": 750,
+        "totalTokenCount": 5614,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1444
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1102
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 750
+          }
+        ],
+        "thoughtsTokenCount": 2318,
+        "serviceTier": "standard"
+      },
+      "confidence": "eligible",
+      "latency_ms": 10874
+    },
+    {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 12,
+      "request": "output/fixtures/scout131/runtime-12-control-caption-4.request.json",
+      "sha256": "fae751f585c6e62797112ce67a625198a58872ae5143cb4c34225f12a98336b6",
+      "reserve_nanousd": 151304000,
+      "attempt": "runtime-12-control-caption-4",
+      "cost_nanousd": 17673000,
+      "in_flight": false,
+      "http": 200,
+      "response": "output/fixtures/scout131/runtime-12-control-caption-4.response.json",
+      "response_sha256": "bfd28335172788fedae3c44f6bfafb7f1cadeae2b6d62ebc01bc84740bd2da8d",
+      "error": {
+        "reason": []
+      },
+      "served_model": "gemini-3-flash-preview",
+      "finish": [
+        "STOP"
+      ],
+      "usage": {
+        "promptTokenCount": 1302,
+        "candidatesTokenCount": 144,
+        "totalTokenCount": 6976,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1102
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 200
+          }
+        ],
+        "thoughtsTokenCount": 5530,
+        "serviceTier": "standard"
+      },
+      "confidence": "eligible",
+      "latency_ms": 27003
+    },
+    {
+      "lane": "ocr",
+      "model": "gemini-4-hydrogen",
+      "case": "barney",
+      "request": "output/fixtures/scout131/barney-gemini-4-hydrogen.request.json",
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "reserve_nanousd": 404760000,
+      "attempt": "barney-gemini-4-hydrogen",
+      "cost_nanousd": 63537000,
+      "in_flight": false,
+      "http": 200,
+      "response": "output/fixtures/scout131/barney-gemini-4-hydrogen.response.json",
+      "response_sha256": "d0dda0b8ef10c36540a980ba5f71582134f83aa7ad7459a82fde07e9aedd52c0",
+      "error": {
+        "reason": []
+      },
+      "served_model": "gemini-4-hydrogen",
+      "finish": [
+        "STOP"
+      ],
+      "usage": {
+        "promptTokenCount": 2058,
+        "candidatesTokenCount": 380,
+        "totalTokenCount": 10118,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 985
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1073
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 380
+          }
+        ],
+        "thoughtsTokenCount": 7680,
+        "serviceTier": "standard"
+      },
+      "confidence": "eligible",
+      "latency_ms": 37564
+    },
+    {
+      "lane": "ocr",
+      "model": "gemini-3.8-flash",
+      "case": "barney",
+      "request": "output/fixtures/scout131/barney-gemini-3.8-flash.request.json",
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "reserve_nanousd": 270000000,
+      "attempt": "barney-gemini-3.8-flash",
+      "cost_nanousd": 25844250,
+      "in_flight": false,
+      "http": 200,
+      "response": "output/fixtures/scout131/barney-gemini-3.8-flash.response.json",
+      "response_sha256": "ee7f8fd81a4841e8bf0c756fcd7e94b3e162565a1f6a554f54a774eca88f0dbe",
+      "error": {
+        "reason": []
+      },
+      "served_model": "gemini-3.8-flash",
+      "finish": [
+        "STOP"
+      ],
+      "usage": {
+        "promptTokenCount": 2029,
+        "candidatesTokenCount": 384,
+        "totalTokenCount": 8515,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 956
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1073
+          }
+        ],
+        "thoughtsTokenCount": 6102,
+        "serviceTier": "standard"
+      },
+      "confidence": "eligible",
+      "latency_ms": 43597
+    },
+    {
+      "lane": "ocr",
+      "model": "gemini-helium",
+      "case": "barney",
+      "request": "output/fixtures/scout131/barney-xhigh.request.json",
+      "sha256": "142d3aeed80ece55886d0d0c93cd5e7fd3116ce944625f84fe6cd07db65c08ed",
+      "reserve_nanousd": 404760000,
+      "attempt": "barney-xhigh",
+      "cost_nanousd": 248847000,
+      "in_flight": false,
+      "http": 200,
+      "response": "output/fixtures/scout131/barney-xhigh.response.json",
+      "response_sha256": "368863cf614dacd0a95b3a82459fe995353a99f1d9f0d3d8a39ac2c53b1b94d0",
+      "error": {
+        "reason": []
+      },
+      "served_model": "gemini-helium",
+      "finish": [
+        "MAX_TOKENS"
+      ],
+      "usage": {
+        "promptTokenCount": 2058,
+        "totalTokenCount": 34826,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 985
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1073
+          }
+        ],
+        "thoughtsTokenCount": 32768,
+        "serviceTier": "standard"
+      },
+      "confidence": "output-budget-exhausted",
+      "latency_ms": 106363,
+      "original_confidence": "invalid-accounting",
+      "visible_tokens_by_subtraction": 0
+    },
+    {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 12,
+      "request": "output/fixtures/scout131/runtime-12-control-detector-4.request.json",
+      "sha256": "c3239d023e9a7439ac0a5b7a3dfffc381333918ed9bdb49b885735f1acd8c20d",
+      "reserve_nanousd": 151304000,
+      "attempt": "runtime-12-control-detector-4",
+      "cost_nanousd": 23082500,
+      "in_flight": false,
+      "http": 200,
+      "response": "output/fixtures/scout131/runtime-12-control-detector-4.response.json",
+      "response_sha256": "ba89014c0adc958a527374f0cb8ec4a628c695e27aeeda62593d721632e3e7d3",
+      "error": {
+        "reason": []
+      },
+      "served_model": "gemini-3-flash-preview",
+      "finish": [
+        "STOP"
+      ],
+      "usage": {
+        "promptTokenCount": 1795,
+        "candidatesTokenCount": 682,
+        "totalTokenCount": 9190,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 693
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1102
+          }
+        ],
+        "thoughtsTokenCount": 6713,
+        "serviceTier": "standard"
+      },
+      "confidence": "eligible",
+      "latency_ms": 32380
+    }
+  ]
+}

@@ -1,3 +1,9 @@
+## [2026-12-18-01] — Evaluate Gemini Helium source fidelity (Story 281)
+
+- Keep reviewed handwriting and assisted cropping. Both detectors clipped
+  signatures. Retain the literal table count guard after Google billed 351
+  more input tokens than its preflight returned.
+
 ## [2026-12-14-01] — Evaluate DeepSeek 1214 source fidelity (Story 280)
 
 - Preserve the Cloudflare capacity and initial provider policy stops. During

@@ -1,0 +1,50 @@
+{
+  "manifest": "output/runs/helium131-p12-candidate/02_crop_illustrations_guided_v1/illustration_manifest.jsonl",
+  "source_sha256": "2246934ed6dc9fcc2531ca4fa2d0913bbd5fca99eeea40093ce9de623f819265",
+  "dimensions": [
+    5100,
+    6600
+  ],
+  "boxes_normalized_xyxy": [
+    [
+      0.37607843137254904,
+      0.07303030303030303,
+      0.5809803921568627,
+      0.23303030303030303
+    ],
+    [
+      0.11901960784313725,
+      0.686060606060606,
+      0.39098039215686275,
+      0.8960606060606061
+    ],
+    [
+      0.43098039215686273,
+      0.7210606060606061,
+      0.7229411764705882,
+      0.801969696969697
+    ],
+    [
+      0.44607843137254904,
+      0.7930303030303031,
+      0.6609803921568628,
+      0.8513636363636363
+    ]
+  ],
+  "final_crop_geometry": {
+    "pass": false,
+    "score": 0.5222,
+    "reason": "box_count=0.00 (4/2) | iou_mean=0.660 | iou_min=0.357 | coverage=0.679 | total=0.522 | matches=[pred[0]<->gold[0] IoU=0.964, pred[1]<->gold[1] IoU=0.357, +2 extra predicted]"
+  },
+  "geometry_limit": "Descriptive only: maintained no-hints benchmark grouping differs from assisted final crop count.",
+  "integral_roi_loss": {
+    "upper_logo_lettering_date": 0,
+    "lower_seal": 0,
+    "top_signature_baseline_endpoint": 444,
+    "bottom_signature_baseline_endpoint": 296
+  },
+  "nonintegral_caption_pixels_inside": {
+    "printed_minister_caption": 26308,
+    "printed_minister_in_charge_caption": 0
+  }
+}

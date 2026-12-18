@@ -1,0 +1,15 @@
+{
+  "ratio": 0.988125,
+  "exact_match": false,
+  "expected_length": 1395,
+  "actual_length": 1384,
+  "expected_preview": "health, and can again stand among my comrads and in a few days I hope that I shall again feel as well as before,\nyou wrote that it was lonesome times in old gro",
+  "actual_preview": "health, and can again stand among my comrade and in a few days I hope that I shall again feel as well as before, you wrote that it was lonesome times in old gro",
+  "html_metadata": {
+    "ocr_quality": 0.85,
+    "ocr_integrity": 0.98,
+    "continuation_risk": 1.0
+  },
+  "metadata_first": true,
+  "gate": false
+}

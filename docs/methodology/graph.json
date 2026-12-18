@@ -260,7 +260,8 @@
           "275",
           "277",
           "279",
-          "280"
+          "280",
+          "281"
         ],
         "adr_ids": [
           "ADR-001",
@@ -434,7 +435,8 @@
           "275",
           "277",
           "278",
-          "280"
+          "280",
+          "281"
         ],
         "adr_ids": [],
         "eval_ids": [
@@ -583,7 +585,8 @@
           "275",
           "277",
           "279",
-          "280"
+          "280",
+          "281"
         ],
         "adr_ids": [
           "ADR-001",
@@ -769,7 +772,8 @@
           "277",
           "278",
           "279",
-          "280"
+          "280",
+          "281"
         ],
         "adr_ids": [
           "ADR-002"
@@ -1030,7 +1034,8 @@
           "275",
           "277",
           "279",
-          "280"
+          "280",
+          "281"
         ],
         "eval_ids": [
           "literal-table-fidelity",
@@ -1049,11 +1054,11 @@
           ],
           "why_now": "",
           "last_relevant_action": {
-            "date": "2026-12-14",
+            "date": "2026-12-18",
             "source_type": "eval-attempt",
             "source": "docs/evals/registry.yaml",
-            "source_id": "107",
-            "summary": "Exact original multimodal count unavailable, no calls. Retain Sol 6.2. Attempt107/Story280, service cost across roles USD 0.11689855."
+            "source_id": "108",
+            "summary": "Bakery full count 1593 vs 1944 billed. Quarantined, 22/23 cells diagnostic only. Keep Sol 6.2."
           },
           "story_ids": [
             "131",
@@ -1120,7 +1125,8 @@
             "275",
             "277",
             "279",
-            "280"
+            "280",
+            "281"
           ],
           "eval_ids": [
             "literal-table-fidelity",
@@ -1175,7 +1181,8 @@
           "274",
           "277",
           "279",
-          "280"
+          "280",
+          "281"
         ],
         "eval_ids": [
           "literal-table-fidelity"
@@ -1192,11 +1199,11 @@
           ],
           "why_now": "",
           "last_relevant_action": {
-            "date": "2026-12-14",
+            "date": "2026-12-18",
             "source_type": "eval-attempt",
             "source": "docs/evals/registry.yaml",
-            "source_id": "107",
-            "summary": "Exact original multimodal count unavailable, no calls. Retain Sol 6.2. Attempt107/Story280, service cost across roles USD 0.11689855."
+            "source_id": "108",
+            "summary": "Bakery full count 1593 vs 1944 billed. Quarantined, 22/23 cells diagnostic only. Keep Sol 6.2."
           },
           "story_ids": [
             "022",
@@ -1235,7 +1242,8 @@
             "274",
             "277",
             "279",
-            "280"
+            "280",
+            "281"
           ],
           "eval_ids": [
             "literal-table-fidelity"
@@ -1417,7 +1425,8 @@
           "274",
           "275",
           "277",
-          "280"
+          "280",
+          "281"
         ],
         "eval_ids": [
           "image-crop-extraction",
@@ -1469,7 +1478,8 @@
             "274",
             "275",
             "277",
-            "280"
+            "280",
+            "281"
           ],
           "eval_ids": [
             "image-crop-extraction",
@@ -16152,6 +16162,72 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "281",
+      "title": "Gemini Helium source fidelity evaluation",
+      "path": "docs/stories/story-281-helium-source-fidelity.md",
+      "status": "Done",
+      "priority": "Medium",
+      "ideal_refs": [
+        "req:3",
+        "req:4",
+        "req:6"
+      ],
+      "spec_refs": [
+        "spec:2.1",
+        "spec:4.1",
+        "spec:4.2",
+        "spec:6"
+      ],
+      "decision_refs": [
+        "ADR-001",
+        "ADR-002"
+      ],
+      "adr_ids": [
+        "ADR-001",
+        "ADR-002"
+      ],
+      "depends_on": [],
+      "category_refs": [
+        "spec:2",
+        "spec:4",
+        "spec:6",
+        "spec:8"
+      ],
+      "compromise_refs": [
+        "C1",
+        "C4",
+        "C6"
+      ],
+      "input_coverage_refs": [
+        "handwritten-notes"
+      ],
+      "architecture_domains": [
+        "ocr_and_extraction"
+      ],
+      "roadmap_tags": [],
+      "blocker_summary": "",
+      "blocker_evidence": "",
+      "unblock_condition": "",
+      "last_work_log_entry": null,
+      "legacy_build_map_refs": "",
+      "metadata_source": "frontmatter",
+      "missing_frontmatter_keys": [],
+      "actionability": {
+        "source_kind": "story",
+        "source_id": "281",
+        "source_path": "docs/stories/story-281-helium-source-fidelity.md",
+        "recommended_now": false,
+        "posture": "completed",
+        "why_now": "",
+        "last_relevant_action": {
+          "date": null,
+          "source_type": "story-status",
+          "source": "docs/stories/story-281-helium-source-fidelity.md",
+          "summary": ""
+        }
+      }
     }
   ],
   "adrs": [
@@ -16577,6 +16653,14 @@
       },
       "attempts": [
         {
+          "id": "108",
+          "date": "2026-12-18",
+          "status": "inconclusive",
+          "approach": "Scout131 native gemini-helium LOW literal tables 32768. Attempt108 Story281.",
+          "note": "Bakery full count 1593 vs 1944 billed. Quarantined, 22/23 cells diagnostic only. Keep Sol 6.2.",
+          "retry_when": []
+        },
+        {
           "id": "107",
           "date": "2026-12-14",
           "status": "inconclusive",
@@ -16743,11 +16827,11 @@
         ],
         "why_now": "",
         "last_relevant_action": {
-          "date": "2026-12-14",
+          "date": "2026-12-18",
           "source_type": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "source_id": "107",
-          "summary": "Exact original multimodal count unavailable, no calls. Retain Sol 6.2. Attempt107/Story280, service cost across roles USD 0.11689855."
+          "source_id": "108",
+          "summary": "Bakery full count 1593 vs 1944 billed. Quarantined, 22/23 cells diagnostic only. Keep Sol 6.2."
         }
       }
     },
@@ -17903,6 +17987,14 @@
       },
       "attempts": [
         {
+          "id": "108",
+          "date": "2026-12-18",
+          "status": "failed",
+          "approach": "Scout131 native gemini-helium HIGH assisted detector 32768. Attempt108 Story281.",
+          "note": "Image011 lost 740 signature endpoint pixels and retained 26308 outside-caption pixels. Keep reviewed Flash.",
+          "retry_when": []
+        },
+        {
           "id": "107",
           "date": "2026-12-14",
           "status": "failed",
@@ -18485,11 +18577,11 @@
         ],
         "why_now": "Attempt063 qualified Gemini4 Argon13/13 but leaves cover-edge/source/runtime/safety equivalence unqualified and costs/latency higher than fresh control. New identity alone does not warrant another same-line campaign;...",
         "last_relevant_action": {
-          "date": "2026-12-14",
+          "date": "2026-12-18",
           "source_type": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "source_id": "107",
-          "summary": "Actual driver lost 5399 logo, 139 seal, 740 signature dark pixels, $0.00598185 / 38.901s detector. Flash Preview returned unparseable arrays twice, no final control pixels. Retain operator review. Attempt107/Story280,..."
+          "source_id": "108",
+          "summary": "Image011 lost 740 signature endpoint pixels and retained 26308 outside-caption pixels. Keep reviewed Flash."
         }
       }
     },
@@ -20466,6 +20558,14 @@
       },
       "attempts": [
         {
+          "id": "108",
+          "date": "2026-12-18",
+          "status": "failed",
+          "approach": "Scout131 native gemini-helium HIGH and XHIGH handwriting 32768. Attempt108 Story281.",
+          "note": "Barney HIGH .989201, Hydrogen .988125 and Flash .983830. XHIGH consumed all 32768 tokens thinking. Keep reviewed rescue.",
+          "retry_when": []
+        },
+        {
           "id": "107",
           "date": "2026-12-14",
           "status": "failed",
@@ -20727,11 +20827,11 @@
         ],
         "why_now": "Retry only when a materially stronger model or OCR substrate appears that could plausibly clear Barney and the corrected Alverson front-page truth surface.",
         "last_relevant_action": {
-          "date": "2026-12-14",
+          "date": "2026-12-18",
           "source_type": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "source_id": "107",
-          "summary": "Barney .914901 / $0.00691995 / 39.113s vs Hydrogen .987396 and Flash .981322. All below .99. Retain reviewed roles. Attempt107/Story280, service cost across roles USD 0.11689855."
+          "source_id": "108",
+          "summary": "Barney HIGH .989201, Hydrogen .988125 and Flash .983830. XHIGH consumed all 32768 tokens thinking. Keep reviewed rescue."
         }
       }
     },

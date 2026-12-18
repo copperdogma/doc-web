@@ -129,6 +129,7 @@ Grouped by primary `spec:N` category. Stories without category refs remain in an
 | 277 | GLM-5.4 source fidelity evaluation | Medium | Done | — | [story-277](stories/story-277-glm54-source-fidelity.md) |
 | 279 | Screen GPT-6.3 Astra for literal tables and handwriting | Medium | Done | 274, 278 | [story-279](stories/story-279-gpt63-astra-source-fidelity.md) |
 | 280 | DeepSeek V4.1 Flash 1214 source fidelity evaluation | Medium | Done | — | [story-280](stories/story-280-deepseek1214-source-fidelity.md) |
+| 281 | Gemini Helium source fidelity evaluation | Medium | Done | — | [story-281](stories/story-281-helium-source-fidelity.md) |
 | 022 | Pipeline instrumentation (timing & cost) | Unknown | Done | — | [story-022](stories/story-022-instrumentation.md) |
 
 ### spec:3 — Layout & Structure Understanding

@@ -1,0 +1,186 @@
+{
+  "cases": {
+    "barney-gemini-helium": {
+      "lane": "ocr",
+      "model": "gemini-helium",
+      "case": "barney",
+      "request": "output/fixtures/scout131/barney-gemini-helium.request.json",
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "reserve_nanousd": 404760000
+    },
+    "barney-xhigh": {
+      "lane": "ocr",
+      "model": "gemini-helium",
+      "case": "barney",
+      "request": "output/fixtures/scout131/barney-xhigh.request.json",
+      "sha256": "142d3aeed80ece55886d0d0c93cd5e7fd3116ce944625f84fe6cd07db65c08ed",
+      "reserve_nanousd": 404760000
+    },
+    "barney-gemini-4-hydrogen": {
+      "lane": "ocr",
+      "model": "gemini-4-hydrogen",
+      "case": "barney",
+      "request": "output/fixtures/scout131/barney-gemini-4-hydrogen.request.json",
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "reserve_nanousd": 404760000
+    },
+    "barney-gemini-3.8-flash": {
+      "lane": "ocr",
+      "model": "gemini-3.8-flash",
+      "case": "barney",
+      "request": "output/fixtures/scout131/barney-gemini-3.8-flash.request.json",
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "reserve_nanousd": 270000000
+    },
+    "alverson-gemini-helium": {
+      "lane": "ocr",
+      "model": "gemini-helium",
+      "case": "alverson",
+      "request": "output/fixtures/scout131/alverson-gemini-helium.request.json",
+      "sha256": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701",
+      "reserve_nanousd": 404760000
+    },
+    "alverson-gemini-4-hydrogen": {
+      "lane": "ocr",
+      "model": "gemini-4-hydrogen",
+      "case": "alverson",
+      "request": "output/fixtures/scout131/alverson-gemini-4-hydrogen.request.json",
+      "sha256": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701",
+      "reserve_nanousd": 404760000
+    },
+    "alverson-gemini-3.8-flash": {
+      "lane": "ocr",
+      "model": "gemini-3.8-flash",
+      "case": "alverson",
+      "request": "output/fixtures/scout131/alverson-gemini-3.8-flash.request.json",
+      "sha256": "d636ebf258cf1e993cd60bc1691a29c41676f7edc97f7889ec210ddc92189e4d",
+      "reserve_nanousd": 270000000
+    },
+    "image-positive": {
+      "lane": "table",
+      "model": "gemini-helium",
+      "case": "image-positive",
+      "request": "output/fixtures/scout131/image-positive.request.json",
+      "sha256": "df2efef3669c8b20a7283dbedd592e68f83509ebee75949c13fab423881ee847",
+      "reserve_nanousd": 404760000
+    },
+    "ambiguity-negative": {
+      "lane": "table",
+      "model": "gemini-helium",
+      "case": "ambiguity-negative",
+      "request": "output/fixtures/scout131/ambiguity-negative.request.json",
+      "sha256": "403f94ece12ea761a44807926613269db20090356b2fb99ab0b752aeb98bb16b",
+      "reserve_nanousd": 404760000
+    },
+    "native-positive": {
+      "lane": "table",
+      "model": "gemini-helium",
+      "case": "native-positive",
+      "request": "output/fixtures/scout131/native-positive.request.json",
+      "sha256": "09e4f5387f2acfcc670045260666e02fe9a1089f7b849c8491174fd58aadf51a",
+      "reserve_nanousd": 404760000
+    },
+    "runtime-12-candidate-detector-4": {
+      "lane": "crop",
+      "model": "gemini-helium",
+      "case": 12,
+      "request": "output/fixtures/scout131/runtime-12-candidate-detector-4.request.json",
+      "sha256": "c943c0bd54b8f67f987a0d6235d56bd6a1ddf9552d1860521b02c6ccf1088c25",
+      "reserve_nanousd": 404760000
+    },
+    "runtime-122-candidate-detector-3": {
+      "lane": "crop",
+      "model": "gemini-helium",
+      "case": 122,
+      "request": "output/fixtures/scout131/runtime-122-candidate-detector-3.request.json",
+      "sha256": "4f1fc1ec01fd52dd74e5a375952d5021dc08a072a127edb28ac173b78bc2aa55",
+      "reserve_nanousd": 404760000
+    },
+    "runtime-12-control-detector-4": {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 12,
+      "request": "output/fixtures/scout131/runtime-12-control-detector-4.request.json",
+      "sha256": "c3239d023e9a7439ac0a5b7a3dfffc381333918ed9bdb49b885735f1acd8c20d",
+      "reserve_nanousd": 151304000
+    },
+    "runtime-12-control-caption-1": {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 12,
+      "request": "output/fixtures/scout131/runtime-12-control-caption-1.request.json",
+      "sha256": "d07180467cf1c95a0eb6e12998e97d9f6a29e1db9d14ec71d551159a08dfef6d",
+      "reserve_nanousd": 151304000
+    },
+    "runtime-12-control-caption-2": {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 12,
+      "request": "output/fixtures/scout131/runtime-12-control-caption-2.request.json",
+      "sha256": "b8c4381b8d4643bd8d0dcbf0854e7f32f202956cb580c01b8b6ed13948733a80",
+      "reserve_nanousd": 151304000
+    },
+    "runtime-12-control-caption-3": {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 12,
+      "request": "output/fixtures/scout131/runtime-12-control-caption-3.request.json",
+      "sha256": "311aefecd035b0dffc0cc425f59467f7a10c4c96c1cd8d9bf41d7382427cb201",
+      "reserve_nanousd": 151304000
+    },
+    "runtime-12-control-caption-4": {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 12,
+      "request": "output/fixtures/scout131/runtime-12-control-caption-4.request.json",
+      "sha256": "fae751f585c6e62797112ce67a625198a58872ae5143cb4c34225f12a98336b6",
+      "reserve_nanousd": 151304000
+    },
+    "runtime-122-control-detector-3": {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 122,
+      "request": "output/fixtures/scout131/runtime-122-control-detector-3.request.json",
+      "sha256": "b37984917ea1510f4bbe98ec7db1356d7d2f8617185a1abee6937d3292db3b3a",
+      "reserve_nanousd": 151304000
+    },
+    "runtime-122-control-caption-1": {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 122,
+      "request": "output/fixtures/scout131/runtime-122-control-caption-1.request.json",
+      "sha256": "ac340ba820c8ce65cd3908e5b8e080781590adcfc6689eda5cd95c4f8824a505",
+      "reserve_nanousd": 151304000
+    },
+    "runtime-122-control-caption-2": {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 122,
+      "request": "output/fixtures/scout131/runtime-122-control-caption-2.request.json",
+      "sha256": "3ae8f4bc17de384ef136dcd8d145576a9b7bb7eb28443771a4dd73a0f3f49eb7",
+      "reserve_nanousd": 151304000
+    },
+    "runtime-122-control-caption-3": {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 122,
+      "request": "output/fixtures/scout131/runtime-122-control-caption-3.request.json",
+      "sha256": "547781084edde43880313c8efeb40e1c8d9020294827d343f30051e987d044a1",
+      "reserve_nanousd": 151304000
+    }
+  },
+  "caps": {
+    "ocr": 4500000000,
+    "table": 1500000000,
+    "crop": 3000000000
+  },
+  "control_sol_cap": 2000000000,
+  "judge": null,
+  "concurrency": 1,
+  "producer_sha256": {
+    "benchmarks/scripts/scout131.py": "6618abcad55b45c4d979d4a2e47088c0c34421f20df6e656b515c0a723096fd0",
+    "benchmarks/scripts/scout119_doc_web.py": "165f0049158f24573d562f1b6ff7898cb9488bcd80fb59fa6168e97219f64bbd",
+    "benchmarks/scripts/scout128_doc_web.py": "2836613dc6995158bdec97a8da346f3d73d0b48ad8a55134502a7faa768ccd3b",
+    "tools/neon_detector_099_runtime.py": "786fc24b1e6395b9d564793f12fc9f97892df8d2a35c601742d5699bf88c702b"
+  }
+}

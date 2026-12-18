@@ -141,6 +141,11 @@ evals:
           Fullownerrecord attempts/085-gpt61-terra-source-fidelity.md; inclusiveUSD.27373875/12 unknown0.'
 
     attempts:
+      - id: "108"
+        date: "2026-12-18"
+        status: inconclusive
+        approach: "Scout131 native gemini-helium LOW literal tables 32768. Attempt108 Story281."
+        note: "Bakery full count 1593 vs 1944 billed. Quarantined, 22/23 cells diagnostic only. Keep Sol 6.2."
       - id: "107"
         date: "2026-12-14"
         status: inconclusive
@@ -1371,6 +1376,11 @@ evals:
         metrics: {provider_cap_usd: 18, campaign_known_usd: 0.2698135, campaign_unknown_reserved_usd: 0.31476}
         note: "Image011 bounded .960 vsGemini.9752 tolerant; fixedXYXY10lost intermediatepixels. Actualgenuineassistedhighresrecipe loses740endpointdarkpixels andincludesprintedcaptions; rejecttestedassistedpath, nofull13/titleclaim. Attempt094/Story272; evidence docs/evals/evidence/094-hydrogen/summary.json. No defaults/commit/push."
     attempts:
+      - id: "108"
+        date: "2026-12-18"
+        status: failed
+        approach: "Scout131 native gemini-helium HIGH assisted detector 32768. Attempt108 Story281."
+        note: "Image011 lost 740 signature endpoint pixels and retained 26308 outside-caption pixels. Keep reviewed Flash."
       - id: "107"
         date: "2026-12-14"
         status: failed
@@ -4892,6 +4902,11 @@ evals:
           inclusiveUSD.27373875/12 unknown0.
 
     attempts:
+      - id: "108"
+        date: "2026-12-18"
+        status: failed
+        approach: "Scout131 native gemini-helium HIGH and XHIGH handwriting 32768. Attempt108 Story281."
+        note: "Barney HIGH .989201, Hydrogen .988125 and Flash .983830. XHIGH consumed all 32768 tokens thinking. Keep reviewed rescue."
       - id: "107"
         date: "2026-12-14"
         status: failed
