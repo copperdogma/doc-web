@@ -1,3 +1,8 @@
+## [2026-12-21-01] — Compare untuned table readers (Story 282)
+
+- Keep Sol with review. Worked examples helped Flash-Lite locate two of
+  four covered cells, but all 20 table bounds still failed. No production changes or fine-tuning.
+
 ## [2026-12-18-01] — Evaluate Gemini Helium source fidelity (Story 281)
 
 - Keep reviewed handwriting and assisted cropping. Both detectors clipped

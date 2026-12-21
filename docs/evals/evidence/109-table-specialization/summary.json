@@ -1,0 +1,31 @@
+{
+  "estimate": {
+    "examples": 100,
+    "text_bytes": 206434,
+    "epochs": 3,
+    "usd_scenarios": {
+      "1": 2.8659,
+      "2": 1.937,
+      "3": 1.6273,
+      "4": 1.4725
+    }
+  },
+  "manifest": "550c916814415b221676e9eb8ea31322b6e7b25e1d3b8c227f65daff67db3cb0",
+  "splits": {
+    "train": {
+      "pages": 100,
+      "layouts": 10,
+      "holds": 20
+    },
+    "validation": {
+      "pages": 20,
+      "layouts": 2,
+      "holds": 4
+    },
+    "test": {
+      "pages": 30,
+      "layouts": 3,
+      "holds": 6
+    }
+  }
+}

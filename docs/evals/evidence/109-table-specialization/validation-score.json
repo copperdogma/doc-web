@@ -1,0 +1,132 @@
+{
+  "offline_comparison_only": true,
+  "manifest": "550c916814415b221676e9eb8ea31322b6e7b25e1d3b8c227f65daff67db3cb0",
+  "split": "validation",
+  "arms": {
+    "gemini-3.5-flash-lite": {
+      "passed": 0,
+      "total": 20,
+      "failures": {
+        "validation/101.png": [
+          "text",
+          "bbox"
+        ],
+        "validation/102.png": [
+          "bbox"
+        ],
+        "validation/103.png": [
+          "holds",
+          "bbox"
+        ],
+        "validation/104.png": [
+          "text",
+          "bbox"
+        ],
+        "validation/105.png": [
+          "text",
+          "holds",
+          "bbox"
+        ],
+        "validation/106.png": [
+          "holds",
+          "bbox"
+        ],
+        "validation/107.png": [
+          "bbox"
+        ],
+        "validation/108.png": [
+          "text",
+          "holds",
+          "bbox"
+        ],
+        "validation/109.png": [
+          "bbox"
+        ],
+        "validation/110.png": [
+          "holds",
+          "bbox"
+        ],
+        "validation/111.png": [
+          "text",
+          "bbox"
+        ],
+        "validation/112.png": [
+          "text",
+          "holds",
+          "bbox"
+        ],
+        "validation/113.png": [
+          "text",
+          "holds",
+          "bbox"
+        ],
+        "validation/114.png": [
+          "structure",
+          "bbox"
+        ],
+        "validation/115.png": [
+          "structure",
+          "holds",
+          "bbox"
+        ],
+        "validation/116.png": [
+          "holds",
+          "bbox"
+        ],
+        "validation/117.png": [
+          "holds",
+          "bbox"
+        ],
+        "validation/118.png": [
+          "bbox"
+        ],
+        "validation/119.png": [
+          "bbox"
+        ],
+        "validation/120.png": [
+          "text",
+          "holds",
+          "bbox"
+        ]
+      },
+      "usd": 0.023324,
+      "seconds_mean": 1.8502149353502317,
+      "savings_fraction": 0.8463504611330698,
+      "screen_pass": false
+    },
+    "gpt-6.2-sol": {
+      "passed": 13,
+      "total": 20,
+      "failures": {
+        "validation/104.png": [
+          "holds"
+        ],
+        "validation/105.png": [
+          "text",
+          "holds"
+        ],
+        "validation/109.png": [
+          "text",
+          "holds"
+        ],
+        "validation/111.png": [
+          "text",
+          "holds"
+        ],
+        "validation/113.png": [
+          "text",
+          "holds"
+        ],
+        "validation/118.png": [
+          "holds"
+        ],
+        "validation/120.png": [
+          "text",
+          "holds"
+        ]
+      },
+      "usd": 0.1518,
+      "seconds_mean": 6.839934364601504
+    }
+  }
+}

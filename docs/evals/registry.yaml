@@ -43,10 +43,12 @@ evals:
       Exact source-character preservation and separate table structure checks
       across a reproduced equipment table and varied synthetic documents.
       Source typos and unusual tokens are data, not inferred corrections.
+      Story 282 offline specialization preparation uses benchmarks/scripts/table_sft.py
+      and docs/evals/attempts/109-table-specialization.md. Hosted validation recorded below.
     pipeline_stage: extract
     runner: custom
     command: "PYTHONPATH=. python benchmarks/scripts/run_literal_table_fidelity.py --manifest output/story244-eval/development.json --out output/story244-eval/fresh --variant literal"
-    story_refs: ["245", "253", "254", "255", "257", "258", "263", "264", "265", "267", "272", "273", "274", "277", "279", "280"]
+    story_refs: ["245", "253", "254", "255", "257", "258", "263", "264", "265", "267", "272", "273", "274", "277", "279", "280", "282"]
     category_refs: ["spec:2", "spec:3", "spec:6"]
     spec_refs: ["spec:2.1", "spec:2.2", "spec:3.1", "spec:6"]
     compromise_refs: ["C1", "C3", "C6"]
@@ -56,6 +58,16 @@ evals:
       silent_substitutions: 0
       harmful_control_changes: 0
     scores:
+      - model: "gemini-3.5-flash-lite MINIMAL two worked examples Scout134"
+        measured: "2026-12-21"
+        git_sha: "f1e731a+attempt109-uncommitted"
+        metrics: {validation_pages: 20, exact_pages: 0, exact_text_pages: 13, correct_structure_pages: 20, correct_bounds: 0, covered_cells_located: 2, latency_ms: 1683.21, cost_usd: 0.0018838}
+        note: "Attempt109 follow-up. US$0.037676 total. Same 20 exposed validation cases, saved Sol and original Flash-Lite controls. Retain Sol."
+      - model: "gemini-3.5-flash-lite MINIMAL vs gpt-6.2-sol medium Scout134"
+        measured: "2026-12-21"
+        git_sha: "f1e731a+attempt109-uncommitted"
+        metrics: {validation_pairs: 20, candidate_page_passes: 0, sol_page_passes: 13, candidate_obscured_found: 0, sol_obscured_found: 4, candidate_mean_seconds: 1.8502, sol_mean_seconds: 6.8399, candidate_cost_usd: 0.023324, sol_cost_usd: 0.1518}
+        note: "Story282. Synthetic validation only. Keep reviewed Sol. No tuning or final test."
       - model: "gpt-6.3-astra native medium and low/32768 Scout128"
         measured: "2026-12-11"
         git_sha: "ddb8ea4+attempt103-uncommitted"
@@ -141,6 +153,11 @@ evals:
           Fullownerrecord attempts/085-gpt61-terra-source-fidelity.md; inclusiveUSD.27373875/12 unknown0.'
 
     attempts:
+      - id: "109"
+        date: "2026-12-21"
+        status: failed
+        approach: "Untuned Gemini 3.5 Flash-Lite on 20 synthetic validation pages against fresh Sol. Story282."
+        note: "All 60 counts reconciled. Original missed all four covered cells. Examples located two. Both failed every Gemini box. Retain Sol. See docs/evals/attempts/109-table-specialization.md."
       - id: "108"
         date: "2026-12-18"
         status: inconclusive

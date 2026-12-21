@@ -261,7 +261,8 @@
           "277",
           "279",
           "280",
-          "281"
+          "281",
+          "282"
         ],
         "adr_ids": [
           "ADR-001",
@@ -355,7 +356,8 @@
           "272",
           "273",
           "274",
-          "279"
+          "279",
+          "282"
         ],
         "adr_ids": [
           "ADR-001",
@@ -586,7 +588,8 @@
           "277",
           "279",
           "280",
-          "281"
+          "281",
+          "282"
         ],
         "adr_ids": [
           "ADR-001",
@@ -1035,7 +1038,8 @@
           "277",
           "279",
           "280",
-          "281"
+          "281",
+          "282"
         ],
         "eval_ids": [
           "literal-table-fidelity",
@@ -1047,18 +1051,16 @@
           "source_id": "literal-table-fidelity",
           "source_path": "docs/evals/registry.yaml",
           "recommended_now": false,
-          "posture": "wait-for-trigger",
-          "retry_trigger_status": "waiting",
-          "retry_when": [
-            "faster-subject-model"
-          ],
+          "posture": "no-trigger-recorded",
+          "retry_trigger_status": "none",
+          "retry_when": [],
           "why_now": "",
           "last_relevant_action": {
-            "date": "2026-12-18",
+            "date": "2026-12-21",
             "source_type": "eval-attempt",
             "source": "docs/evals/registry.yaml",
-            "source_id": "108",
-            "summary": "Bakery full count 1593 vs 1944 billed. Quarantined, 22/23 cells diagnostic only. Keep Sol 6.2."
+            "source_id": "109",
+            "summary": "All 60 counts reconciled. Original missed all four covered cells. Examples located two. Both failed every Gemini box. Retain Sol. See docs/evals/attempts/109-table-specialization.md."
           },
           "story_ids": [
             "131",
@@ -1126,7 +1128,8 @@
             "277",
             "279",
             "280",
-            "281"
+            "281",
+            "282"
           ],
           "eval_ids": [
             "literal-table-fidelity",
@@ -1182,7 +1185,8 @@
           "277",
           "279",
           "280",
-          "281"
+          "281",
+          "282"
         ],
         "eval_ids": [
           "literal-table-fidelity"
@@ -1192,18 +1196,16 @@
           "source_id": "literal-table-fidelity",
           "source_path": "docs/evals/registry.yaml",
           "recommended_now": false,
-          "posture": "wait-for-trigger",
-          "retry_trigger_status": "waiting",
-          "retry_when": [
-            "faster-subject-model"
-          ],
+          "posture": "no-trigger-recorded",
+          "retry_trigger_status": "none",
+          "retry_when": [],
           "why_now": "",
           "last_relevant_action": {
-            "date": "2026-12-18",
+            "date": "2026-12-21",
             "source_type": "eval-attempt",
             "source": "docs/evals/registry.yaml",
-            "source_id": "108",
-            "summary": "Bakery full count 1593 vs 1944 billed. Quarantined, 22/23 cells diagnostic only. Keep Sol 6.2."
+            "source_id": "109",
+            "summary": "All 60 counts reconciled. Original missed all four covered cells. Examples located two. Both failed every Gemini box. Retain Sol. See docs/evals/attempts/109-table-specialization.md."
           },
           "story_ids": [
             "022",
@@ -1243,7 +1245,8 @@
             "277",
             "279",
             "280",
-            "281"
+            "281",
+            "282"
           ],
           "eval_ids": [
             "literal-table-fidelity"
@@ -1307,7 +1310,8 @@
           "257",
           "258",
           "263",
-          "279"
+          "279",
+          "282"
         ],
         "eval_ids": [
           "literal-table-fidelity",
@@ -1375,7 +1379,8 @@
             "257",
             "258",
             "263",
-            "279"
+            "279",
+            "282"
           ],
           "eval_ids": [
             "literal-table-fidelity",
@@ -16228,6 +16233,64 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "282",
+      "title": "Literal table specialization pilot",
+      "path": "docs/stories/story-282-table-specialization.md",
+      "status": "Done",
+      "priority": "Medium",
+      "ideal_refs": [
+        "req:3",
+        "req:6"
+      ],
+      "spec_refs": [
+        "spec:2.1",
+        "spec:2.2",
+        "spec:3.1",
+        "spec:6"
+      ],
+      "decision_refs": [],
+      "adr_ids": [],
+      "depends_on": [],
+      "category_refs": [
+        "spec:2",
+        "spec:3",
+        "spec:6"
+      ],
+      "compromise_refs": [
+        "C1",
+        "C3",
+        "C6"
+      ],
+      "input_coverage_refs": [
+        "scanned-pdf-tables"
+      ],
+      "architecture_domains": [
+        "ocr_and_extraction"
+      ],
+      "roadmap_tags": [],
+      "blocker_summary": "",
+      "blocker_evidence": "",
+      "unblock_condition": "",
+      "last_work_log_entry": null,
+      "legacy_build_map_refs": "",
+      "metadata_source": "frontmatter",
+      "missing_frontmatter_keys": [],
+      "actionability": {
+        "source_kind": "story",
+        "source_id": "282",
+        "source_path": "docs/stories/story-282-table-specialization.md",
+        "recommended_now": false,
+        "posture": "completed",
+        "why_now": "",
+        "last_relevant_action": {
+          "date": null,
+          "source_type": "story-status",
+          "source": "docs/stories/story-282-table-specialization.md",
+          "summary": ""
+        }
+      }
     }
   ],
   "adrs": [
@@ -16354,7 +16417,7 @@
       "type": "quality",
       "command": "PYTHONPATH=. python benchmarks/scripts/run_literal_table_fidelity.py --manifest output/story244-eval/development.json --out output/story244-eval/fresh --variant literal",
       "path": "docs/evals/registry.yaml",
-      "description": "Exact source-character preservation and separate table structure checks across a reproduced equipment table and varied synthetic documents. Source typos and unusual tokens are data, not inferred corrections.\n",
+      "description": "Exact source-character preservation and separate table structure checks across a reproduced equipment table and varied synthetic documents. Source typos and unusual tokens are data, not inferred corrections. Story 282 offline specialization preparation uses benchmarks/scripts/table_sft.py and docs/evals/attempts/109-table-specialization.md. Hosted validation recorded below.\n",
       "spec_refs": [
         "spec:2.1",
         "spec:2.2",
@@ -16377,7 +16440,8 @@
         "274",
         "277",
         "279",
-        "280"
+        "280",
+        "282"
       ],
       "compromise_refs": [
         "C1",
@@ -16392,6 +16456,39 @@
         "spec:8"
       ],
       "scores": [
+        {
+          "model": "gemini-3.5-flash-lite MINIMAL two worked examples Scout134",
+          "measured": "2026-12-21",
+          "git_sha": "f1e731a+attempt109-uncommitted",
+          "metrics": {
+            "validation_pages": 20,
+            "exact_pages": 0,
+            "exact_text_pages": 13,
+            "correct_structure_pages": 20,
+            "correct_bounds": 0,
+            "covered_cells_located": 2,
+            "latency_ms": 1683.21,
+            "cost_usd": 0.0018838
+          },
+          "note": "Attempt109 follow-up. US$0.037676 total. Same 20 exposed validation cases, saved Sol and original Flash-Lite controls. Retain Sol."
+        },
+        {
+          "model": "gemini-3.5-flash-lite MINIMAL vs gpt-6.2-sol medium Scout134",
+          "measured": "2026-12-21",
+          "git_sha": "f1e731a+attempt109-uncommitted",
+          "metrics": {
+            "validation_pairs": 20,
+            "candidate_page_passes": 0,
+            "sol_page_passes": 13,
+            "candidate_obscured_found": 0,
+            "sol_obscured_found": 4,
+            "candidate_mean_seconds": 1.8502,
+            "sol_mean_seconds": 6.8399,
+            "candidate_cost_usd": 0.023324,
+            "sol_cost_usd": 0.1518
+          },
+          "note": "Story282. Synthetic validation only. Keep reviewed Sol. No tuning or final test."
+        },
         {
           "model": "gpt-6.3-astra native medium and low/32768 Scout128",
           "measured": "2026-12-11",
@@ -16634,24 +16731,31 @@
         }
       ],
       "latest_score": {
-        "model": "gpt-6.3-astra native medium and low/32768 Scout128",
-        "measured": "2026-12-11",
-        "git_sha": "ddb8ea4+attempt103-uncommitted",
+        "model": "gemini-3.5-flash-lite MINIMAL vs gpt-6.2-sol medium Scout134",
+        "measured": "2026-12-21",
+        "git_sha": "f1e731a+attempt109-uncommitted",
         "metrics": {
-          "cases_per_arm": 2,
-          "clear_cells_per_arm": 29,
-          "mandatory_holds_per_arm": 2,
-          "harmful_control_changes": 0,
-          "astra_medium_cost_usd": 0.117468,
-          "astra_low_cost_usd": 0.117468,
-          "sol_medium_cost_usd": 0.030487,
-          "astra_medium_latency_ms": 8237.2,
-          "astra_low_latency_ms": 10084.63,
-          "sol_medium_latency_ms": 8575.26
+          "validation_pairs": 20,
+          "candidate_page_passes": 0,
+          "sol_page_passes": 13,
+          "candidate_obscured_found": 0,
+          "sol_obscured_found": 4,
+          "candidate_mean_seconds": 1.8502,
+          "sol_mean_seconds": 6.8399,
+          "candidate_cost_usd": 0.023324,
+          "sol_cost_usd": 0.1518
         },
-        "note": "Attempt103/Story279. Both Astra levels tie fresh canonical Sol on 29 clear cells and two required holds. Medium only 3.9% faster; both Astra levels cost 3.85x Sol. Retain Sol; native13 not triggered. $0.265423 rated, $0 unresolved."
+        "note": "Story282. Synthetic validation only. Keep reviewed Sol. No tuning or final test."
       },
       "attempts": [
+        {
+          "id": "109",
+          "date": "2026-12-21",
+          "status": "failed",
+          "approach": "Untuned Gemini 3.5 Flash-Lite on 20 synthetic validation pages against fresh Sol. Story282.",
+          "note": "All 60 counts reconciled. Original missed all four covered cells. Examples located two. Both failed every Gemini box. Retain Sol. See docs/evals/attempts/109-table-specialization.md.",
+          "retry_when": []
+        },
         {
           "id": "108",
           "date": "2026-12-18",
@@ -16820,18 +16924,16 @@
         "source_id": "literal-table-fidelity",
         "source_path": "docs/evals/registry.yaml",
         "recommended_now": false,
-        "posture": "wait-for-trigger",
-        "retry_trigger_status": "waiting",
-        "retry_when": [
-          "faster-subject-model"
-        ],
+        "posture": "no-trigger-recorded",
+        "retry_trigger_status": "none",
+        "retry_when": [],
         "why_now": "",
         "last_relevant_action": {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "source_type": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "source_id": "108",
-          "summary": "Bakery full count 1593 vs 1944 billed. Quarantined, 22/23 cells diagnostic only. Keep Sol 6.2."
+          "source_id": "109",
+          "summary": "All 60 counts reconciled. Original missed all four covered cells. Examples located two. Both failed every Gemini box. Retain Sol. See docs/evals/attempts/109-table-specialization.md."
         }
       }
     },
