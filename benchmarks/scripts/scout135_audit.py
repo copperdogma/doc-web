@@ -1,6 +1,8 @@
 """Offline validation of native receipts and assisted detector proposals only."""
 
-import json, sys, jsonschema
+import json
+import sys
+import jsonschema
 from pathlib import Path
 import numpy as np
 from PIL import Image
@@ -115,6 +117,10 @@ def audit():
         for p in [*g.RAW.iterdir(), *Path(__file__).parent.glob("scout135*.py")]
         if p.is_file()
     }
+    if a["closed"] and b["closed"]:
+        sealed = g.load(g.E / "audit.json")
+        assert sealed["nanousd"] == cost and sealed["proposals_only"] == stats
+        return
     if "close" in sys.argv:
         assert cost <= 23000000000 and len(a["calls"]) == 8 and len(b["calls"]) == 4
         g.save(

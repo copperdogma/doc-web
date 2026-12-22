@@ -153,6 +153,11 @@ evals:
           Fullownerrecord attempts/085-gpt61-terra-source-fidelity.md; inclusiveUSD.27373875/12 unknown0.'
 
     attempts:
+      - id: "110"
+        date: "2026-12-21"
+        status: inconclusive
+        approach: "Scout135 direct claude-opus-5-6 and claude-sonnet-5-6. Attempt110 Story283."
+        note: "Both strict counts rejected bbox array bounds. Diagnostic 23/23 cells each, no Sol replacement. See docs/evals/attempts/110-claude56.md."
       - id: "109"
         date: "2026-12-21"
         status: failed
@@ -1393,6 +1398,11 @@ evals:
         metrics: {provider_cap_usd: 18, campaign_known_usd: 0.2698135, campaign_unknown_reserved_usd: 0.31476}
         note: "Image011 bounded .960 vsGemini.9752 tolerant; fixedXYXY10lost intermediatepixels. Actualgenuineassistedhighresrecipe loses740endpointdarkpixels andincludesprintedcaptions; rejecttestedassistedpath, nofull13/titleclaim. Attempt094/Story272; evidence docs/evals/evidence/094-hydrogen/summary.json. No defaults/commit/push."
     attempts:
+      - id: "110"
+        date: "2026-12-21"
+        status: inconclusive
+        approach: "Scout135 direct claude-opus-5-6 and claude-sonnet-5-6. Attempt110 Story283."
+        note: "Both strict counts rejected numeric bounds. Opus grouped seal and signatures, Sonnet split them. No publication qualification. See docs/evals/attempts/110-claude56.md."
       - id: "108"
         date: "2026-12-18"
         status: failed
@@ -4919,6 +4929,11 @@ evals:
           inclusiveUSD.27373875/12 unknown0.
 
     attempts:
+      - id: "110"
+        date: "2026-12-21"
+        status: failed
+        approach: "Scout135 direct claude-opus-5-6 and claude-sonnet-5-6. Attempt110 Story283."
+        note: "High/xhigh Opus .987406/.988117 and Sonnet .982380/.980956 on Barney. Neither clears .99. See docs/evals/attempts/110-claude56.md."
       - id: "108"
         date: "2026-12-18"
         status: failed

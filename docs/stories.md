@@ -131,6 +131,7 @@ Grouped by primary `spec:N` category. Stories without category refs remain in an
 | 280 | DeepSeek V4.1 Flash 1214 source fidelity evaluation | Medium | Done | — | [story-280](stories/story-280-deepseek1214-source-fidelity.md) |
 | 281 | Gemini Helium source fidelity evaluation | Medium | Done | — | [story-281](stories/story-281-helium-source-fidelity.md) |
 | 282 | Literal table specialization pilot | Medium | Done | — | [story-282](stories/story-282-table-specialization.md) |
+| 283 | Claude 5.6 source fidelity evaluation | Medium | Done | — | [story-283](stories/story-283-claude56.md) |
 | 022 | Pipeline instrumentation (timing & cost) | Unknown | Done | — | [story-022](stories/story-022-instrumentation.md) |
 
 ### spec:3 — Layout & Structure Understanding

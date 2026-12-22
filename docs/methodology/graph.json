@@ -262,7 +262,8 @@
           "279",
           "280",
           "281",
-          "282"
+          "282",
+          "283"
         ],
         "adr_ids": [
           "ADR-001",
@@ -438,7 +439,8 @@
           "277",
           "278",
           "280",
-          "281"
+          "281",
+          "283"
         ],
         "adr_ids": [],
         "eval_ids": [
@@ -589,7 +591,8 @@
           "279",
           "280",
           "281",
-          "282"
+          "282",
+          "283"
         ],
         "adr_ids": [
           "ADR-001",
@@ -776,7 +779,8 @@
           "278",
           "279",
           "280",
-          "281"
+          "281",
+          "283"
         ],
         "adr_ids": [
           "ADR-002"
@@ -1039,7 +1043,8 @@
           "279",
           "280",
           "281",
-          "282"
+          "282",
+          "283"
         ],
         "eval_ids": [
           "literal-table-fidelity",
@@ -1059,8 +1064,8 @@
             "date": "2026-12-21",
             "source_type": "eval-attempt",
             "source": "docs/evals/registry.yaml",
-            "source_id": "109",
-            "summary": "All 60 counts reconciled. Original missed all four covered cells. Examples located two. Both failed every Gemini box. Retain Sol. See docs/evals/attempts/109-table-specialization.md."
+            "source_id": "110",
+            "summary": "Both strict counts rejected bbox array bounds. Diagnostic 23/23 cells each, no Sol replacement. See docs/evals/attempts/110-claude56.md."
           },
           "story_ids": [
             "131",
@@ -1129,7 +1134,8 @@
             "279",
             "280",
             "281",
-            "282"
+            "282",
+            "283"
           ],
           "eval_ids": [
             "literal-table-fidelity",
@@ -1186,7 +1192,8 @@
           "279",
           "280",
           "281",
-          "282"
+          "282",
+          "283"
         ],
         "eval_ids": [
           "literal-table-fidelity"
@@ -1204,8 +1211,8 @@
             "date": "2026-12-21",
             "source_type": "eval-attempt",
             "source": "docs/evals/registry.yaml",
-            "source_id": "109",
-            "summary": "All 60 counts reconciled. Original missed all four covered cells. Examples located two. Both failed every Gemini box. Retain Sol. See docs/evals/attempts/109-table-specialization.md."
+            "source_id": "110",
+            "summary": "Both strict counts rejected bbox array bounds. Diagnostic 23/23 cells each, no Sol replacement. See docs/evals/attempts/110-claude56.md."
           },
           "story_ids": [
             "022",
@@ -1246,7 +1253,8 @@
             "279",
             "280",
             "281",
-            "282"
+            "282",
+            "283"
           ],
           "eval_ids": [
             "literal-table-fidelity"
@@ -1431,7 +1439,8 @@
           "275",
           "277",
           "280",
-          "281"
+          "281",
+          "283"
         ],
         "eval_ids": [
           "image-crop-extraction",
@@ -1484,7 +1493,8 @@
             "275",
             "277",
             "280",
-            "281"
+            "281",
+            "283"
           ],
           "eval_ids": [
             "image-crop-extraction",
@@ -16291,6 +16301,72 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "283",
+      "title": "Claude 5.6 source fidelity evaluation",
+      "path": "docs/stories/story-283-claude56.md",
+      "status": "Done",
+      "priority": "Medium",
+      "ideal_refs": [
+        "req:3",
+        "req:4",
+        "req:6"
+      ],
+      "spec_refs": [
+        "spec:2.1",
+        "spec:4.1",
+        "spec:4.2",
+        "spec:6"
+      ],
+      "decision_refs": [
+        "ADR-001",
+        "ADR-002"
+      ],
+      "adr_ids": [
+        "ADR-001",
+        "ADR-002"
+      ],
+      "depends_on": [],
+      "category_refs": [
+        "spec:2",
+        "spec:4",
+        "spec:6",
+        "spec:8"
+      ],
+      "compromise_refs": [
+        "C1",
+        "C4",
+        "C6"
+      ],
+      "input_coverage_refs": [
+        "handwritten-notes"
+      ],
+      "architecture_domains": [
+        "ocr_and_extraction"
+      ],
+      "roadmap_tags": [],
+      "blocker_summary": "",
+      "blocker_evidence": "",
+      "unblock_condition": "",
+      "last_work_log_entry": null,
+      "legacy_build_map_refs": "",
+      "metadata_source": "frontmatter",
+      "missing_frontmatter_keys": [],
+      "actionability": {
+        "source_kind": "story",
+        "source_id": "283",
+        "source_path": "docs/stories/story-283-claude56.md",
+        "recommended_now": false,
+        "posture": "completed",
+        "why_now": "",
+        "last_relevant_action": {
+          "date": null,
+          "source_type": "story-status",
+          "source": "docs/stories/story-283-claude56.md",
+          "summary": ""
+        }
+      }
     }
   ],
   "adrs": [
@@ -16749,6 +16825,14 @@
       },
       "attempts": [
         {
+          "id": "110",
+          "date": "2026-12-21",
+          "status": "inconclusive",
+          "approach": "Scout135 direct claude-opus-5-6 and claude-sonnet-5-6. Attempt110 Story283.",
+          "note": "Both strict counts rejected bbox array bounds. Diagnostic 23/23 cells each, no Sol replacement. See docs/evals/attempts/110-claude56.md.",
+          "retry_when": []
+        },
+        {
           "id": "109",
           "date": "2026-12-21",
           "status": "failed",
@@ -16932,8 +17016,8 @@
           "date": "2026-12-21",
           "source_type": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "source_id": "109",
-          "summary": "All 60 counts reconciled. Original missed all four covered cells. Examples located two. Both failed every Gemini box. Retain Sol. See docs/evals/attempts/109-table-specialization.md."
+          "source_id": "110",
+          "summary": "Both strict counts rejected bbox array bounds. Diagnostic 23/23 cells each, no Sol replacement. See docs/evals/attempts/110-claude56.md."
         }
       }
     },
@@ -18089,6 +18173,14 @@
       },
       "attempts": [
         {
+          "id": "110",
+          "date": "2026-12-21",
+          "status": "inconclusive",
+          "approach": "Scout135 direct claude-opus-5-6 and claude-sonnet-5-6. Attempt110 Story283.",
+          "note": "Both strict counts rejected numeric bounds. Opus grouped seal and signatures, Sonnet split them. No publication qualification. See docs/evals/attempts/110-claude56.md.",
+          "retry_when": []
+        },
+        {
           "id": "108",
           "date": "2026-12-18",
           "status": "failed",
@@ -18679,11 +18771,11 @@
         ],
         "why_now": "Attempt063 qualified Gemini4 Argon13/13 but leaves cover-edge/source/runtime/safety equivalence unqualified and costs/latency higher than fresh control. New identity alone does not warrant another same-line campaign;...",
         "last_relevant_action": {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "source_type": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "source_id": "108",
-          "summary": "Image011 lost 740 signature endpoint pixels and retained 26308 outside-caption pixels. Keep reviewed Flash."
+          "source_id": "110",
+          "summary": "Both strict counts rejected numeric bounds. Opus grouped seal and signatures, Sonnet split them. No publication qualification. See docs/evals/attempts/110-claude56.md."
         }
       }
     },
@@ -20660,6 +20752,14 @@
       },
       "attempts": [
         {
+          "id": "110",
+          "date": "2026-12-21",
+          "status": "failed",
+          "approach": "Scout135 direct claude-opus-5-6 and claude-sonnet-5-6. Attempt110 Story283.",
+          "note": "High/xhigh Opus .987406/.988117 and Sonnet .982380/.980956 on Barney. Neither clears .99. See docs/evals/attempts/110-claude56.md.",
+          "retry_when": []
+        },
+        {
           "id": "108",
           "date": "2026-12-18",
           "status": "failed",
@@ -20929,11 +21029,11 @@
         ],
         "why_now": "Retry only when a materially stronger model or OCR substrate appears that could plausibly clear Barney and the corrected Alverson front-page truth surface.",
         "last_relevant_action": {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "source_type": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "source_id": "108",
-          "summary": "Barney HIGH .989201, Hydrogen .988125 and Flash .983830. XHIGH consumed all 32768 tokens thinking. Keep reviewed rescue."
+          "source_id": "110",
+          "summary": "High/xhigh Opus .987406/.988117 and Sonnet .982380/.980956 on Barney. Neither clears .99. See docs/evals/attempts/110-claude56.md."
         }
       }
     },

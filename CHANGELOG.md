@@ -1,3 +1,9 @@
+## [2026-12-21-02] — Screen Claude 5.6 for source fidelity (Story 283)
+
+- Opus read the test letter faster than Hydrogen but missed the 99%
+  threshold. Both Claude models rejected the required table and crop
+  schemas. Keep the existing readers and manual review.
+
 ## [2026-12-21-01] — Compare untuned table readers (Story 282)
 
 - Keep Sol with review. Worked examples helped Flash-Lite locate two of
