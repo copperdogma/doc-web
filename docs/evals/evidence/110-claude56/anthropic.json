@@ -1,0 +1,221 @@
+{
+  "calls": {
+    "opus-barney": {
+      "reserve": 1079360,
+      "count": 1806,
+      "status": 200,
+      "seconds": 4.09,
+      "sha": "e3042983d71f300344840b6c07d24ad5dfc4d8d8d81032bc3f9b9ceb38be8033",
+      "served": "claude-opus-5-6",
+      "stop": "end_turn",
+      "usage": {
+        "input_tokens": 1806,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 505,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "cost": 17324,
+      "eligible": true
+    },
+    "sonnet-barney": {
+      "reserve": 539680,
+      "count": 1806,
+      "status": 200,
+      "seconds": 9.274,
+      "sha": "ee547a061f8fe05c5e3038fe5b7679a769cd1406b6b790e678f363c0e813181f",
+      "served": "claude-sonnet-5-6",
+      "stop": "end_turn",
+      "usage": {
+        "input_tokens": 1806,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1419,
+        "output_tokens_details": {
+          "thinking_tokens": 918
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "cost": 17802,
+      "eligible": true
+    },
+    "opus-barney-xhigh": {
+      "reserve": 1734720,
+      "count": 1806,
+      "status": 200,
+      "seconds": 7.422,
+      "sha": "93370366e93ecb93386e18bc6cf4f6f229175a658c8dc8e91109f0b6b3980573",
+      "served": "claude-opus-5-6",
+      "stop": "end_turn",
+      "usage": {
+        "input_tokens": 1806,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1019,
+        "output_tokens_details": {
+          "thinking_tokens": 518
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "cost": 27604,
+      "eligible": true
+    },
+    "sonnet-barney-xhigh": {
+      "reserve": 867360,
+      "count": 1806,
+      "status": 200,
+      "seconds": 15.482,
+      "sha": "de02b97ea92640a96a6447902e46d509fa9de38bd456fa3557695dd0fa986426",
+      "served": "claude-sonnet-5-6",
+      "stop": "end_turn",
+      "usage": {
+        "input_tokens": 1806,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2149,
+        "output_tokens_details": {
+          "thinking_tokens": 1649
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "cost": 25102,
+      "eligible": true
+    },
+    "opus-image-positive-diagnostic": {
+      "reserve": 1079360,
+      "count": 6295,
+      "status": 200,
+      "seconds": 2.78,
+      "sha": "39f9febc329a0c15c671fc5f9811c7361b325d6875f832c6c55bc15a3456f6fa",
+      "served": "claude-opus-5-6",
+      "stop": "end_turn",
+      "usage": {
+        "input_tokens": 6295,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 311,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "cost": 31400,
+      "eligible": true
+    },
+    "opus-runtime-12-candidate-detector-4-diagnostic": {
+      "reserve": 1079360,
+      "count": 6874,
+      "status": 200,
+      "seconds": 12.017,
+      "sha": "0aa2c386e33d50789ec6ffd3dba31b9bd100a1a49589c8237b19f190c0456133",
+      "served": "claude-opus-5-6",
+      "stop": "end_turn",
+      "usage": {
+        "input_tokens": 6874,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1141,
+        "output_tokens_details": {
+          "thinking_tokens": 586
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "cost": 50316,
+      "eligible": true
+    },
+    "sonnet-image-positive-diagnostic": {
+      "reserve": 539680,
+      "count": 6295,
+      "status": 200,
+      "seconds": 2.313,
+      "sha": "390efe4acee955350c5f0f75a44f1d30d4fe293fc851c583d7b8a9a9cf58e542",
+      "served": "claude-sonnet-5-6",
+      "stop": "end_turn",
+      "usage": {
+        "input_tokens": 6295,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 311,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "cost": 15700,
+      "eligible": true
+    },
+    "sonnet-runtime-12-candidate-detector-4-diagnostic": {
+      "reserve": 539680,
+      "count": 6874,
+      "status": 200,
+      "seconds": 12.971,
+      "sha": "75f2f07064b1c1d9089c1c4a2d07dfd86556e69eb907ad5b4d536b3bcbcee808",
+      "served": "claude-sonnet-5-6",
+      "stop": "end_turn",
+      "usage": {
+        "input_tokens": 6874,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1933,
+        "output_tokens_details": {
+          "thinking_tokens": 1208
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "cost": 33078,
+      "eligible": true
+    }
+  },
+  "closed": true
+}

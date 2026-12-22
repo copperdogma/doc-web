@@ -1,0 +1,172 @@
+{
+  "closed": true,
+  "calls": [
+    {
+      "lane": "ocr",
+      "model": "gemini-4-hydrogen",
+      "case": "barney",
+      "request": "output/fixtures/scout135/barney-gemini-4-hydrogen.request.json",
+      "sha256": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0",
+      "reserve_nanousd": 404760000,
+      "attempt": "barney-gemini-4-hydrogen",
+      "cost_nanousd": 75717000,
+      "in_flight": false,
+      "http": 200,
+      "response": "output/fixtures/scout135/barney-gemini-4-hydrogen.response.json",
+      "response_sha256": "830fc1a7338b6b7b4c668f046f1668ea1ca8fd978fe5a213bf15fd14161a0e44",
+      "error": {
+        "reason": []
+      },
+      "served_model": "gemini-4-hydrogen",
+      "finish": [
+        "STOP"
+      ],
+      "usage": {
+        "promptTokenCount": 2058,
+        "candidatesTokenCount": 380,
+        "totalTokenCount": 11742,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 985
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1073
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 380
+          }
+        ],
+        "thoughtsTokenCount": 9304,
+        "serviceTier": "standard"
+      },
+      "confidence": "eligible",
+      "latency_ms": 44255
+    },
+    {
+      "lane": "ocr",
+      "model": "gemini-3.8-flash",
+      "case": "barney",
+      "request": "output/fixtures/scout135/barney-gemini-3.8-flash.request.json",
+      "sha256": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124",
+      "reserve_nanousd": 270000000,
+      "attempt": "barney-gemini-3.8-flash",
+      "cost_nanousd": 61949250,
+      "in_flight": false,
+      "http": 200,
+      "response": "output/fixtures/scout135/barney-gemini-3.8-flash.response.json",
+      "response_sha256": "eb9726894e6d67d238cfe028645eff4ca29e228a2a411e37befe2fb85827b6b3",
+      "error": {
+        "reason": []
+      },
+      "served_model": "gemini-3.8-flash",
+      "finish": [
+        "STOP"
+      ],
+      "usage": {
+        "promptTokenCount": 2029,
+        "candidatesTokenCount": 388,
+        "totalTokenCount": 18143,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 956
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1073
+          }
+        ],
+        "thoughtsTokenCount": 15726,
+        "serviceTier": "standard"
+      },
+      "confidence": "eligible",
+      "latency_ms": 103957
+    },
+    {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 12,
+      "request": "output/fixtures/scout135/runtime-12-control-detector-4.request.json",
+      "sha256": "c3239d023e9a7439ac0a5b7a3dfffc381333918ed9bdb49b885735f1acd8c20d",
+      "reserve_nanousd": 151304000,
+      "attempt": "runtime-12-control-detector-4",
+      "cost_nanousd": 25461500,
+      "in_flight": false,
+      "http": 200,
+      "response": "output/fixtures/scout135/runtime-12-control-detector-4.response.json",
+      "response_sha256": "9736b2d66187253c767fc296ea0a0eaa5bb6c7aeed0098639fba01709957578e",
+      "error": {
+        "reason": []
+      },
+      "served_model": "gemini-3-flash-preview",
+      "finish": [
+        "MAX_TOKENS"
+      ],
+      "usage": {
+        "promptTokenCount": 1795,
+        "candidatesTokenCount": 326,
+        "totalTokenCount": 9983,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1102
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 693
+          }
+        ],
+        "thoughtsTokenCount": 7862,
+        "serviceTier": "standard"
+      },
+      "confidence": "contract-stop",
+      "contract_error": "ValueError",
+      "latency_ms": 35417
+    },
+    {
+      "lane": "crop",
+      "model": "gemini-3-flash-preview",
+      "case": 12,
+      "request": "output/fixtures/scout135/runtime-12-control-detector-4-16k.request.json",
+      "sha256": "d261860faa5ca08402cdc8be20b05271af15aca2c44a5bfaac0cff2a9045c13c",
+      "reserve_nanousd": 175880000,
+      "attempt": "runtime-12-control-detector-4-16k",
+      "cost_nanousd": 30492500,
+      "in_flight": false,
+      "http": 200,
+      "response": "output/fixtures/scout135/runtime-12-control-detector-4-16k.response.json",
+      "response_sha256": "9fc859dc725323ea8ed9f9aa4cefd30ce8c92bc72253dca361c22b0588070c19",
+      "error": {
+        "reason": []
+      },
+      "served_model": "gemini-3-flash-preview",
+      "finish": [
+        "STOP"
+      ],
+      "usage": {
+        "promptTokenCount": 1795,
+        "candidatesTokenCount": 683,
+        "totalTokenCount": 11660,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 693
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1102
+          }
+        ],
+        "thoughtsTokenCount": 9182,
+        "serviceTier": "standard"
+      },
+      "confidence": "eligible",
+      "latency_ms": 43891
+    }
+  ]
+}

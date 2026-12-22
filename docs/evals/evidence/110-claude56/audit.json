@@ -1,0 +1,450 @@
+{
+  "proposals_only": {
+    "opus-runtime-12-candidate-detector-4-diagnostic": {
+      "proposals": [
+        {
+          "bbox": [
+            0.373,
+            0.074,
+            0.578,
+            0.232
+          ],
+          "description": "proposal"
+        },
+        {
+          "bbox": [
+            0.118,
+            0.684,
+            0.872,
+            0.897
+          ],
+          "description": "proposal"
+        }
+      ],
+      "descriptive_only": {
+        "pass": true,
+        "score": 0.9797,
+        "reason": "box_count=1.00 (2/2) | iou_mean=0.969 | iou_min=0.957 | coverage=0.992 | total=0.980 | matches=[pred[1]<->gold[1] IoU=0.980, pred[0]<->gold[0] IoU=0.957]"
+      },
+      "loss": {
+        "upper_logo_lettering_date": 302,
+        "lower_seal": 0,
+        "top_signature_baseline_endpoint": 105,
+        "bottom_signature_baseline_endpoint": 70
+      },
+      "caption": {
+        "printed_minister_caption": 26308,
+        "printed_minister_in_charge_caption": 31449
+      }
+    },
+    "sonnet-runtime-12-candidate-detector-4-diagnostic": {
+      "proposals": [
+        {
+          "bbox": [
+            0.358,
+            0.074,
+            0.583,
+            0.231
+          ],
+          "description": "proposal"
+        },
+        {
+          "bbox": [
+            0.12,
+            0.681,
+            0.388,
+            0.89
+          ],
+          "description": "proposal"
+        },
+        {
+          "bbox": [
+            0.43,
+            0.716,
+            0.717,
+            0.795
+          ],
+          "description": "proposal"
+        },
+        {
+          "bbox": [
+            0.443,
+            0.795,
+            0.657,
+            0.846
+          ],
+          "description": "proposal"
+        }
+      ],
+      "descriptive_only": {
+        "pass": false,
+        "score": 0.5019,
+        "reason": "box_count=0.00 (4/2) | iou_mean=0.617 | iou_min=0.340 | coverage=0.671 | total=0.502 | matches=[pred[0]<->gold[0] IoU=0.894, pred[1]<->gold[1] IoU=0.340, +2 extra predicted]"
+      },
+      "loss": {
+        "upper_logo_lettering_date": 0,
+        "lower_seal": 2992,
+        "top_signature_baseline_endpoint": 444,
+        "bottom_signature_baseline_endpoint": 296
+      },
+      "caption": {
+        "printed_minister_caption": 26308,
+        "printed_minister_in_charge_caption": 0
+      }
+    },
+    "runtime-12-control-detector-4-16k": {
+      "proposals": [
+        {
+          "bbox": [
+            0.376,
+            0.074,
+            0.581,
+            0.231
+          ],
+          "description": "proposal"
+        },
+        {
+          "bbox": [
+            0.118,
+            0.686,
+            0.391,
+            0.894
+          ],
+          "description": "proposal"
+        },
+        {
+          "bbox": [
+            0.431,
+            0.721,
+            0.728,
+            0.798
+          ],
+          "description": "proposal"
+        },
+        {
+          "bbox": [
+            0.444,
+            0.794,
+            0.659,
+            0.848
+          ],
+          "description": "proposal"
+        }
+      ],
+      "descriptive_only": {
+        "pass": false,
+        "score": 0.5232,
+        "reason": "box_count=0.00 (4/2) | iou_mean=0.667 | iou_min=0.353 | coverage=0.677 | total=0.523 | matches=[pred[0]<->gold[0] IoU=0.981, pred[1]<->gold[1] IoU=0.353, +2 extra predicted]"
+      },
+      "loss": {
+        "upper_logo_lettering_date": 0,
+        "lower_seal": 237,
+        "top_signature_baseline_endpoint": 444,
+        "bottom_signature_baseline_endpoint": 296
+      },
+      "caption": {
+        "printed_minister_caption": 26308,
+        "printed_minister_in_charge_caption": 0
+      }
+    }
+  },
+  "nanousd": 411946250,
+  "artifacts": {
+    "output/fixtures/scout135/sonnet-runtime-12-candidate-detector-4.wire": {
+      "size": 1500865,
+      "sha": "cd12b8164c60d2e4898331f9ff4938056dafb28e5181000db63a1fcff4574df5"
+    },
+    "output/fixtures/scout135/sonnet-barney-xhigh.txt": {
+      "size": 1518,
+      "sha": "3ee543c50eea9bd459df1b009c028e651266a0873aba4b8ce017b5a32de31ac3"
+    },
+    "output/fixtures/scout135/runtime-12-control-caption-1.request.json": {
+      "size": 1497599,
+      "sha": "d07180467cf1c95a0eb6e12998e97d9f6a29e1db9d14ec71d551159a08dfef6d"
+    },
+    "output/fixtures/scout135/alverson-gemini-3.8-flash.request.json": {
+      "size": 568176,
+      "sha": "d636ebf258cf1e993cd60bc1691a29c41676f7edc97f7889ec210ddc92189e4d"
+    },
+    "output/fixtures/scout135/barney-xhigh.request.json": {
+      "size": 204587,
+      "sha": "142d3aeed80ece55886d0d0c93cd5e7fd3116ce944625f84fe6cd07db65c08ed"
+    },
+    "output/fixtures/scout135/opus-barney.raw": {
+      "size": 2066,
+      "sha": "e3042983d71f300344840b6c07d24ad5dfc4d8d8d81032bc3f9b9ceb38be8033"
+    },
+    "output/fixtures/scout135/sonnet-native-positive.wire": {
+      "size": 84843,
+      "sha": "1852fa89393e66de3a4ffbbef3833dbdd575350e6e8aaffaeac27242f91038b5"
+    },
+    "output/fixtures/scout135/opus-alverson.wire": {
+      "size": 568207,
+      "sha": "4b2727016e149251f0d14e93857b29b1b62a2b669e2c8593f6f9be17e6b44893"
+    },
+    "output/fixtures/scout135/opus-barney.wire": {
+      "size": 204591,
+      "sha": "12dda01f586ecf23006bcabcfbdd1ed31b8e51db73e00323ac9a1f38db59651b"
+    },
+    "output/fixtures/scout135/sonnet-barney-xhigh.wire": {
+      "size": 204594,
+      "sha": "2ab380d8f92e05ba3468a98a46c1a3aae84f405223b82afefe28fabeb301f60a"
+    },
+    "output/fixtures/scout135/ledger.lock": {
+      "size": 0,
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "output/fixtures/scout135/runtime-12-control-detector-4-16k.response.json": {
+      "size": 37419,
+      "sha": "9fc859dc725323ea8ed9f9aa4cefd30ce8c92bc72253dca361c22b0588070c19"
+    },
+    "output/fixtures/scout135/barney-gemini-3.8-flash.response.json": {
+      "size": 73316,
+      "sha": "eb9726894e6d67d238cfe028645eff4ca29e228a2a411e37befe2fb85827b6b3"
+    },
+    "output/fixtures/scout135/opus-image-positive-diagnostic.raw": {
+      "size": 1111,
+      "sha": "39f9febc329a0c15c671fc5f9811c7361b325d6875f832c6c55bc15a3456f6fa"
+    },
+    "output/fixtures/scout135/opus-barney-xhigh.raw": {
+      "size": 5085,
+      "sha": "93370366e93ecb93386e18bc6cf4f6f229175a658c8dc8e91109f0b6b3980573"
+    },
+    "output/fixtures/scout135/ambiguity-negative.request.json": {
+      "size": 65734,
+      "sha": "403f94ece12ea761a44807926613269db20090356b2fb99ab0b752aeb98bb16b"
+    },
+    "output/fixtures/scout135/alverson-gemini-4-hydrogen.request.json": {
+      "size": 568202,
+      "sha": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701"
+    },
+    "output/fixtures/scout135/sonnet-alverson.wire": {
+      "size": 568209,
+      "sha": "d11993e3b74e0db5f2d0129109d6de7ea5288c5cd5535a7c101f8f2b358aa244"
+    },
+    "output/fixtures/scout135/runtime-12-control-detector-4.response.json": {
+      "size": 32178,
+      "sha": "9736b2d66187253c767fc296ea0a0eaa5bb6c7aeed0098639fba01709957578e"
+    },
+    "output/fixtures/scout135/barney-gemini-4-hydrogen.response.json": {
+      "size": 39336,
+      "sha": "830fc1a7338b6b7b4c668f046f1668ea1ca8fd978fe5a213bf15fd14161a0e44"
+    },
+    "output/fixtures/scout135/opus-runtime-12-candidate-detector-4-diagnostic.txt": {
+      "size": 1259,
+      "sha": "e7abd01183b387f6c0ce9e84769a6a3fa4a5fb878befac958a27ca0edd48d50d"
+    },
+    "output/fixtures/scout135/opus-runtime-12-candidate-detector-4-mime.wire": {
+      "size": 1500864,
+      "sha": "5b11e0c2e97fc0f5bb74af6c6822f40e529938b90abd7886f87063aebce57907"
+    },
+    "output/fixtures/scout135/runtime-122-candidate-detector-3.request.json": {
+      "size": 9782391,
+      "sha": "4f1fc1ec01fd52dd74e5a375952d5021dc08a072a127edb28ac173b78bc2aa55"
+    },
+    "output/fixtures/scout135/sonnet-runtime-12-candidate-detector-4-diagnostic.txt": {
+      "size": 1478,
+      "sha": "3178e356f58f33a6e8c7cc92807228eaeae6f68e4dd99c9a1a104af74334ea6d"
+    },
+    "output/fixtures/scout135/runtime-122-control-caption-2.request.json": {
+      "size": 9779114,
+      "sha": "3ae8f4bc17de384ef136dcd8d145576a9b7bb7eb28443771a4dd73a0f3f49eb7"
+    },
+    "output/fixtures/scout135/sonnet-image-positive-diagnostic.txt": {
+      "size": 551,
+      "sha": "b0862285151a2c8c3099cc1df44755125c55a9c2d6d7f790ca6e42834d43c54d"
+    },
+    "output/fixtures/scout135/sonnet-barney.txt": {
+      "size": 1514,
+      "sha": "3598c14e471dd8229b4eac00363f08fad55d5a50536186e3fb520158c2fd4faa"
+    },
+    "output/fixtures/scout135/opus-ambiguity-negative.wire": {
+      "size": 65721,
+      "sha": "02068146b417fc0be580a136374c01141043bf856de7f9fe143d758d4327c1d9"
+    },
+    "output/fixtures/scout135/opus-runtime-122-candidate-detector-3.wire": {
+      "size": 9782378,
+      "sha": "259745ead1dec4cfa4ee096275fda1e655a43ff51490704d775fda402cc1234e"
+    },
+    "output/fixtures/scout135/native-positive.request.json": {
+      "size": 84854,
+      "sha": "09e4f5387f2acfcc670045260666e02fe9a1089f7b849c8491174fd58aadf51a"
+    },
+    "output/fixtures/scout135/opus-runtime-12-candidate-detector-4-diagnostic.wire": {
+      "size": 1501032,
+      "sha": "7c7dee9bafb17df08c8f35aa1468e1c9da4c55f9341c7e5e37bc98f7eec8dacd"
+    },
+    "output/fixtures/scout135/runtime-122-control-caption-3.request.json": {
+      "size": 9779114,
+      "sha": "547781084edde43880313c8efeb40e1c8d9020294827d343f30051e987d044a1"
+    },
+    "output/fixtures/scout135/runtime-12-control-detector-4-16k.answer.txt": {
+      "size": 1580,
+      "sha": "668aedd3c1c4bbc7d9016a4599f005536eabf5d5e6f224f35e75d2f57d4a9311"
+    },
+    "output/fixtures/scout135/opus-barney-xhigh.wire": {
+      "size": 204592,
+      "sha": "97a806eaae9323263791bd5821809618feaa39d15c9b85148e26b2bc5d3b1f4f"
+    },
+    "output/fixtures/scout135/barney-gemini-3.8-flash.answer.txt": {
+      "size": 1495,
+      "sha": "aa557f8880c47c2b2dd9bcc23c2fbdcbb7260467567fde2444a408e8eba09d03"
+    },
+    "output/fixtures/scout135/sonnet-image-positive-diagnostic.raw": {
+      "size": 1113,
+      "sha": "390efe4acee955350c5f0f75a44f1d30d4fe293fc851c583d7b8a9a9cf58e542"
+    },
+    "output/fixtures/scout135/sonnet-barney.raw": {
+      "size": 6215,
+      "sha": "ee547a061f8fe05c5e3038fe5b7679a769cd1406b6b790e678f363c0e813181f"
+    },
+    "output/fixtures/scout135/alverson-gemini-helium.request.json": {
+      "size": 568202,
+      "sha": "172811fbf165da683314bb545ae52e4b42e81ebceded7d5f056e9cae5360b701"
+    },
+    "output/fixtures/scout135/sonnet-runtime-12-candidate-detector-4-mime.wire": {
+      "size": 1500866,
+      "sha": "24da18e3b7720624a40456e3173420be76355ec1be7a3496f53a990c4e18602e"
+    },
+    "output/fixtures/scout135/sonnet-runtime-12-candidate-detector-4-diagnostic.wire": {
+      "size": 1501034,
+      "sha": "b1068de5aa3e4a2533e4ce6563da80ca7d047ab34a05f8a71a29baaebdc44b42"
+    },
+    "output/fixtures/scout135/sonnet-runtime-12-candidate-detector-4-diagnostic.raw": {
+      "size": 6901,
+      "sha": "75f2f07064b1c1d9089c1c4a2d07dfd86556e69eb907ad5b4d536b3bcbcee808"
+    },
+    "output/fixtures/scout135/opus-runtime-12-candidate-detector-4-diagnostic.raw": {
+      "size": 4723,
+      "sha": "0aa2c386e33d50789ec6ffd3dba31b9bd100a1a49589c8237b19f190c0456133"
+    },
+    "output/fixtures/scout135/sonnet-ambiguity-negative.wire": {
+      "size": 65723,
+      "sha": "56b1f6ebd0fced8906f658b0fff670e785c52653201974a2b9d68f31181f8895"
+    },
+    "output/fixtures/scout135/runtime-122-control-caption-1.request.json": {
+      "size": 9779114,
+      "sha": "ac340ba820c8ce65cd3908e5b8e080781590adcfc6689eda5cd95c4f8824a505"
+    },
+    "output/fixtures/scout135/opus-image-positive-diagnostic.wire": {
+      "size": 103774,
+      "sha": "696f7cf0d921b6b897e9ce409e49d10007bf5646f5f4843c530336df3a306691"
+    },
+    "output/fixtures/scout135/sonnet-barney.wire": {
+      "size": 204593,
+      "sha": "93a2848e93344feb86aab0c74510df4ea134767ee93c71fd57fa688c5da89d4b"
+    },
+    "output/fixtures/scout135/sonnet-image-positive.wire": {
+      "size": 103679,
+      "sha": "ebca2b7f6319925a4c15e82c8aed565da7f507171711606bb723b5377a2587ea"
+    },
+    "output/fixtures/scout135/sonnet-runtime-122-candidate-detector-3.wire": {
+      "size": 9782380,
+      "sha": "805ab2910c60ee43b119ea8a17547e6e0357fd1424ed5a3c836433e913c44fc8"
+    },
+    "output/fixtures/scout135/image-positive.request.json": {
+      "size": 103690,
+      "sha": "df2efef3669c8b20a7283dbedd592e68f83509ebee75949c13fab423881ee847"
+    },
+    "output/fixtures/scout135/opus-native-positive.wire": {
+      "size": 84841,
+      "sha": "d0e028e93575bad72bb7d398c76b8cf73cdd324aefd10efcb5058f87a2f42905"
+    },
+    "output/fixtures/scout135/barney-gemini-3.8-flash.request.json": {
+      "size": 204560,
+      "sha": "94858b6af4a7c6d2d6de7b9cdae529a0851f74be044ba372ea7ecaec8ca5b124"
+    },
+    "output/fixtures/scout135/sonnet-image-positive-diagnostic.wire": {
+      "size": 103776,
+      "sha": "c5b8325fc725ddc4d7c2eae47bc2dd1876c7b85eecf7a40ccb5c2fc886a97fb0"
+    },
+    "output/fixtures/scout135/runtime-12-control-caption-2.request.json": {
+      "size": 1497599,
+      "sha": "b8c4381b8d4643bd8d0dcbf0854e7f32f202956cb580c01b8b6ed13948733a80"
+    },
+    "output/fixtures/scout135/opus-image-positive.wire": {
+      "size": 103677,
+      "sha": "2f78a616e6b380ecef2eea75797410a9031fc0218139099fc34c6fc6dd8037f7"
+    },
+    "output/fixtures/scout135/notes.md": {
+      "size": 2023,
+      "sha": "12c5878b10a9ad58e6699f0642486b0a0320a955f41195fed14e6010f7cdcf74"
+    },
+    "output/fixtures/scout135/opus-barney.txt": {
+      "size": 1511,
+      "sha": "7d50f5c5eb4b7299393067469d9eacfc4f57e7a23bc6657b177eca93c0dccbaa"
+    },
+    "output/fixtures/scout135/opus-runtime-12-candidate-detector-4.wire": {
+      "size": 1500863,
+      "sha": "e804fac28f2fe684d31b949deb9384e59c496006a58eab2f31856f4c8fa2bd15"
+    },
+    "output/fixtures/scout135/runtime-12-control-detector-4.request.json": {
+      "size": 1499717,
+      "sha": "c3239d023e9a7439ac0a5b7a3dfffc381333918ed9bdb49b885735f1acd8c20d"
+    },
+    "output/fixtures/scout135/sonnet-barney-xhigh.raw": {
+      "size": 8700,
+      "sha": "de02b97ea92640a96a6447902e46d509fa9de38bd456fa3557695dd0fa986426"
+    },
+    "output/fixtures/scout135/barney-gemini-4-hydrogen.answer.txt": {
+      "size": 1502,
+      "sha": "6aa1a3a40ba231db2e3a60d1696f6bdfb259bfe0428a36cb834869c25e21eea2"
+    },
+    "output/fixtures/scout135/runtime-12-control-caption-3.request.json": {
+      "size": 1497599,
+      "sha": "311aefecd035b0dffc0cc425f59467f7a10c4c96c1cd8d9bf41d7382427cb201"
+    },
+    "output/fixtures/scout135/runtime-12-control-caption-4.request.json": {
+      "size": 1497599,
+      "sha": "fae751f585c6e62797112ce67a625198a58872ae5143cb4c34225f12a98336b6"
+    },
+    "output/fixtures/scout135/runtime-12-control-detector-4-16k.request.json": {
+      "size": 1499718,
+      "sha": "d261860faa5ca08402cdc8be20b05271af15aca2c44a5bfaac0cff2a9045c13c"
+    },
+    "output/fixtures/scout135/opus-barney-xhigh.txt": {
+      "size": 1510,
+      "sha": "59c09c453ab98e8112bc87d4853b8bcae0160cca83b939282b31ec6f8b0a0169"
+    },
+    "output/fixtures/scout135/barney-gemini-4-hydrogen.request.json": {
+      "size": 204586,
+      "sha": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0"
+    },
+    "output/fixtures/scout135/opus-image-positive-diagnostic.txt": {
+      "size": 551,
+      "sha": "cf1ec7e49807e8f7b4d7c38f2c4303b12e46eb9b8a9cfd5fb8ad8569ce02c409"
+    },
+    "output/fixtures/scout135/runtime-12-candidate-detector-4.request.json": {
+      "size": 1500876,
+      "sha": "c943c0bd54b8f67f987a0d6235d56bd6a1ddf9552d1860521b02c6ccf1088c25"
+    },
+    "output/fixtures/scout135/runtime-122-control-detector-3.request.json": {
+      "size": 9781232,
+      "sha": "b37984917ea1510f4bbe98ec7db1356d7d2f8617185a1abee6937d3292db3b3a"
+    },
+    "output/fixtures/scout135/barney-gemini-helium.request.json": {
+      "size": 204586,
+      "sha": "16c4e0e6a0e9a90799149eb8dfa87407977d7add34d8c76d944c742f303e7ec0"
+    },
+    "benchmarks/scripts/scout135_repair.py": {
+      "size": 1068,
+      "sha": "905a25e015a6e2ae70c4f0b388a544ea49ca7feb3a5543f99aa237ef7ee6bc53"
+    },
+    "benchmarks/scripts/scout135_control.py": {
+      "size": 1181,
+      "sha": "349d4f2ffce81ed90656d30af52a0a4b63949c4271969b0f7fd6859959278930"
+    },
+    "benchmarks/scripts/scout135.py": {
+      "size": 4888,
+      "sha": "cb97f9c732605980d0ec9286e6396de622df11e10ba3c75af50662791c091096"
+    },
+    "benchmarks/scripts/scout135_audit.py": {
+      "size": 4862,
+      "sha": "460901900c3b1d4759e20582b91dca466ce351631305eb75790c60dd2663e423"
+    },
+    "benchmarks/scripts/scout135_recover.py": {
+      "size": 1103,
+      "sha": "40a3fe4c5b22d8953a80e43625ea36de687da378b5ba5a8c386c1ccf4993f165"
+    }
+  }
+}

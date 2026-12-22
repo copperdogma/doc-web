@@ -1,0 +1,24 @@
+{
+  "python": "3.11.5 (main, Sep 11 2023, 08:19:27) [Clang 14.0.6 ]",
+  "executable": "/Users/cam/miniconda3/bin/python",
+  "installed": {
+    "google-auth": "2.48.0",
+    "google-genai": "1.63.0",
+    "h11": "0.14.0",
+    "httpcore": "1.0.2",
+    "httpx": "0.27.2",
+    "idna": "3.6",
+    "numpy": "1.26.4"
+  },
+  "absent": [
+    "httpcore2",
+    "httpx2",
+    "jsonlines",
+    "truststore"
+  ],
+  "verified_imports": [
+    "google.genai",
+    "numpy",
+    "httpx"
+  ]
+}

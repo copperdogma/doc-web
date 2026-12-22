@@ -1,0 +1,137 @@
+{
+  "rows": {
+    "opus-barney": {
+      "slot": "barney-gemini-helium",
+      "sha": "12dda01f586ecf23006bcabcfbdd1ed31b8e51db73e00323ac9a1f38db59651b",
+      "reserve": 1079360,
+      "rate": 4
+    },
+    "sonnet-barney": {
+      "slot": "barney-gemini-helium",
+      "sha": "93a2848e93344feb86aab0c74510df4ea134767ee93c71fd57fa688c5da89d4b",
+      "reserve": 539680,
+      "rate": 2
+    },
+    "opus-barney-xhigh": {
+      "slot": "barney-xhigh",
+      "sha": "97a806eaae9323263791bd5821809618feaa39d15c9b85148e26b2bc5d3b1f4f",
+      "reserve": 1734720,
+      "rate": 4
+    },
+    "sonnet-barney-xhigh": {
+      "slot": "barney-xhigh",
+      "sha": "2ab380d8f92e05ba3468a98a46c1a3aae84f405223b82afefe28fabeb301f60a",
+      "reserve": 867360,
+      "rate": 2
+    },
+    "opus-alverson": {
+      "slot": "alverson-gemini-helium",
+      "sha": "4b2727016e149251f0d14e93857b29b1b62a2b669e2c8593f6f9be17e6b44893",
+      "reserve": 1079360,
+      "rate": 4
+    },
+    "sonnet-alverson": {
+      "slot": "alverson-gemini-helium",
+      "sha": "d11993e3b74e0db5f2d0129109d6de7ea5288c5cd5535a7c101f8f2b358aa244",
+      "reserve": 539680,
+      "rate": 2
+    },
+    "opus-image-positive": {
+      "slot": "image-positive",
+      "sha": "2f78a616e6b380ecef2eea75797410a9031fc0218139099fc34c6fc6dd8037f7",
+      "reserve": 1079360,
+      "rate": 4
+    },
+    "sonnet-image-positive": {
+      "slot": "image-positive",
+      "sha": "ebca2b7f6319925a4c15e82c8aed565da7f507171711606bb723b5377a2587ea",
+      "reserve": 539680,
+      "rate": 2
+    },
+    "opus-ambiguity-negative": {
+      "slot": "ambiguity-negative",
+      "sha": "02068146b417fc0be580a136374c01141043bf856de7f9fe143d758d4327c1d9",
+      "reserve": 1079360,
+      "rate": 4
+    },
+    "sonnet-ambiguity-negative": {
+      "slot": "ambiguity-negative",
+      "sha": "56b1f6ebd0fced8906f658b0fff670e785c52653201974a2b9d68f31181f8895",
+      "reserve": 539680,
+      "rate": 2
+    },
+    "opus-native-positive": {
+      "slot": "native-positive",
+      "sha": "d0e028e93575bad72bb7d398c76b8cf73cdd324aefd10efcb5058f87a2f42905",
+      "reserve": 1079360,
+      "rate": 4
+    },
+    "sonnet-native-positive": {
+      "slot": "native-positive",
+      "sha": "1852fa89393e66de3a4ffbbef3833dbdd575350e6e8aaffaeac27242f91038b5",
+      "reserve": 539680,
+      "rate": 2
+    },
+    "opus-runtime-12-candidate-detector-4": {
+      "slot": "runtime-12-candidate-detector-4",
+      "sha": "e804fac28f2fe684d31b949deb9384e59c496006a58eab2f31856f4c8fa2bd15",
+      "reserve": 1079360,
+      "rate": 4
+    },
+    "sonnet-runtime-12-candidate-detector-4": {
+      "slot": "runtime-12-candidate-detector-4",
+      "sha": "cd12b8164c60d2e4898331f9ff4938056dafb28e5181000db63a1fcff4574df5",
+      "reserve": 539680,
+      "rate": 2
+    },
+    "opus-runtime-122-candidate-detector-3": {
+      "slot": "runtime-122-candidate-detector-3",
+      "sha": "259745ead1dec4cfa4ee096275fda1e655a43ff51490704d775fda402cc1234e",
+      "reserve": 1079360,
+      "rate": 4
+    },
+    "sonnet-runtime-122-candidate-detector-3": {
+      "slot": "runtime-122-candidate-detector-3",
+      "sha": "805ab2910c60ee43b119ea8a17547e6e0357fd1424ed5a3c836433e913c44fc8",
+      "reserve": 539680,
+      "rate": 2
+    },
+    "opus-runtime-12-candidate-detector-4-mime": {
+      "slot": "runtime-12-candidate-detector-4",
+      "sha": "5b11e0c2e97fc0f5bb74af6c6822f40e529938b90abd7886f87063aebce57907",
+      "reserve": 1079360,
+      "rate": 4
+    },
+    "sonnet-runtime-12-candidate-detector-4-mime": {
+      "slot": "runtime-12-candidate-detector-4",
+      "sha": "24da18e3b7720624a40456e3173420be76355ec1be7a3496f53a990c4e18602e",
+      "reserve": 539680,
+      "rate": 2
+    },
+    "opus-image-positive-diagnostic": {
+      "slot": "image-positive",
+      "sha": "696f7cf0d921b6b897e9ce409e49d10007bf5646f5f4843c530336df3a306691",
+      "reserve": 1079360,
+      "rate": 4
+    },
+    "opus-runtime-12-candidate-detector-4-diagnostic": {
+      "slot": "runtime-12-candidate-detector-4",
+      "sha": "7c7dee9bafb17df08c8f35aa1468e1c9da4c55f9341c7e5e37bc98f7eec8dacd",
+      "reserve": 1079360,
+      "rate": 4
+    },
+    "sonnet-image-positive-diagnostic": {
+      "slot": "image-positive",
+      "sha": "c5b8325fc725ddc4d7c2eae47bc2dd1876c7b85eecf7a40ccb5c2fc886a97fb0",
+      "reserve": 539680,
+      "rate": 2
+    },
+    "sonnet-runtime-12-candidate-detector-4-diagnostic": {
+      "slot": "runtime-12-candidate-detector-4",
+      "sha": "b1068de5aa3e4a2533e4ce6563da80ca7d047ab34a05f8a71a29baaebdc44b42",
+      "reserve": 539680,
+      "rate": 2
+    }
+  },
+  "producer": "cb97f9c732605980d0ec9286e6396de622df11e10ba3c75af50662791c091096"
+}
